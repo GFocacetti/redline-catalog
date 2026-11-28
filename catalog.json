@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-28T23:44:51.653Z",
+	"generated": "2026-11-28T23:49:22.962Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1071,6 +1071,7 @@
 			"released": "2026-11-02T15:59:43Z",
 			"stars": 29,
 			"image": "https://raw.githubusercontent.com/hatewxb/Aika/main/screenshots/store-app.jpg",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/hatewxb/Aika/zip/26203656466dbab31ab644fa9c425cdd2d565c85",
 				"commit": "26203656466dbab31ab644fa9c425cdd2d565c85"
