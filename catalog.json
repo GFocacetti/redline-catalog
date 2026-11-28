@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-28T17:47:40.052Z",
+	"generated": "2026-11-28T20:40:21.188Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1305,6 +1305,7 @@
 			"stars": 52,
 			"image": "https://raw.githubusercontent.com/MapleAtMorning/MapleAtMorning/main/steamui.png",
 			"kofi": "mapleatmorning",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/MapleAtMorning/OldSteam-Theme/zip/9a7214a90ddc3af1dae14786719103cd7c186e6e",
 				"commit": "9a7214a90ddc3af1dae14786719103cd7c186e6e"
