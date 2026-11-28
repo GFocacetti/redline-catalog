@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-28T20:40:21.188Z",
+	"generated": "2026-11-28T23:44:51.653Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1233,6 +1233,7 @@
 			"released": "2026-06-11T18:38:28Z",
 			"stars": 43,
 			"image": "https://raw.githubusercontent.com/ricewind012/aerothemesteam/master/assets/preview/main-window.png",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/ricewind012/aerothemesteam/zip/8e176621470fe461dd668fbe46f761768ecc49c1",
 				"commit": "8e176621470fe461dd668fbe46f761768ecc49c1"
