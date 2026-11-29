@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-28T23:49:22.962Z",
+	"generated": "2026-11-29T00:05:59.929Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1163,6 +1163,7 @@
 			"released": "2026-11-13T15:24:08Z",
 			"stars": 16,
 			"image": "https://raw.githubusercontent.com/ricewind012/juxtematic/master/assets/preview/main-window.png",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/ricewind012/juxtematic/zip/d8e71fdd9780583a1042ccdbd3edef41d99b1223",
 				"commit": "d8e71fdd9780583a1042ccdbd3edef41d99b1223"
