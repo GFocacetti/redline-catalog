@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-29T00:09:49.875Z",
+	"generated": "2026-11-29T00:35:45.159Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1036,6 +1036,7 @@
 			"released": "2026-11-18T00:54:34Z",
 			"stars": 1617,
 			"image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/tkashkin/Adwaita-for-Steam/zip/e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
 				"commit": "e119cbdcdec6cd868a9c4afa47e6a5d6d348f342"
@@ -1252,9 +1253,10 @@
 			"license": null,
 			"version": "6.7.1",
 			"released": "2026-11-28T14:23:32Z",
-			"stars": 135,
+			"stars": 136,
 			"image": "https://raw.githubusercontent.com/SaiyajinK/SaiyajinK/root/millennium_header_animated.webp",
 			"kofi": "saiyajink",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/SaiyajinK/Minimal-Dark-for-Steam/zip/4d6505bfc6cbde745f061f980c814d05879d758d",
 				"commit": "4d6505bfc6cbde745f061f980c814d05879d758d"
@@ -1327,6 +1329,7 @@
 			"released": "2026-10-22T03:20:43Z",
 			"stars": 68,
 			"image": "https://i.imgur.com/uXtPTnr.png",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/shdwmtr/simply-dark/zip/d5fde36af9ad4d376664fad7f211e76da720bba6",
 				"commit": "d5fde36af9ad4d376664fad7f211e76da720bba6"
@@ -1345,6 +1348,7 @@
 			"stars": 295,
 			"image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
 			"kofi": "spacetheme",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/SpaceTheme/Steam/zip/a4a32ec19c6597cb739cbf347bd33bf5451cb47a",
 				"commit": "a4a32ec19c6597cb739cbf347bd33bf5451cb47a"
@@ -1451,6 +1455,7 @@
 			"released": "2026-11-16T10:17:52Z",
 			"stars": 193,
 			"image": "https://raw.githubusercontent.com/ricewind012/win95-themes/master/assets/preview/steam/main-window.png",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/ed1bffcc4429d2cbcd3eadef90ca49a8b2d623cf",
 				"commit": "ed1bffcc4429d2cbcd3eadef90ca49a8b2d623cf"
