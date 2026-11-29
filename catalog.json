@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-29T00:05:59.929Z",
+	"generated": "2026-11-29T00:09:49.875Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1054,6 +1054,7 @@
 			"stars": 37,
 			"image": "https://raw.githubusercontent.com/Sennanon87/AeroXP/refs/heads/main/Previews/Preview1.png",
 			"kofi": "bau734537",
+			"verified": true,
 			"download": {
 				"url": "https://codeload.github.com/Sennanon87/AeroXP/zip/06055fea6a0a41645c1d7fd77669be24dc59da99",
 				"commit": "06055fea6a0a41645c1d7fd77669be24dc59da99"
