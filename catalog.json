@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-11-29T00:35:45.159Z",
+	"generated": "2026-12-01T21:53:48.354Z",
 	"tags": [
 		{
 			"id": "where",
@@ -785,17 +785,17 @@
 			"author": "jcdoll",
 			"repository": "https://github.com/jcdoll/hltb-millennium-plugin",
 			"license": "MIT",
-			"version": "2.2.0",
-			"released": "2026-08-25T14:20:07Z",
+			"version": "2.3.0",
+			"released": "2026-11-29T22:48:54Z",
 			"stars": 19,
 			"tags": [
 				"library",
 				"game-info"
 			],
 			"download": {
-				"url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/download/v2.2.0/hltb-for-millennium-2.2.0.zip",
-				"size": 41327,
-				"sha256": "62e0f1277ad36a81842301b584038a7de83e4884e372a04567b308e4da777d7d",
+				"url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/download/v2.3.0/hltb-for-millennium-2.3.0.zip",
+				"size": 43086,
+				"sha256": "c2b12a68659db130d571cfaafe58d89899d8fba60d76d4f3311a6ed113123887",
 				"format": "zip"
 			}
 		},
@@ -871,8 +871,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/protondb-plus",
 			"license": "MIT",
-			"version": "1.0.3",
-			"released": "2026-11-28T16:06:03Z",
+			"version": "1.0.4",
+			"released": "2026-12-01T21:52:20Z",
 			"stars": 0,
 			"tags": [
 				"library",
@@ -881,9 +881,9 @@
 				"organize"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.3/protondb-plus-v1.0.3.star",
-				"size": 208985,
-				"sha256": "4627d921b8a104e3a527fee61d120083ca2660e79a1de813c279254c0d6629d3",
+				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.4/protondb-plus-v1.0.4.star",
+				"size": 208981,
+				"sha256": "9d1f3b6fab52ad5e528ba3fb9db992c98b258a5840d18d3792da8805e50e735f",
 				"format": "star"
 			},
 			"supersedes": [
@@ -923,17 +923,17 @@
 			"author": "diemonic1",
 			"repository": "https://github.com/diemonic1/RSS-feed-in-whats-new",
 			"license": "MIT",
-			"version": "1.0.2",
-			"released": "2026-08-29T09:39:22Z",
+			"version": "1.0.3",
+			"released": "2026-11-29T17:50:39Z",
 			"stars": 2,
 			"tags": [
 				"library",
 				"news"
 			],
 			"download": {
-				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.2/RSS-feed-in-whats-new-1-0-2.zip",
-				"size": 23610,
-				"sha256": "b182e74871285cf278c12768e3093284a32b68c8719a04f7cc9b32dfc70c9dc1",
+				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.3/RSS-feed-in-whats-new-1-0-3.zip",
+				"size": 25127,
+				"sha256": "78010d7556a1de20dec5759b8f26cd1d8d8e44f4816b1397d56b8f445a3e46dd",
 				"format": "zip"
 			}
 		},
@@ -1071,7 +1071,7 @@
 			"license": null,
 			"version": "0.1.8",
 			"released": "2026-11-02T15:59:43Z",
-			"stars": 29,
+			"stars": 30,
 			"image": "https://raw.githubusercontent.com/hatewxb/Aika/main/screenshots/store-app.jpg",
 			"verified": true,
 			"download": {
@@ -1142,15 +1142,15 @@
 			"author": "Yareli",
 			"repository": "https://github.com/Yareli0i/glass-dusk",
 			"license": null,
-			"version": "2.0.7",
-			"released": "2026-11-28T14:40:33Z",
-			"stars": 35,
+			"version": "2.0.8",
+			"released": "2026-11-30T14:34:11Z",
+			"stars": 37,
 			"image": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/main/images/splash.jpg",
 			"kofi": "yareli0i",
 			"verified": true,
 			"download": {
-				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/7e8b9fe61631c948c2fed8e23da42455179ed19c",
-				"commit": "7e8b9fe61631c948c2fed8e23da42455179ed19c"
+				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/5f9fe4af2190b0d0e10cec0ec4d9f4fe2d0e6a6d",
+				"commit": "5f9fe4af2190b0d0e10cec0ec4d9f4fe2d0e6a6d"
 			}
 		},
 		{
@@ -1198,7 +1198,7 @@
 			"license": "MIT",
 			"version": "1.5.22",
 			"released": "2026-11-27T16:36:37Z",
-			"stars": 92,
+			"stars": 91,
 			"image": "https://raw.githubusercontent.com/kuska1/Material-Theme/refs/heads/main/.github/banner.jpg",
 			"kofi": "flowird",
 			"verified": true,
@@ -1217,7 +1217,7 @@
 			"license": null,
 			"version": "",
 			"released": "2026-11-20T10:42:03Z",
-			"stars": 282,
+			"stars": 281,
 			"image": "https://i.imgur.com/PQF7r4t.png",
 			"verified": true,
 			"download": {
@@ -1272,7 +1272,7 @@
 			"license": null,
 			"version": "5.3.0",
 			"released": "2026-09-09T20:38:00Z",
-			"stars": 4,
+			"stars": 5,
 			"image": "https://raw.githubusercontent.com/iBedro/MontBlack/main/assets/splash.png",
 			"verified": true,
 			"download": {
@@ -1290,7 +1290,7 @@
 			"license": null,
 			"version": "1.1.0",
 			"released": "2026-10-20T15:19:34Z",
-			"stars": 130,
+			"stars": 131,
 			"image": "https://i.imgur.com/dqCDCH2.png",
 			"verified": true,
 			"download": {
@@ -1345,7 +1345,7 @@
 			"license": "MIT",
 			"version": "",
 			"released": "2026-11-26T15:50:15Z",
-			"stars": 295,
+			"stars": 297,
 			"image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
 			"kofi": "spacetheme",
 			"verified": true,
@@ -1412,17 +1412,17 @@
 			"id": "UltraWide",
 			"owner": "guyonphone",
 			"name": "UltraWide",
-			"description": "An ultrawide-focused Steam Store redesign with a three-lane homepage, expanded app pages, deterministic purchase placement, a React-safe in-page customer review browser with pinned controls, mouse gutters, natural page scroll chaining, paint-safe toggleable review graphs, strict app/home runtime isolation, and early cold-start loading feedback.",
+			"description": "A responsive Steam Store with compact recommendation shelves, optional four-column browsing, seasonal banner sizing and expanded game pages.",
 			"author": "guyonphone",
 			"repository": "https://github.com/guyonphone/UltraWide",
 			"license": "MIT",
-			"version": "85.0.0",
-			"released": "2026-09-08T06:30:08Z",
+			"version": "87.0.0",
+			"released": "2026-11-29T22:01:42Z",
 			"stars": 2,
 			"image": "https://raw.githubusercontent.com/guyonphone/UltraWide/main/assets/screenshots/app-page.png",
 			"download": {
-				"url": "https://codeload.github.com/guyonphone/UltraWide/zip/c246f651756aba275b30b2c74c5acfc4c62c5d6a",
-				"commit": "c246f651756aba275b30b2c74c5acfc4c62c5d6a"
+				"url": "https://codeload.github.com/guyonphone/UltraWide/zip/93fd489a8a0157350caf034d64a0895bb939d320",
+				"commit": "93fd489a8a0157350caf034d64a0895bb939d320"
 			}
 		},
 		{
