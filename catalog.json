@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-03T20:25:35.705Z",
+	"generated": "2026-12-03T22:51:55.082Z",
 	"tags": [
 		{
 			"id": "where",
@@ -871,8 +871,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/protondb-plus",
 			"license": "MIT",
-			"version": "1.0.4",
-			"released": "2026-12-01T21:52:20Z",
+			"version": "1.0.5",
+			"released": "2026-12-03T22:50:02Z",
 			"stars": 0,
 			"tags": [
 				"library",
@@ -881,9 +881,9 @@
 				"organize"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.4/protondb-plus-v1.0.4.star",
-				"size": 208981,
-				"sha256": "9d1f3b6fab52ad5e528ba3fb9db992c98b258a5840d18d3792da8805e50e735f",
+				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.5/protondb-plus-v1.0.5.star",
+				"size": 209972,
+				"sha256": "23d20863c21c34713ed1d95e54cefbad8f9d9668d1f205349aa5ce2a9b54a58a",
 				"format": "star"
 			},
 			"supersedes": [
@@ -1471,7 +1471,7 @@
 			"license": null,
 			"version": "2026.11.25",
 			"released": "2026-11-26T06:57:07Z",
-			"stars": 142,
+			"stars": 141,
 			"image": "https://raw.githubusercontent.com/yurisuika/Zehn/refs/heads/assets/splash.gif",
 			"download": {
 				"url": "https://codeload.github.com/yurisuika/Zehn/zip/0d73ec7eb25ad95e64ffa7b2f1f530960e93b3be",
