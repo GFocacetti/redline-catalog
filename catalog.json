@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-01T21:53:48.354Z",
+	"generated": "2026-12-03T20:25:35.705Z",
 	"tags": [
 		{
 			"id": "where",
@@ -923,17 +923,17 @@
 			"author": "diemonic1",
 			"repository": "https://github.com/diemonic1/RSS-feed-in-whats-new",
 			"license": "MIT",
-			"version": "1.0.3",
-			"released": "2026-11-29T17:50:39Z",
-			"stars": 2,
+			"version": "1.0.4",
+			"released": "2026-12-03T10:46:06Z",
+			"stars": 3,
 			"tags": [
 				"library",
 				"news"
 			],
 			"download": {
-				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.3/RSS-feed-in-whats-new-1-0-3.zip",
-				"size": 25127,
-				"sha256": "78010d7556a1de20dec5759b8f26cd1d8d8e44f4816b1397d56b8f445a3e46dd",
+				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.4/RSS-feed-in-whats-new-1-0-4.zip",
+				"size": 25207,
+				"sha256": "736cd8ecd02004ac036279d7a08f7f61da888c21e97d59a59de154c7f8d52f5a",
 				"format": "zip"
 			}
 		},
@@ -1007,8 +1007,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/universal-game-importer",
 			"license": "GPL-3.0",
-			"version": "0.67.6",
-			"released": "2026-11-25T20:58:20Z",
+			"version": "0.67.8",
+			"released": "2026-12-03T20:19:58Z",
 			"stars": 1,
 			"tags": [
 				"library",
@@ -1016,9 +1016,9 @@
 				"launch"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.6/UGI-0.67.6.zip",
-				"size": 658220,
-				"sha256": "43c95d337525c25a6577a580ecb116a060cea16739bec15daede080a902037dc",
+				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.8/UGI-0.67.8.zip",
+				"size": 674644,
+				"sha256": "977a8aa10ac97c8d634ad0b3f2d02b60907e279e82435b8b12d2a5eb1df98116",
 				"format": "zip"
 			}
 		}
@@ -1034,7 +1034,7 @@
 			"license": "MIT",
 			"version": "4.5",
 			"released": "2026-11-18T00:54:34Z",
-			"stars": 1617,
+			"stars": 1618,
 			"image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
 			"verified": true,
 			"download": {
@@ -1071,7 +1071,7 @@
 			"license": null,
 			"version": "0.1.8",
 			"released": "2026-11-02T15:59:43Z",
-			"stars": 30,
+			"stars": 31,
 			"image": "https://raw.githubusercontent.com/hatewxb/Aika/main/screenshots/store-app.jpg",
 			"verified": true,
 			"download": {
@@ -1087,14 +1087,14 @@
 			"author": "Plaer1",
 			"repository": "https://github.com/Plaer1/ATOMS",
 			"license": null,
-			"version": "1.1.1.1.1.1.1.1.13",
-			"released": "2026-11-12T20:53:03Z",
+			"version": "1.1.1.1.1.1.11",
+			"released": "2026-12-02T01:02:01Z",
 			"stars": 24,
 			"image": "https://raw.githubusercontent.com/Plaer1/ATOMS/main/docs/media/library-dark.webp",
 			"verified": true,
 			"download": {
-				"url": "https://codeload.github.com/Plaer1/ATOMS/zip/45406b137d9673e77dfd2e482165daf3a498cd4d",
-				"commit": "45406b137d9673e77dfd2e482165daf3a498cd4d"
+				"url": "https://codeload.github.com/Plaer1/ATOMS/zip/de2b6201ad535ff0ce85c74591d582b3a11f6f68",
+				"commit": "de2b6201ad535ff0ce85c74591d582b3a11f6f68"
 			}
 		},
 		{
@@ -1144,7 +1144,7 @@
 			"license": null,
 			"version": "2.0.8",
 			"released": "2026-11-30T14:34:11Z",
-			"stars": 37,
+			"stars": 38,
 			"image": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/main/images/splash.jpg",
 			"kofi": "yareli0i",
 			"verified": true,
@@ -1196,15 +1196,15 @@
 			"author": "kuska1",
 			"repository": "https://github.com/kuska1/Material-Theme",
 			"license": "MIT",
-			"version": "1.5.22",
-			"released": "2026-11-27T16:36:37Z",
+			"version": "1.6.0",
+			"released": "2026-12-03T12:20:29Z",
 			"stars": 91,
 			"image": "https://raw.githubusercontent.com/kuska1/Material-Theme/refs/heads/main/.github/banner.jpg",
 			"kofi": "flowird",
 			"verified": true,
 			"download": {
-				"url": "https://codeload.github.com/kuska1/Material-Theme/zip/0773d675851369f1bae2277749787079f2b9cea8",
-				"commit": "0773d675851369f1bae2277749787079f2b9cea8"
+				"url": "https://codeload.github.com/kuska1/Material-Theme/zip/b408d08a02842087486d39089cbd81e623023383",
+				"commit": "b408d08a02842087486d39089cbd81e623023383"
 			}
 		},
 		{
@@ -1327,7 +1327,7 @@
 			"license": null,
 			"version": "1.8",
 			"released": "2026-10-22T03:20:43Z",
-			"stars": 68,
+			"stars": 69,
 			"image": "https://i.imgur.com/uXtPTnr.png",
 			"verified": true,
 			"download": {
@@ -1345,7 +1345,7 @@
 			"license": "MIT",
 			"version": "",
 			"released": "2026-11-26T15:50:15Z",
-			"stars": 297,
+			"stars": 298,
 			"image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
 			"kofi": "spacetheme",
 			"verified": true,
@@ -1452,13 +1452,13 @@
 			"repository": "https://github.com/ricewind012/win95-themes",
 			"license": null,
 			"version": "2.3.0",
-			"released": "2026-11-16T10:17:52Z",
+			"released": "2026-12-02T10:21:09Z",
 			"stars": 193,
 			"image": "https://raw.githubusercontent.com/ricewind012/win95-themes/master/assets/preview/steam/main-window.png",
 			"verified": true,
 			"download": {
-				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/ed1bffcc4429d2cbcd3eadef90ca49a8b2d623cf",
-				"commit": "ed1bffcc4429d2cbcd3eadef90ca49a8b2d623cf"
+				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/c8a51414270c25af027c3d75ddd2f24afdbf8a9f",
+				"commit": "c8a51414270c25af027c3d75ddd2f24afdbf8a9f"
 			}
 		},
 		{
