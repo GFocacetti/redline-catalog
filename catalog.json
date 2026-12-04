@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-03T22:58:37.626Z",
+	"generated": "2026-12-04T18:48:15.295Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1007,8 +1007,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/universal-game-importer",
 			"license": "GPL-3.0",
-			"version": "0.67.9",
-			"released": "2026-12-03T22:57:35Z",
+			"version": "0.67.10",
+			"released": "2026-12-04T18:47:11Z",
 			"stars": 1,
 			"tags": [
 				"library",
@@ -1016,9 +1016,9 @@
 				"launch"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.9/UGI-0.67.9.zip",
-				"size": 674855,
-				"sha256": "1e49ebf0c9697af74890d3d61bd2519848b60db134dc32140eb69f0c6eed5e16",
+				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.10/UGI-0.67.10.zip",
+				"size": 675536,
+				"sha256": "3159c737da67f54ec2c8bf2b910510689c0b526cc03688d733df71ff31acb085",
 				"format": "zip"
 			}
 		}
@@ -1071,7 +1071,7 @@
 			"license": null,
 			"version": "0.1.8",
 			"released": "2026-11-02T15:59:43Z",
-			"stars": 31,
+			"stars": 32,
 			"image": "https://raw.githubusercontent.com/hatewxb/Aika/main/screenshots/store-app.jpg",
 			"verified": true,
 			"download": {
@@ -1142,15 +1142,15 @@
 			"author": "Yareli",
 			"repository": "https://github.com/Yareli0i/glass-dusk",
 			"license": null,
-			"version": "2.0.8",
-			"released": "2026-11-30T14:34:11Z",
+			"version": "2.0.9",
+			"released": "2026-12-04T12:21:36Z",
 			"stars": 38,
 			"image": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/main/images/splash.jpg",
 			"kofi": "yareli0i",
 			"verified": true,
 			"download": {
-				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/5f9fe4af2190b0d0e10cec0ec4d9f4fe2d0e6a6d",
-				"commit": "5f9fe4af2190b0d0e10cec0ec4d9f4fe2d0e6a6d"
+				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/85200067a0b09b95f4f014a5131bb92a7d84750f",
+				"commit": "85200067a0b09b95f4f014a5131bb92a7d84750f"
 			}
 		},
 		{
