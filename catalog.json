@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-04T18:48:15.295Z",
+	"generated": "2026-12-05T14:32:28.732Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1007,8 +1007,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/universal-game-importer",
 			"license": "GPL-3.0",
-			"version": "0.67.10",
-			"released": "2026-12-04T18:47:11Z",
+			"version": "0.67.11",
+			"released": "2026-12-05T14:28:53Z",
 			"stars": 1,
 			"tags": [
 				"library",
@@ -1016,9 +1016,9 @@
 				"launch"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.10/UGI-0.67.10.zip",
-				"size": 675536,
-				"sha256": "3159c737da67f54ec2c8bf2b910510689c0b526cc03688d733df71ff31acb085",
+				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.11/UGI-0.67.11.zip",
+				"size": 677075,
+				"sha256": "0fc105f4d3a91d6f2cc6b681a59241079641a6ac6d67beb199571dbc66c6b522",
 				"format": "zip"
 			}
 		}
@@ -1196,13 +1196,13 @@
 			"author": "SUmmerLunch",
 			"repository": "https://github.com/SUmmerLunchhh/Lain_Steam_Theme",
 			"license": "MIT",
-			"version": "1.10.8",
-			"released": "2026-11-23T12:10:11Z",
+			"version": "1.10.9",
+			"released": "2026-12-05T14:31:13Z",
 			"stars": 1,
 			"image": "https://raw.githubusercontent.com/SUmmerLunchhh/Lain_Steam_Theme/main/splash.jpg",
 			"download": {
-				"url": "https://codeload.github.com/SUmmerLunchhh/Lain_Steam_Theme/zip/e579becee8914ef5864dab1594fe230d24e54f0b",
-				"commit": "e579becee8914ef5864dab1594fe230d24e54f0b"
+				"url": "https://codeload.github.com/SUmmerLunchhh/Lain_Steam_Theme/zip/20f5ddf09bac79e686991993d2f71c7c610c6b86",
+				"commit": "20f5ddf09bac79e686991993d2f71c7c610c6b86"
 			}
 		},
 		{
@@ -1447,7 +1447,7 @@
 			"license": "MIT",
 			"version": "",
 			"released": "2026-11-26T15:50:15Z",
-			"stars": 298,
+			"stars": 299,
 			"image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
 			"kofi": "spacetheme",
 			"verified": true,
@@ -1482,13 +1482,13 @@
 			"author": "NVHT",
 			"repository": "https://github.com/NVHT/Steam-Enhanced",
 			"license": "MIT",
-			"version": "1.7.5",
-			"released": "2026-12-04T06:43:55Z",
+			"version": "1.7.6",
+			"released": "2026-12-05T05:35:30Z",
 			"stars": 20,
 			"image": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/main/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/817b1b3f31e8f0d81d4cccec1e0ab0eb847cd96c",
-				"commit": "817b1b3f31e8f0d81d4cccec1e0ab0eb847cd96c"
+				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/54b0f32f14efd5e85c0d192d7b491f622d0e51b8",
+				"commit": "54b0f32f14efd5e85c0d192d7b491f622d0e51b8"
 			}
 		},
 		{
