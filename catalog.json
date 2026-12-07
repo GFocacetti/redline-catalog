@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-07T11:56:07.686Z",
+	"generated": "2026-12-07T19:47:38.764Z",
 	"tags": [
 		{
 			"id": "where",
@@ -787,7 +787,7 @@
 			"license": "MIT",
 			"version": "2.3.0",
 			"released": "2026-11-29T22:48:54Z",
-			"stars": 19,
+			"stars": 20,
 			"tags": [
 				"library",
 				"game-info"
@@ -1007,8 +1007,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/universal-game-importer",
 			"license": "GPL-3.0",
-			"version": "0.67.12",
-			"released": "2026-12-07T11:33:57Z",
+			"version": "0.67.13",
+			"released": "2026-12-07T19:46:10Z",
 			"stars": 1,
 			"tags": [
 				"library",
@@ -1016,9 +1016,9 @@
 				"launch"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.12/UGI-0.67.12.zip",
-				"size": 678628,
-				"sha256": "d16ce6f235351f02f2cda9604ff1e0539e3674dff5cb077b8254d2e1c98d2eba",
+				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.13/UGI-0.67.13.zip",
+				"size": 678689,
+				"sha256": "e0943ef7f67cc0415bcfde30f470e07dcbd626635dab1b338a8b0b0c50326822",
 				"format": "zip"
 			}
 		}
