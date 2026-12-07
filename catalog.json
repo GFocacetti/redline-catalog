@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-07T11:35:26.129Z",
+	"generated": "2026-12-07T11:56:07.686Z",
 	"tags": [
 		{
 			"id": "where",
@@ -871,8 +871,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/protondb-plus",
 			"license": "MIT",
-			"version": "1.0.5",
-			"released": "2026-12-03T22:50:02Z",
+			"version": "1.0.6",
+			"released": "2026-12-07T11:54:31Z",
 			"stars": 0,
 			"tags": [
 				"library",
@@ -881,9 +881,9 @@
 				"organize"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.5/protondb-plus-v1.0.5.star",
-				"size": 209972,
-				"sha256": "23d20863c21c34713ed1d95e54cefbad8f9d9668d1f205349aa5ce2a9b54a58a",
+				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.6/protondb-plus-v1.0.6.star",
+				"size": 225536,
+				"sha256": "0f0720c27814089be28eb52e77c22539105f0f55a05c80523586168d243abc28",
 				"format": "star"
 			},
 			"supersedes": [
