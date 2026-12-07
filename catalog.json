@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-07T19:47:38.764Z",
+	"generated": "2026-12-07T19:58:15.622Z",
 	"tags": [
 		{
 			"id": "where",
@@ -871,8 +871,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/protondb-plus",
 			"license": "MIT",
-			"version": "1.0.6",
-			"released": "2026-12-07T11:54:31Z",
+			"version": "1.0.7",
+			"released": "2026-12-07T19:55:01Z",
 			"stars": 0,
 			"tags": [
 				"library",
@@ -881,9 +881,9 @@
 				"organize"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.6/protondb-plus-v1.0.6.star",
-				"size": 225536,
-				"sha256": "0f0720c27814089be28eb52e77c22539105f0f55a05c80523586168d243abc28",
+				"url": "https://github.com/GFocacetti/protondb-plus/releases/download/v1.0.7/protondb-plus-v1.0.7.star",
+				"size": 225576,
+				"sha256": "1de18eb26508fdc5cb178f9bae7801428cfa4fc13f6b33991f1b5fe0f48e7075",
 				"format": "star"
 			},
 			"supersedes": [
@@ -1480,13 +1480,13 @@
 			"author": "NVHT",
 			"repository": "https://github.com/NVHT/Steam-Enhanced",
 			"license": "MIT",
-			"version": "1.7.14",
-			"released": "2026-12-07T08:05:01Z",
+			"version": "1.7.15",
+			"released": "2026-12-07T19:51:54Z",
 			"stars": 22,
 			"image": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/main/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/eff8209dd0590d22350e79a241787e630a3f850c",
-				"commit": "eff8209dd0590d22350e79a241787e630a3f850c"
+				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/b348ea4f841de754ca539d482a0993bb95b74f0c",
+				"commit": "b348ea4f841de754ca539d482a0993bb95b74f0c"
 			}
 		},
 		{
