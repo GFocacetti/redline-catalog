@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-08T00:34:28.033Z",
+	"generated": "2026-12-08T15:47:52.717Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1488,7 +1488,7 @@
 			"license": null,
 			"version": "1.4.0",
 			"released": "2026-11-09T20:35:57Z",
-			"stars": 22,
+			"stars": 23,
 			"tags": [
 				"library",
 				"game-info"
@@ -1586,8 +1586,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/universal-game-importer",
 			"license": "GPL-3.0",
-			"version": "0.67.14",
-			"released": "2026-12-07T23:52:54Z",
+			"version": "0.67.15",
+			"released": "2026-12-08T15:45:09Z",
 			"stars": 1,
 			"tags": [
 				"library",
@@ -1595,15 +1595,21 @@
 				"launch"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.14/UGI-0.67.14.zip",
-				"size": 678885,
-				"sha256": "f934cbdf6bc34a0a0ae7517a30a4ee183f8cee19a541317df028ad3f513c6ac2",
+				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.15/UGI-0.67.15.zip",
+				"size": 678999,
+				"sha256": "90d785c561f58920801ef1a286b04bedfcf53079efb36a66e21a848030945675",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/GFocacetti/universal-game-importer/releases",
 				"versions": [
+					{
+						"version": "0.67.15",
+						"date": "2026-12-08",
+						"text": "## What's new\n\n- **Fixed**: right after Steam started, the library's left panel could show \"An error occurred while rendering\" (pointing at universal-game-importer). It happened when UGI hid collections before Steam had loaded them; UGI now waits for Steam.\n\n## Installation\n\nUpdate from UGI's settings (*Check for updates*), or download `UGI-0.67.15.zip` below, extract it into Redline's plugins folder (usually `C:\\Program Files (x86)\\Steam\\millennium\\plugins` on Windows), replacing the previous version, and restart Steam.\n\nOn Linux, Heroic is the only launcher read for now. Steam Deck is coming.",
+						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.15"
+					},
 					{
 						"version": "0.67.14",
 						"date": "2026-12-07",
@@ -1627,28 +1633,22 @@
 						"date": "2026-12-05",
 						"text": "## What's new\n\n- **Hide a collection on this PC only**: Steam syncs collections with your account, so a launcher's collection made on another computer (Heroic's on Linux, for example) showed up everywhere, even with nothing playable there.\n  - Each collection in UGI's *Collections* section now has a **Show on this PC** switch.\n  - Right-clicking a collection in the library offers **Hide from the collections list**.\n  - A hidden collection leaves the library list, *Your collections* and the Home shelves on this PC only; it stays in your account and on your other computers.\n  - Launcher collections that can't have a game playable on this PC start hidden.\n- **No more duplicate collections**: when UGI loses track of a launcher's collection, it now finds it again by name (in any language) instead of making a new one, and merges copies like *Imported games* / *Giochi importati* into one.\n- **Fixed**: collection cover frames and the Games grid zoom were sometimes forgotten.\n\n## Installation\n\nUpdate from UGI's settings (*Check for updates*), or download `UGI-0.67.11.zip` below, extract it into Redline's plugins folder (usually `C:\\Program Files (x86)\\Steam\\millennium\\plugins` on Windows), replacing the previous version, and restart Steam.\n\nOn Linux, Heroic is the only launcher read for now. Steam Deck is coming.",
 						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.11"
-					},
-					{
-						"version": "0.67.10",
-						"date": "2026-12-04",
-						"text": "## What's new\n\n- **Games added by hand are no longer removed by mistake**:\n  - When you move a game and point its shortcut to the new place in Steam (for example after reinstalling Windows), a scan now follows the new place instead of taking the game for uninstalled.\n  - Programs whose path contains accented or non-Latin letters (è, ü, ’, 日本…) are now found correctly on Windows, so those games are no longer offered for removal right after being added.\n\n## Installation\n\nUpdate from UGI's settings (*Check for updates*), or download `UGI-0.67.10.zip` below, extract it into Redline's plugins folder (usually `C:\\Program Files (x86)\\Steam\\millennium\\plugins` on Windows), replacing the previous version, and restart Steam.\n\nOn Linux, Heroic is the only launcher read for now. Steam Deck is coming.",
-						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.10"
 					}
 				]
 			},
 			"own": true,
 			"tested": {
 				"windows-stable": {
-					"version": "0.67.14"
+					"version": "0.67.15"
 				},
 				"windows-beta": {
-					"version": "0.67.14"
+					"version": "0.67.15"
 				},
 				"linux-stable": {
-					"version": "0.67.14"
+					"version": "0.67.15"
 				},
 				"linux-beta": {
-					"version": "0.67.14"
+					"version": "0.67.15"
 				}
 			},
 			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/universal-game-importer.jpg?v=cb287bd2"
@@ -1665,7 +1665,7 @@
 			"license": "MIT",
 			"version": "4.5",
 			"released": "2026-11-18T00:54:34Z",
-			"stars": 1620,
+			"stars": 1621,
 			"image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
 			"download": {
 				"url": "https://codeload.github.com/tkashkin/Adwaita-for-Steam/zip/e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
@@ -2505,19 +2505,25 @@
 			"author": "Yareli",
 			"repository": "https://github.com/Yareli0i/glass-dusk",
 			"license": null,
-			"version": "2.0.11",
-			"released": "2026-12-06T22:52:23Z",
-			"stars": 41,
+			"version": "2.0.12",
+			"released": "2026-12-08T08:30:07Z",
+			"stars": 42,
 			"image": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/main/images/splash.jpg",
 			"kofi": "yareli0i",
 			"download": {
-				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b",
-				"commit": "290f77a187e0ab0dd0b3dec8a2e8e056c5d9e38b"
+				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/ed28a88f46af79e604451977fed307a8523a2105",
+				"commit": "ed28a88f46af79e604451977fed307a8523a2105"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/Yareli0i/glass-dusk/releases",
 				"versions": [
+					{
+						"version": "2.0.12",
+						"date": "2026-12-08",
+						"text": "**Library**\n- A game can be pinned (#44). Point at the art on its page: a pin comes up in the top left corner. Pinned, that game's art and colours are the theme's for the whole client, on every page, in place of the game in view, and stay so between sessions. The pin stays lit on that game's art; pressing it again lets the game go.",
+						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.12"
+					},
 					{
 						"version": "2.0.11",
 						"date": "2026-12-06",
@@ -2541,12 +2547,6 @@
 						"date": "2026-11-30",
 						"text": "**Theme language**\n- Italiano, translated by @MakinDay ([#41](https://github.com/Yareli0i/glass-dusk/pull/41)) and read through by @DarkAxel09: Look → Theme language → Italiano puts the library home's header, the Big Picture chip and the dates in Italian. Hours are a word there, as the Italian Steam client writes them: \"54 ore giocate\".\n\n**Game page**\n- A logo at the bottom of the art no longer fades out with it. The fade into the glass is on the picture alone, as it already was with HLTB for Steam installed (from Discord).\n- New switch *Game page: art edge* (Library tab): *Sharp* ends the art in a clean line above the bar instead of fading it into the glass.",
 						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.8"
-					},
-					{
-						"version": "2.0.7",
-						"date": "2026-11-28",
-						"text": "**Theme language**\n- Español, translated by @SoulSolDieR74 ([#40](https://github.com/Yareli0i/glass-dusk/pull/40)): Look → Theme language → Español puts the library home's header, the Big Picture chip and the dates in Spanish.",
-						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.7"
 					}
 				]
 			},
@@ -4800,42 +4800,42 @@
 			"author": "NVHT",
 			"repository": "https://github.com/NVHT/Steam-Enhanced",
 			"license": "MIT",
-			"version": "1.7.16",
-			"released": "2026-12-07T20:45:05Z",
-			"stars": 22,
+			"version": "1.7.19",
+			"released": "2026-12-08T05:08:00Z",
+			"stars": 25,
 			"image": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/main/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/0eee4a638f1215d7175726cfac5cc904c7a428f9",
-				"commit": "0eee4a638f1215d7175726cfac5cc904c7a428f9"
+				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/55d6da36778d3de8188dbd0cba09570112a1a33f",
+				"commit": "55d6da36778d3de8188dbd0cba09570112a1a33f"
 			},
 			"notes": {
 				"source": "changelog",
-				"url": "https://github.com/NVHT/Steam-Enhanced/blob/0eee4a638f1215d7175726cfac5cc904c7a428f9/CHANGELOG.md",
+				"url": "https://github.com/NVHT/Steam-Enhanced/blob/55d6da36778d3de8188dbd0cba09570112a1a33f/CHANGELOG.md",
 				"versions": [
 					{
-						"version": "1.7.16",
+						"version": "1.7.19",
 						"date": "",
-						"text": "> Two Community fixes from your reports: the Friends page's Add a Friend button is centred, and a friend's many achievements stay inside their card in the Activity feed.\n\n**Community**\n- **Friends**: Add a Friend's label sits centred in its button.\n- **Activity**: a long row of unlocked achievements wraps onto more lines instead of running off the card."
+						"text": "> Watch a game's live broadcast right on its Store page, pick the shape of profile pictures, and find more of the Store in the theme's look. The client also does less work opening menus and game page panels.\n\n**Store**\n- **Live broadcasts**: the LIVE chip on a game page plays the stream in the theme's viewer, with its chat beside it, Share and Pop out, picture-in-picture and a stats panel; with several streamers, a dropdown picks one. Steam's own player takes over when a stream can't play here.\n- **New pages**: the News Hub, the Points Shop, The Community Recommends and the Discovery Queue page and its window now have the theme's look, and so does Steam's Set a reminder menu.\n- **Plugins**: Augmented Steam's and Achievement Guide's parts on the wishlist and Augmented Steam's on the purchase box use the theme's controls.\n\n**Appearance**\n- **Avatars**: a new setting (Theme settings › Appearance) makes profile pictures Square, Rounded or Circle, in the client and on web pages.\n- **The mark**: the title bar's and Theme settings' logo shows in its own colours.\n\n**Client**\n- **Faster**: opening a menu, Steam rebuilding its menus and opening a game's achievements panel no longer make the window lay itself out again for nothing.\n- **Fixes**: Mark as private's In your library line has the Library icon; the emoticon picker's \"from\" line is in your language."
+					},
+					{
+						"version": "1.7.18",
+						"date": "2026-12-08",
+						"text": "The scroll-to-top ring now matches the Corners setting on every page, and changes the moment you pick another.\n\n**Store and Community**\n- **Scroll to top**: the ring keeps the button's corners on Store and Community pages, where it could keep the default ones, and follows a Corners change at once, without a reload or a scroll. The library game page's button too."
+					},
+					{
+						"version": "1.7.17",
+						"date": "2026-12-08",
+						"text": "The scroll-to-top button's progress ring keeps to the button's shape with every Corners setting.\n\n**Store and Community**\n- **Scroll to top**: with Square or Sharp corners, the ring that shows how far down the page you are follows the button's edge instead of bulging past its corners. The library game page's button too."
+					},
+					{
+						"version": "1.7.16",
+						"date": "2026-12-07",
+						"text": "Two Community fixes from your reports: the Friends page's Add a Friend button is centred, and a friend's many achievements stay inside their card in the Activity feed.\n\n**Community**\n- **Friends**: Add a Friend's label sits centred in its button.\n- **Activity**: a long row of unlocked achievements wraps onto more lines instead of running off the card."
 					},
 					{
 						"version": "1.7.15",
 						"date": "2026-12-07",
 						"text": "Fixes from your reports: Home's stage keeps switching games, the settings windows come forward when asked for, and the emoji picker no longer flickers.\n\n**Home**\n- **Auto-switch**: games keep switching even when the timer under the thumbnail stalls, which could leave one game up for good.\n\n**Settings windows**\n- **Brought forward**: asking for Redline Settings or the Library Manager while its window is open brings it to the front, and a window opened from another now opens on top of it.\n- **Library Manager window**: Steam Enhanced's row, Customize and the Redline settings button work there again.\n\n**Chat**\n- **Emoji picker**: pointing at an emoticon no longer makes the emoticons shrink and the picker flicker.\n\n**Community**\n- **Profile**: on your own profile with no featured badge, Steam's text fits inside its box."
-					},
-					{
-						"version": "1.7.14",
-						"date": "2026-12-07",
-						"text": "The game page's Copy stat looks like the play bar's other stats, and Steam's own copy row no longer shows under the bar.\n\n**Game page**\n- **Copy**: a family icon, its label over whose copy it is, as the other stats; Steam's \"Change preferred copy\" row under the bar is hidden for good."
-					},
-					{
-						"version": "1.7.13",
-						"date": "2026-12-06",
-						"text": "Window backdrop can leave Store and Community pages their own look, and Steam Families' copy row no longer makes the game page's play bar taller.\n\n**Window backdrop**\n- **Backdrop on web pages**: Browser look keeps the game's art around the page and on the client, and leaves a Store or Community page its own ground (Theme settings › Appearance).\n\n**Game page**\n- **Copy**: in a Steam Family with more than one copy of a game, whose copy you play shows as a stat in the play bar, with a Change that opens Steam's own chooser. The bar keeps one height, so the achievements card keeps the room for its rows.\n- **Achievement rows**: in a short card the recent unlocks step aside when that makes room for another row of icons."
-					},
-					{
-						"version": "1.7.12",
-						"date": "2026-12-06",
-						"text": "Two new looks for the game page's play bar and main button, fewer whole-page restyles in the client and on Store and Community pages, and a Downloads page that stays quiet when nothing is downloading.\n\n**Game page**\n- **Play bar**: in its frosted card as before, or Open, straight on the game's art (Theme settings › Library).\n- **Play button**: Solid as before, or Tint, a faint wash of its state's colour with the icon in that colour, on game pages and Home's stage alike.\n- **Recordings and Screenshots**: two across, big enough to see, their length chips in the corner.\n\n**Faster**\n- **No whole-page restyles**: rules that made the browser restyle a whole window every time anything was added to it now key on the parts they style, in the client (chats, the game list, Library Home, game pages, dialogs) and on Store account pages, Community hubs, guides, discussions, profiles and the wishlist.\n- **Home and scroll bars**: Home's stage no longer forces a layout while Steam builds the page, and scroll bars read every box before changing any.\n\n**Downloads**\n- **Nothing downloading**: just the empty state, in a rounded square with the title bar's downloads icon, without the zeroed speed figures and empty graph.\n\n**Fixes**\n- **Readable hover rows**: faint text on hovered and selected rows of the inventory, item store, recommender, friends pages and review chips meets AA contrast.\n- **Achievement tiers**: their names are escaped in the theme's markup, so no translation can break it."
 					}
 				]
 			},
@@ -5217,18 +5217,24 @@
 			"author": "nasakura",
 			"repository": "https://github.com/yingzeliangzi/Threshold-Miku-Light",
 			"license": null,
-			"version": "2.1.0",
-			"released": "2026-11-30T06:55:38Z",
+			"version": "2.1.1",
+			"released": "2026-12-08T07:14:58Z",
 			"stars": 3,
 			"image": "https://raw.githubusercontent.com/yingzeliangzi/Threshold-Miku-Light/main/screenshots/preview-splash.jpg",
 			"download": {
-				"url": "https://codeload.github.com/yingzeliangzi/Threshold-Miku-Light/zip/d47a44d922e5fd4a751238de04813a8bb637ed11",
-				"commit": "d47a44d922e5fd4a751238de04813a8bb637ed11"
+				"url": "https://codeload.github.com/yingzeliangzi/Threshold-Miku-Light/zip/9a9022e88b97d349229e252236a6294c2c4c4f17",
+				"commit": "9a9022e88b97d349229e252236a6294c2c4c4f17"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases",
 				"versions": [
+					{
+						"version": "2.1.1",
+						"date": "2026-12-08",
+						"text": "The friends list's right-click menus and the dialogs opened from it are light now, the top of the Downloads page is light glass again while a game downloads, and the custom cursor also shows over window title bars. Collapsing a big friend group no longer freezes the list for seconds.\n好友列表的右键菜单和从好友列表打开的对话框改为浅色，下载页顶部在下载时重新显示为浅色毛玻璃，窗口标题栏上也显示自定义指针。折叠人数很多的好友分组时不再卡住几秒。\n\n### What's new\n- **Friends list menus**: right-click a friend and the menu is light, including the Manage / Trading submenus and your own status menu; the block for the game a friend is playing (game name, Join game, Launch game …) is light aqua with teal play icons. The menus are no longer cut off at the bottom or right\n- **Friends list dialogs**: Change nickname, Create / assign category, Edit profile name and the other dialogs opened from the friends list are light; the friend picker shows chosen friends as teal chips, without a dark fade along the window edges\n- **Friends list speed**: collapsing a large group (e.g. 200 offline friends) takes about 30 ms instead of several seconds\n- **Title bars**: the custom cursor now also shows over the title bar of every Steam window. The skin moves the window itself: drag to move, double-click to maximise / restore, drag a maximised window to restore it, drop it at the top of the screen to maximise. Dragging to the left / right edge does not snap the window (Win + ← / → still does), and right-clicking the title bar shows no window menu\n- **Game page**: comments on a screenshot sit in a light panel, and the award / like / comment buttons stay under the screenshot; the frame-rate sharing prompt, the review prompt and the Write a review dialog are light\n- **Downloads**: the top of the page is light glass again while a game is downloading (it had turned grey since v.2.0.3); the game artwork fades out smoothly instead of ending in a hard edge across the speed graph; the time remaining is readable; the progress bar in the bottom bar is teal instead of blue on black\n\n### Install\n1. Download `Miku.zip` below, extract it and put the `Miku` folder in `Steam\\steamui\\skins\\` (overwrite an older version)\n2. SFP → Settings → Steam Skin → choose **Miku** and enable **Inject CSS** and **Inject JS** (Redline: choose **Threshold-Miku-Light**). Inject JS is needed for the title-bar cursor and for the friend menus to fit\n3. Fully quit Steam and start it again\n\n---\n\n### 更新内容\n- **好友右键菜单**：右键好友弹出的菜单改为浅色，包括「管理」「交易」等子菜单和自己的状态菜单；好友正在玩的游戏一栏（游戏名、加入游戏、启动游戏…）改为浅青色，播放图标为青色。菜单不再被截掉底部或右侧\n- **好友对话框**：修改昵称、创建 / 设置分类、编辑个人资料名称等从好友列表打开的对话框改为浅色；好友选择器中已选的好友显示为青色标签，窗口上下边缘不再有深色渐变\n- **好友列表速度**：折叠人数很多的分组（例如 200 位离线好友）从几秒降到约 30 毫秒\n- **标题栏**：所有 Steam 窗口的标题栏上也显示自定义指针。窗口改由皮肤自己移动：拖动可移动窗口，双击最大化 / 还原，拖动最大化的窗口时会还原，拖到屏幕顶部时最大化。拖到屏幕左右边缘不会贴靠半屏（Win + ← / → 仍然可以），右键标题栏也没有窗口菜单\n- **游戏详情**：截图下的评论改为浅色面板，奖赏 / 点赞 / 评论按钮留在截图下方；帧率分享提示、评测提示和「撰写评测」对话框改为浅色\n- **下载页**：下载时页面顶部重新显示为浅色毛玻璃（自 v.2.0.3 起变成了灰色）；游戏横幅平滑渐隐，不再在速度图中间留下硬边；「预计剩余时间」看得清；底栏的下载进度条改为青色，不再是黑底蓝条\n\n### 安装\n1. 下载下方的 `Miku.zip`，解压得到 `Miku` 文件夹，放入 `Steam\\steamui\\skins\\`（已装旧版的直接覆盖）\n2. SFP → Settings → Steam Skin → 选择 **Miku**，勾选 **注入CSS** 和 **注入JS**（Redline 选择 **Threshold-Miku-Light**）。标题栏指针和好友菜单的大小需要勾选注入JS\n3. 完全退出 Steam 后重新打开",
+						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.1.1"
+					},
 					{
 						"version": "2.1.0",
 						"date": "2026-11-28",
@@ -5252,12 +5258,6 @@
 						"date": "2026-11-17",
 						"text": "The Downloads page is calmer: the queue sits on one glass sheet instead of a stack of white strips, and dragging games to reorder them lines up with the pointer again.\n下载页更清爽了：队列放在一整张玻璃面板上，不再是一条条白底；拖动排序时游戏重新跟随鼠标。\n\n### What's new\n- **Downloads page**: Up Next, Scheduled, Unscheduled and Completed share one continuous frosted glass sheet with teal section headings. Rows have no box of their own and light up in aqua on hover; the \"no downloads waiting\" message is a single grey line\n- **Drag to reorder**: the dragged game follows the pointer again (it had landed far below it). The lifted game is a white card, and drop targets are outlined in teal with a light aqua fill instead of Steam blue and navy\n\n### Install\n1. Download `Miku.zip` below, extract it and put the `Miku` folder in `Steam\\steamui\\skins\\` (overwrite an older version)\n2. SFP → Settings → Steam Skin → choose **Miku** and enable **Inject CSS** and **Inject JS** (Redline: choose **Threshold-Miku-Light**)\n3. Fully quit Steam and start it again\n\n---\n\n### 更新内容\n- **下载页**：「接下来」「已计划」「未计划」「已完成」统一放在一整张毛玻璃面板上，分区标题为青色；每一行不再单独成框，鼠标停留时显示浅青高亮；空队列提示改为一行灰字\n- **拖动排序**：拖动的游戏重新跟随鼠标（之前会跑到鼠标下方很远的位置）；拖动中的游戏为白色卡片，可放置区域为青色边框和浅青底，不再是 Steam 的蓝框和深蓝底\n\n### 安装\n1. 下载下方的 `Miku.zip`，解压得到 `Miku` 文件夹，放入 `Steam\\steamui\\skins\\`（已装旧版的直接覆盖）\n2. SFP → Settings → Steam Skin → 选择 **Miku**，勾选 **注入CSS** 和 **注入JS**（Redline 选择 **Threshold-Miku-Light**）\n3. 完全退出 Steam 后重新打开",
 						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.0.3"
-					},
-					{
-						"version": "2.0.2",
-						"date": "2026-11-16",
-						"text": "The store background now shows the first time too, and the remaining dark or grey spots on game pages, in Recordings & Screenshots and in the activation dialog are light.\n第一次打开商店时背景也能正常显示了；游戏详情、录像与截图、激活提示里剩下的深色块和灰字都改为浅色。\n\n### What's new\n- **Store / community**: the first store or community page opened after the library kept Steam's navy background, because Steam won't load skin files into that one page. `js/steam.js` now reloads it once automatically\n- **Library**: the search box (once clicked) and the selected game no longer turn near-black on hover\n- **Reviews**: the strip above a review (Recommended / hours played) is a light aqua layer instead of dark grey; review text, likes and comments are dark, both in the Review card and in the activity feed (yours and friends')\n- **Activity feed**: status posts, captions, badges, video titles and text-only news use dark text; the square shadow box nested inside each rounded card is gone\n- **Game page**: the post-game summary is a light glass card, and the trading-card badge strip and achievement bar follow the theme (the bar had turned Steam blue on black after a Steam update)\n- **Recordings & Screenshots**: the card shown while hovering a screenshot is light, and the cloud on uploaded screenshots is white with a dark edge, visible on dark shots\n- **Product activation**: the game's name in \"Activation successful\" is highlighted again (teal)\n- **Popup windows**: Recordings & Screenshots, Properties and similar windows no longer show a square corner behind a rounded border\n- **Sign-in window**: a Steam update renamed the sign-in form's classes; the skin uses the new names\n\n### Install\n1. Download `Miku.zip` below, extract it and put the `Miku` folder in `Steam\\steamui\\skins\\` (overwrite an older version)\n2. SFP → Settings → Steam Skin → choose **Miku** and enable **Inject CSS** and **Inject JS** (Redline: choose **Threshold-Miku-Light**)\n3. Fully quit Steam and start it again\n\n---\n\n### 更新内容\n- **商店 / 社区**：从库切过去后打开的第一个商店或社区页面仍是 Steam 的深蓝底，因为 Steam 不让皮肤文件加载进这一页。现在 `js/steam.js` 会自动把它重载一次\n- **库**：搜索框（点击后）和选中的游戏在鼠标停留时不再变成近黑色\n- **评测**：评测上方的推荐与否 / 游戏时长一栏改为浅青色半透明层（原为深灰）；右侧评测卡片和动态里的评测（自己和好友的）正文、点赞和评论数都改为深色字\n- **动态**：状态、截图说明、徽章、视频标题和纯文字新闻改为深色字；去掉圆角卡片里嵌套的直角阴影框\n- **游戏详情**：游戏结束后概要改为浅色玻璃卡片，集换式卡牌的徽章栏和实绩进度条跟随主题（Steam 更新后进度条变成了黑底蓝条）\n- **录像与截图**：鼠标停在截图上弹出的信息框改为浅色，已上传截图的小云朵改为白色带深色描边，暗色截图上也看得清\n- **激活产品**：「激活成功」提示中的游戏名重新以青色高亮\n- **弹出窗口**：录像与截图、游戏属性等窗口不再在圆角边框后露出直角\n- **登录窗口**：Steam 更新后登录表单的 class 名称改变，已更新为新的名称\n\n### 安装\n1. 下载下方的 `Miku.zip`，解压得到 `Miku` 文件夹，放入 `Steam\\steamui\\skins\\`（已装旧版的直接覆盖）\n2. SFP → Settings → Steam Skin → 选择 **Miku**，勾选 **注入CSS** 和 **注入JS**（Redline 选择 **Threshold-Miku-Light**）\n3. 完全退出 Steam 后重新打开",
-						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.0.2"
 					}
 				]
 			},
@@ -5552,7 +5552,7 @@
 			"license": null,
 			"version": "2.3.0",
 			"released": "2026-12-02T10:21:09Z",
-			"stars": 193,
+			"stars": 194,
 			"image": "https://raw.githubusercontent.com/ricewind012/win95-themes/master/assets/preview/steam/main-window.png",
 			"download": {
 				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/c8a51414270c25af027c3d75ddd2f24afdbf8a9f",
@@ -5646,7 +5646,7 @@
 			"license": null,
 			"version": "2026.11.25",
 			"released": "2026-11-26T06:57:07Z",
-			"stars": 141,
+			"stars": 142,
 			"image": "https://raw.githubusercontent.com/yurisuika/Zehn/refs/heads/assets/splash.gif",
 			"download": {
 				"url": "https://codeload.github.com/yurisuika/Zehn/zip/0d73ec7eb25ad95e64ffa7b2f1f530960e93b3be",
