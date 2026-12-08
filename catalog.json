@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-08T15:47:52.717Z",
+	"generated": "2026-12-08T23:47:35.196Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1588,7 +1588,7 @@
 			"license": "GPL-3.0",
 			"version": "0.67.15",
 			"released": "2026-12-08T15:45:09Z",
-			"stars": 1,
+			"stars": 2,
 			"tags": [
 				"library",
 				"organize",
@@ -3103,18 +3103,24 @@
 			"author": "Fina",
 			"repository": "https://github.com/Fisnetia/lumina",
 			"license": null,
-			"version": "1.0.3",
-			"released": "2026-12-05T20:05:27Z",
+			"version": "1.1.0",
+			"released": "2026-12-08T21:09:51Z",
 			"stars": 0,
 			"image": "https://raw.githubusercontent.com/Fisnetia/lumina/main/.github/cover.webp",
 			"download": {
-				"url": "https://codeload.github.com/Fisnetia/lumina/zip/3c78157b906737be5046a9f4b0cb5868b148f63d",
-				"commit": "3c78157b906737be5046a9f4b0cb5868b148f63d"
+				"url": "https://codeload.github.com/Fisnetia/lumina/zip/b445a3d6fa67d75d5d1e330fb70530189565819a",
+				"commit": "b445a3d6fa67d75d5d1e330fb70530189565819a"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/Fisnetia/lumina/releases",
 				"versions": [
+					{
+						"version": "1.1.0",
+						"date": "2026-12-08",
+						"text": "- Fix pictures not showing in chats\n- Redesign chat window: floating message box, upload card, voice chat bar, emoticon picker and reactions\n- New animations for messages, the message box and chat tabs\n- Player hover card: rounded corners, opens next to the avatar\n- Improved visibility of timestamps, nicknames and your own messages",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.0"
+					},
 					{
 						"version": "1.0.3",
 						"date": "2026-12-05",
@@ -4800,22 +4806,27 @@
 			"author": "NVHT",
 			"repository": "https://github.com/NVHT/Steam-Enhanced",
 			"license": "MIT",
-			"version": "1.7.19",
-			"released": "2026-12-08T05:08:00Z",
-			"stars": 25,
+			"version": "1.7.20",
+			"released": "2026-12-08T20:50:49Z",
+			"stars": 26,
 			"image": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/main/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/55d6da36778d3de8188dbd0cba09570112a1a33f",
-				"commit": "55d6da36778d3de8188dbd0cba09570112a1a33f"
+				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/a9488c4226f99d6432c72aa4b98149fe0b6d48a7",
+				"commit": "a9488c4226f99d6432c72aa4b98149fe0b6d48a7"
 			},
 			"notes": {
 				"source": "changelog",
-				"url": "https://github.com/NVHT/Steam-Enhanced/blob/55d6da36778d3de8188dbd0cba09570112a1a33f/CHANGELOG.md",
+				"url": "https://github.com/NVHT/Steam-Enhanced/blob/a9488c4226f99d6432c72aa4b98149fe0b6d48a7/CHANGELOG.md",
 				"versions": [
 					{
-						"version": "1.7.19",
+						"version": "1.7.20",
 						"date": "",
-						"text": "> Watch a game's live broadcast right on its Store page, pick the shape of profile pictures, and find more of the Store in the theme's look. The client also does less work opening menus and game page panels.\n\n**Store**\n- **Live broadcasts**: the LIVE chip on a game page plays the stream in the theme's viewer, with its chat beside it, Share and Pop out, picture-in-picture and a stats panel; with several streamers, a dropdown picks one. Steam's own player takes over when a stream can't play here.\n- **New pages**: the News Hub, the Points Shop, The Community Recommends and the Discovery Queue page and its window now have the theme's look, and so does Steam's Set a reminder menu.\n- **Plugins**: Augmented Steam's and Achievement Guide's parts on the wishlist and Augmented Steam's on the purchase box use the theme's controls.\n\n**Appearance**\n- **Avatars**: a new setting (Theme settings › Appearance) makes profile pictures Square, Rounded or Circle, in the client and on web pages.\n- **The mark**: the title bar's and Theme settings' logo shows in its own colours.\n\n**Client**\n- **Faster**: opening a menu, Steam rebuilding its menus and opening a game's achievements panel no longer make the window lay itself out again for nothing.\n- **Fixes**: Mark as private's In your library line has the Library icon; the emoticon picker's \"from\" line is in your language."
+						"text": "> Store game pages are now built of cards, and can show the game's own logo instead of its name. Pick which Store and Community pages the theme restyles, and find a batch of fixes from your reports on Community pages, in the tray and on the game page.\n\n**Store**\n- **Game pages in cards**: below the media, the page reads as two columns of cards: the Buy card, DLC, events, About, requirements and the right column's blocks. Blocks Steam leaves empty no longer leave a gap or a blank card.\n- **Game title**: a new setting (Theme settings › Web pages) shows a game page's title as its name, the game's own logo, or the logo with the name under it.\n- **Front page**: the featured slides show each game's logo, trimmed of its empty margins, or its title when it has none.\n- **Faster**: price chips cost the page less work each time it restyles.\n\n**Community**\n- **Discussions**: a topic's first post keeps its author and date beside the avatar; its Quote and Award buttons use the theme's icons, and replies are cards like the first post.\n- **Friends**: the side menu has the theme's icons and no underline on hover; Add a Friend is centred and each friend's picture has its status ring.\n- **Inventory**: the game tabs centre their icon, name and count.\n\n**Client**\n- **Themed pages**: Theme settings › Web pages › Sites picks which Store and Community page groups the theme restyles; the rest look as Steam draws them.\n- **Theme settings**: open in a window, an overlay or a panel beside the rail (Redline › Theme settings open in); Settings search appears only in Steam's Settings window, not in plugins' windows.\n- **Fixes**: the tray's Friends opens the Friends window with Steam closed to the tray; a long collection name in the game list shows whole on hover, its count centred; the splash's panels match Home's.\n\n**Plugins**\n- **Easy SteamGrid**: its buttons sit among the tools in the theme's look instead of over Home's Add shelf, its Home menu gathers collections into one submenu that scrolls, and its picker window has the theme's look.\n- **HowLongToBeat**: the plugin's empty placeholder no longer shows over a game's art when HowLongToBeat has no times for it."
+					},
+					{
+						"version": "1.7.19",
+						"date": "2026-12-08",
+						"text": "Watch a game's live broadcast right on its Store page, pick the shape of profile pictures, and find more of the Store in the theme's look. The client also does less work opening menus and game page panels.\n\n**Store**\n- **Live broadcasts**: the LIVE chip on a game page plays the stream in the theme's viewer, with its chat beside it, Share and Pop out, picture-in-picture and a stats panel; with several streamers, a dropdown picks one. Steam's own player takes over when a stream can't play here.\n- **New pages**: the News Hub, the Points Shop, The Community Recommends and the Discovery Queue page and its window now have the theme's look, and so does Steam's Set a reminder menu.\n- **Plugins**: Augmented Steam's and Achievement Guide's parts on the wishlist and Augmented Steam's on the purchase box use the theme's controls.\n\n**Appearance**\n- **Avatars**: a new setting (Theme settings › Appearance) makes profile pictures Square, Rounded or Circle, in the client and on web pages.\n- **The mark**: the title bar's and Theme settings' logo shows in its own colours.\n\n**Client**\n- **Faster**: opening a menu, Steam rebuilding its menus and opening a game's achievements panel no longer make the window lay itself out again for nothing.\n- **Fixes**: Mark as private's In your library line has the Library icon; the emoticon picker's \"from\" line is in your language."
 					},
 					{
 						"version": "1.7.18",
@@ -4831,11 +4842,6 @@
 						"version": "1.7.16",
 						"date": "2026-12-07",
 						"text": "Two Community fixes from your reports: the Friends page's Add a Friend button is centred, and a friend's many achievements stay inside their card in the Activity feed.\n\n**Community**\n- **Friends**: Add a Friend's label sits centred in its button.\n- **Activity**: a long row of unlocked achievements wraps onto more lines instead of running off the card."
-					},
-					{
-						"version": "1.7.15",
-						"date": "2026-12-07",
-						"text": "Fixes from your reports: Home's stage keeps switching games, the settings windows come forward when asked for, and the emoji picker no longer flickers.\n\n**Home**\n- **Auto-switch**: games keep switching even when the timer under the thumbnail stalls, which could leave one game up for good.\n\n**Settings windows**\n- **Brought forward**: asking for Redline Settings or the Library Manager while its window is open brings it to the front, and a window opened from another now opens on top of it.\n- **Library Manager window**: Steam Enhanced's row, Customize and the Redline settings button work there again.\n\n**Chat**\n- **Emoji picker**: pointing at an emoticon no longer makes the emoticons shrink and the picker flicker.\n\n**Community**\n- **Profile**: on your own profile with no featured badge, Steam's text fits inside its box."
 					}
 				]
 			},
@@ -4849,18 +4855,33 @@
 			"author": "FalconFo",
 			"repository": "https://github.com/FalconFo/steam-oled",
 			"license": null,
-			"version": "0.8.0-beta.1",
-			"released": "2026-12-04T10:16:49Z",
+			"version": "0.9.0-beta.1",
+			"released": "2026-12-08T17:17:37Z",
 			"stars": 0,
 			"image": "https://raw.githubusercontent.com/FalconFo/steam-oled/main/media/gamepage.png",
 			"download": {
-				"url": "https://codeload.github.com/FalconFo/steam-oled/zip/1b92c101539dbe150f2134d09c2f1f439a40368e",
-				"commit": "1b92c101539dbe150f2134d09c2f1f439a40368e"
+				"url": "https://codeload.github.com/FalconFo/steam-oled/zip/b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
+				"commit": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/FalconFo/steam-oled/commits/main",
 				"commits": [
+					{
+						"sha": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
+						"date": "2026-12-08",
+						"message": "0.9 BETA release"
+					},
+					{
+						"sha": "4eb45993f97fad177cde726fb7726b779c544cbd",
+						"date": "2026-12-08",
+						"message": "BETA 0.9 release"
+					},
+					{
+						"sha": "45951b8b5577932cbe34b08742f45f36f9a93cbd",
+						"date": "2026-12-08",
+						"message": "0.9 BETA release"
+					},
 					{
 						"sha": "1b92c101539dbe150f2134d09c2f1f439a40368e",
 						"date": "2026-12-04",
@@ -5612,7 +5633,7 @@
 			"license": "GPL-3.0",
 			"version": "1.2.0",
 			"released": "2026-12-01T03:57:46Z",
-			"stars": 25,
+			"stars": 26,
 			"image": "https://raw.githubusercontent.com/OHHIM/Steam360-Blades/main/images/splash.png",
 			"download": {
 				"url": "https://codeload.github.com/OHHIM/Steam360-Blades/zip/0db0251048b088ca448d2bac576c36e42f0c5020",
@@ -5837,6 +5858,245 @@
 				}
 			},
 			"verified": true
+		},
+		{
+			"id": "jecikjbpiedagpmibmgpfgnkfpomgeok",
+			"name": "alike03's Subscription Info on Steam",
+			"description": "Shows on store pages and in search results which games are in subscriptions such as Game Pass, EA Play and Ubisoft+.",
+			"homepage": "https://aligueler.com/SubscriptionInfo/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "gjhejidajnchnadcangcodljgdmenipa",
+			"name": "Steam Revenue Calculator",
+			"description": "Estimates a game's revenue from its number of reviews, on store pages.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "dimefhnkbbhebmnnhnnaiemghgjkjgpa",
+			"name": "Steam Key Deal Finder",
+			"description": "Shows the best price for a key of the game from other shops, on store pages.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "clegcobheppnnigaaeelfkeomjcngmnh",
+			"name": "AI warning for Steam",
+			"description": "Warns before you buy when a game's page says it uses AI generated content.",
+			"homepage": "https://github.com/seeeeew/aiwarningforsteam",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "fgkeoeoibigdcdkfdckkpodhfhppgdlo",
+			"name": "AI Generated Content Filter for Steam",
+			"description": "Labels, or hides, games that use AI generated content in store searches and lists.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "cdcfacnigofkflfapbbbpjjipgipnoma",
+			"name": "Steam Collection Size Viewer",
+			"description": "Shows the total download size of a Workshop collection.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "fpijccoohfcbgljdmhmklohjfebfjmif",
+			"name": "CS Stats Viewer",
+			"description": "Shows a player's Counter-Strike stats (ESEA, CSStats, Leetify) on Steam profiles.",
+			"overlaps": [
+				"csstats-extension",
+				"leetify-extension",
+				"cs2-profile-stats"
+			],
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "hgapfodjjnkkoebpfbcfhhenkklchngn",
+			"name": "Steamify - Faceit stats checker",
+			"description": "Shows a player's FACEIT level, Elo, stats and recent matches on Steam profiles.",
+			"overlaps": [
+				"alowave.faceit_stats",
+				"cs2-profile-stats"
+			],
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "hebdfnoheiibmkfobehgdbmilckpjjhl",
+			"name": "Steam Achievement Guide",
+			"description": "Shows achievement guides, completion stats and difficulty for the game on store pages.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "ocabaebkfcojookdnihccpcngaaigfan",
+			"name": "Steam Currency Converter",
+			"description": "Converts prices on the store and the market to the currency you choose.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "lfjdaphbejfpncjfebkbcganmkinhhfl",
+			"name": "Steam Profile Modifier",
+			"description": "Changes how Steam profiles look to you: themes, backgrounds and favourites, kept on this computer only.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "kkgmmlflilcfcogmfpnhakfamdkdcbpl",
+			"name": "AutoScroll 2.0",
+			"description": "Scrolls pages by themselves with a middle click, as in other browsers.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "djbgadolfboockbofalipohdncimebic",
+			"name": "Animalese Typing",
+			"description": "Plays an Animal Crossing style voice sound for every key you type.",
+			"homepage": "https://github.com/joshxviii/animalese-typing",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "ndcooeababalnlpkfedmmbbbgkljhpjf",
+			"name": "ScriptCat",
+			"description": "Runs user scripts on the web pages opened in Steam, like Tampermonkey.",
+			"homepage": "https://scriptcat.org/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-09"
+				},
+				"windows-beta": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
+		},
+		{
+			"id": "cmeakgjggjdlcpncigglobpjbkabhmjl",
+			"name": "Steam Inventory Helper",
+			"description": "Tools for the Steam inventory and market: prices, quick selling, offers and more.",
+			"issues": {
+				"english": "Some features fail because Steam changed its inventory page, such as selling from the inventory. The menus and the market prices work.",
+				"italian": "Alcune funzioni non vanno perché Steam ha cambiato la pagina dell'inventario, come la vendita dall'inventario. I menu e i prezzi del mercato funzionano.",
+				"brazilian": "Alguns recursos falham porque a Steam mudou a página do inventário, como vender pelo inventário. Os menus e os preços do mercado funcionam.",
+				"bulgarian": "Някои функции не работят, защото Steam промени страницата на инвентара, например продажбата от инвентара. Менютата и цените от пазара работят.",
+				"danish": "Nogle funktioner virker ikke, fordi Steam har ændret lagersiden, fx salg fra lageret. Menuerne og markedspriserne virker.",
+				"dutch": "Sommige functies werken niet omdat Steam de inventarispagina heeft veranderd, zoals verkopen vanuit de inventaris. De menu’s en marktprijzen werken.",
+				"french": "Certaines fonctions échouent car Steam a modifié la page de l'inventaire, comme la vente depuis l'inventaire. Les menus et les prix du marché fonctionnent.",
+				"german": "Einige Funktionen gehen nicht, weil Steam die Inventarseite geändert hat, etwa das Verkaufen aus dem Inventar. Die Menüs und die Marktpreise funktionieren.",
+				"hungarian": "Néhány funkció nem működik, mert a Steam megváltoztatta a leltár oldalát, például az eladás a leltárból. A menük és a piaci árak működnek.",
+				"indonesian": "Beberapa fitur gagal karena Steam mengubah halaman inventaris, misalnya menjual dari inventaris. Menu dan harga pasar berfungsi.",
+				"japanese": "Steam がインベントリのページを変更したため、インベントリからの販売など一部の機能が動きません。メニューとマーケット価格は動作します。",
+				"koreana": "Steam이 인벤토리 페이지를 바꿔서 인벤토리에서 판매하기 등 일부 기능이 작동하지 않습니다. 메뉴와 장터 가격은 작동합니다.",
+				"latam": "Algunas funciones fallan porque Steam cambió la página del inventario, como vender desde el inventario. Los menús y los precios del mercado funcionan.",
+				"polish": "Niektóre funkcje nie działają, bo Steam zmienił stronę ekwipunku, np. sprzedaż z ekwipunku. Menu i ceny z rynku działają.",
+				"russian": "Некоторые функции не работают, потому что Steam изменил страницу инвентаря, например продажа из инвентаря. Меню и цены торговой площадки работают.",
+				"schinese": "由于 Steam 更改了库存页面，部分功能无法使用，例如从库存出售。菜单和市场价格正常。",
+				"spanish": "Algunas funciones fallan porque Steam ha cambiado la página del inventario, como vender desde el inventario. Los menús y los precios del mercado funcionan.",
+				"swedish": "Vissa funktioner fungerar inte eftersom Steam har ändrat inventariesidan, till exempel att sälja från inventariet. Menyerna och marknadspriserna fungerar.",
+				"tchinese": "由於 Steam 更改了物品庫頁面，部分功能無法使用，例如從物品庫出售。選單和市集價格正常。",
+				"turkish": "Steam envanter sayfasını değiştirdiği için envanterden satış gibi bazı özellikler çalışmıyor. Menüler ve pazar fiyatları çalışıyor.",
+				"ukrainian": "Деякі функції не працюють, бо Steam змінив сторінку інвентарю, наприклад продаж з інвентарю. Меню та ціни торгового майданчика працюють.",
+				"vietnamese": "Một số tính năng không hoạt động vì Steam đã thay đổi trang kho đồ, chẳng hạn bán từ kho đồ. Các menu và giá chợ vẫn hoạt động."
+			},
+			"tested": {}
 		}
 	]
 }
