@@ -662,7 +662,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/achievement-groups.jpg?v=a97d2150"
 		},
 		{
 			"id": "cs2-profile-stats",
@@ -703,7 +704,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/cs2-profile-stats.jpg?v=a45f78c6"
 		},
 		{
 			"id": "csstats-extension",
@@ -762,7 +764,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/csstats-extension.jpg?v=b371e10b"
 		},
 		{
 			"id": "dotastats",
@@ -797,7 +800,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/dotastats.jpg?v=ff907d0c"
 		},
 		{
 			"id": "alowave.faceit_stats",
@@ -902,7 +906,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/steam-game-renamer.jpg?v=1021ed33"
 		},
 		{
 			"id": "global_launch_options",
@@ -942,7 +947,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/global_launch_options.jpg?v=3d0e4f3a"
 		},
 		{
 			"id": "gratitude",
@@ -1000,7 +1006,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/gratitude.jpg?v=88ce06fd"
 		},
 		{
 			"id": "hltb-for-millennium",
@@ -1058,7 +1065,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/hltb-for-millennium.jpg?v=7ab30feb"
 		},
 		{
 			"id": "leetify-extension",
@@ -1117,7 +1125,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/leetify-extension.jpg?v=567f1412"
 		},
 		{
 			"id": "playercount-badge",
@@ -1151,7 +1160,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/playercount-badge.jpg?v=54370e54"
 		},
 		{
 			"id": "proton_universal_prefix",
@@ -1192,7 +1202,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/proton_universal_prefix.jpg?v=a32cd313"
 		},
 		{
 			"id": "protondb-plus",
@@ -1275,7 +1286,8 @@
 				"protondb-extension",
 				"arewelinuxyet",
 				"proton-prefix-browser"
-			]
+			],
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/protondb-plus.jpg?v=4af210e4"
 		},
 		{
 			"id": "recent-chats",
@@ -1332,7 +1344,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/recent-chats.jpg?v=b1b70c85"
 		},
 		{
 			"id": "RSS-feed-in-whats-new",
@@ -1390,7 +1403,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/RSS-feed-in-whats-new.jpg?v=173f75fe"
 		},
 		{
 			"id": "sc-battery",
@@ -1462,7 +1476,8 @@
 				"linux-beta": {
 					"version": "0.1.4"
 				}
-			}
+			},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/sc-battery.jpg?v=0e60315e"
 		},
 		{
 			"id": "size-on-disk",
@@ -1520,7 +1535,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/size-on-disk.jpg?v=db96fd86"
 		},
 		{
 			"id": "steam-share",
@@ -1560,7 +1576,8 @@
 					}
 				]
 			},
-			"tested": {}
+			"tested": {},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/steam-share.jpg?v=3395c64b"
 		},
 		{
 			"id": "universal-game-importer",
@@ -1633,7 +1650,8 @@
 				"linux-beta": {
 					"version": "0.67.14"
 				}
-			}
+			},
+			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/universal-game-importer.jpg?v=cb287bd2"
 		}
 	],
 	"themes": [
