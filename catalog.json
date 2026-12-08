@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-07T23:55:28.892Z",
+	"generated": "2026-12-08T00:34:28.033Z",
 	"tags": [
 		{
 			"id": "where",
@@ -661,7 +661,8 @@
 						"url": "https://github.com/BossSloth/SteamHunter-plugin/releases/tag/v2.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "cs2-profile-stats",
@@ -701,7 +702,8 @@
 						"url": "https://github.com/Shightrox/millennium-cs2-profile-stats/releases/tag/v0.4.4"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "csstats-extension",
@@ -759,7 +761,8 @@
 						"url": "https://github.com/TOR968/csstats-extension/releases/tag/v1.0.1"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "dotastats",
@@ -793,7 +796,8 @@
 						"url": "https://github.com/BambooFury/Dota-Stats/releases/tag/2.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "alowave.faceit_stats",
@@ -839,7 +843,8 @@
 						"url": "https://github.com/alowave/millennium-faceit-stats/releases/tag/release-v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "steam-game-renamer",
@@ -896,7 +901,8 @@
 						"url": "https://github.com/Inceptofn/Steam-GameRenamer-Plugin/releases/tag/v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "global_launch_options",
@@ -935,7 +941,8 @@
 						"url": "https://github.com/BlafKing/steam-global-launch-options/releases/tag/v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "gratitude",
@@ -992,7 +999,8 @@
 						"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/tag/v1.3.1"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "hltb-for-millennium",
@@ -1049,7 +1057,8 @@
 						"url": "https://github.com/jcdoll/hltb-millennium-plugin/releases/tag/v2.0.2"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "leetify-extension",
@@ -1107,7 +1116,8 @@
 						"url": "https://github.com/TOR968/leetify-extension/releases/tag/v2.1.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "playercount-badge",
@@ -1140,7 +1150,8 @@
 						"url": "https://github.com/swindlesmccoop/playercount-badge/releases/tag/v1.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "proton_universal_prefix",
@@ -1180,7 +1191,8 @@
 						"url": "https://github.com/BlafKing/steam-proton-universal/releases/tag/v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "protondb-plus",
@@ -1239,6 +1251,21 @@
 						"url": "https://github.com/GFocacetti/protondb-plus/releases/tag/v1.0.3"
 					}
 				]
+			},
+			"own": true,
+			"tested": {
+				"windows-stable": {
+					"version": "1.0.7"
+				},
+				"windows-beta": {
+					"version": "1.0.7"
+				},
+				"linux-stable": {
+					"version": "1.0.7"
+				},
+				"linux-beta": {
+					"version": "1.0.7"
+				}
 			},
 			"supersedes": [
 				"com.unicxrn.protondb",
@@ -1304,7 +1331,8 @@
 						"url": "https://github.com/Alex979/Steam-Recent-Chats-plugin/releases/tag/v0.3.1"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "RSS-feed-in-whats-new",
@@ -1361,7 +1389,8 @@
 						"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/tag/v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "sc-battery",
@@ -1418,6 +1447,21 @@
 						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1"
 					}
 				]
+			},
+			"own": true,
+			"tested": {
+				"windows-stable": {
+					"version": "0.1.4"
+				},
+				"windows-beta": {
+					"version": "0.1.4"
+				},
+				"linux-stable": {
+					"version": "0.1.4"
+				},
+				"linux-beta": {
+					"version": "0.1.4"
+				}
 			}
 		},
 		{
@@ -1475,7 +1519,8 @@
 						"url": "https://github.com/k0d13/steam-size-on-disk/releases/tag/v1.2.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "steam-share",
@@ -1514,7 +1559,8 @@
 						"url": "https://github.com/wopln/Steam-Share/releases/tag/v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "universal-game-importer",
@@ -1572,6 +1618,21 @@
 						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.10"
 					}
 				]
+			},
+			"own": true,
+			"tested": {
+				"windows-stable": {
+					"version": "0.67.14"
+				},
+				"windows-beta": {
+					"version": "0.67.14"
+				},
+				"linux-stable": {
+					"version": "0.67.14"
+				},
+				"linux-beta": {
+					"version": "0.67.14"
+				}
 			}
 		}
 	],
@@ -1627,6 +1688,12 @@
 						"url": "https://github.com/tkashkin/Adwaita-for-Steam/releases/tag/4.1"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "4.5",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -1803,6 +1870,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.7.6",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -1856,6 +1929,12 @@
 						"url": "https://github.com/hatewxb/Aika/releases/tag/v0.1.4"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "0.1.8",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -2031,6 +2110,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.1.1.1.1.1.11",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -2204,6 +2289,12 @@
 						"message": "Update README.md"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.3.61",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -2380,6 +2471,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.1",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -2434,6 +2531,21 @@
 						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.7"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "2.0.9",
+					"released": "2026-12-04T12:21:36Z",
+					"download": {
+						"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/85200067a0b09b95f4f014a5131bb92a7d84750f",
+						"commit": "85200067a0b09b95f4f014a5131bb92a7d84750f"
+					},
+					"date": "2026-12-08"
+				},
+				"windows-beta": {
+					"version": "2.0.11",
+					"date": "2026-12-08"
+				}
 			}
 		},
 		{
@@ -2487,7 +2599,8 @@
 						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.1.1"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "juxtematic",
@@ -2522,6 +2635,12 @@
 						"url": "https://github.com/ricewind012/juxtematic/releases/tag/v1.0.0"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.1.0",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -2696,7 +2815,8 @@
 						"message": "fix(sound): 底栏的「管理下载」「添加游戏」不再误触发好友音效"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "LCARS",
@@ -2784,7 +2904,8 @@
 						"message": "Initial commit"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "steam-leimu",
@@ -2957,7 +3078,8 @@
 						"message": "更新"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "lumina",
@@ -3004,7 +3126,8 @@
 						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.0.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "Material-Theme",
@@ -3178,6 +3301,17 @@
 						"message": "fixes & improves"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.6.0",
+					"released": "2026-12-03T12:20:29Z",
+					"download": {
+						"url": "https://codeload.github.com/kuska1/Material-Theme/zip/b408d08a02842087486d39089cbd81e623023383",
+						"commit": "b408d08a02842087486d39089cbd81e623023383"
+					},
+					"date": "2026-12-08"
+				}
 			}
 		},
 		{
@@ -3352,6 +3486,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -3405,6 +3545,12 @@
 						"url": "https://github.com/ricewind012/aerothemesteam/releases/tag/v1.5.5"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.8.0",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -3460,6 +3606,17 @@
 						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.6.7"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "6.7.1",
+					"released": "2026-11-28T14:23:32Z",
+					"download": {
+						"url": "https://codeload.github.com/SaiyajinK/Minimal-Dark-for-Steam/zip/4d6505bfc6cbde745f061f980c814d05879d758d",
+						"commit": "4d6505bfc6cbde745f061f980c814d05879d758d"
+					},
+					"date": "2026-12-08"
+				}
 			}
 		},
 		{
@@ -3578,6 +3735,12 @@
 						"message": "Mont Black theme v5.2.1"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "5.3.0",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -3722,7 +3885,8 @@
 						"message": "Initial commit"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "NEVKO-UI",
@@ -3895,6 +4059,12 @@
 						"message": "Refresh Update [Still WIP]"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.1.0",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -4071,6 +4241,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "0",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -4124,7 +4300,8 @@
 						"url": "https://github.com/Blackhagwag/PlayStation-5-Theme/releases/tag/v1.8.0"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "simply-dark",
@@ -4298,7 +4475,7 @@
 					}
 				]
 			},
-			"verified": true
+			"tested": {}
 		},
 		{
 			"id": "Steam",
@@ -4473,6 +4650,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -4587,6 +4770,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.0.6",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -4635,7 +4824,8 @@
 						"text": "Two new looks for the game page's play bar and main button, fewer whole-page restyles in the client and on Store and Community pages, and a Downloads page that stays quiet when nothing is downloading.\n\n**Game page**\n- **Play bar**: in its frosted card as before, or Open, straight on the game's art (Theme settings › Library).\n- **Play button**: Solid as before, or Tint, a faint wash of its state's colour with the icon in that colour, on game pages and Home's stage alike.\n- **Recordings and Screenshots**: two across, big enough to see, their length chips in the corner.\n\n**Faster**\n- **No whole-page restyles**: rules that made the browser restyle a whole window every time anything was added to it now key on the parts they style, in the client (chats, the game list, Library Home, game pages, dialogs) and on Store account pages, Community hubs, guides, discussions, profiles and the wishlist.\n- **Home and scroll bars**: Home's stage no longer forces a layout while Steam builds the page, and scroll bars read every box before changing any.\n\n**Downloads**\n- **Nothing downloading**: just the empty state, in a rounded square with the title bar's downloads icon, without the zeroed speed figures and empty graph.\n\n**Fixes**\n- **Readable hover rows**: faint text on hovered and selected rows of the inventory, item store, recommender, friends pages and review chips meets AA contrast.\n- **Achievement tiers**: their names are escaped in the theme's markup, so no translation can break it."
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "steam-oled",
@@ -4673,7 +4863,8 @@
 						"message": "Initial release of STEAM OLED by FalconFo"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "steam-rice",
@@ -4826,7 +5017,8 @@
 						"message": "steam-rice 1.0.0: Linux-rice theme for Steam (Redline)"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "SteamUI-GoldenEra",
@@ -5000,7 +5192,8 @@
 						"message": "Working What's New implementation"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "Threshold-Miku-Light",
@@ -5053,7 +5246,8 @@
 						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.0.2"
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "TsukushiAria-theme",
@@ -5227,6 +5421,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.2.4",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5275,7 +5475,8 @@
 						"text": "- Keep failed review requests retryable; commit pagination cursors only after successful responses.\n- Abort superseded app review requests and reject stale responses before changing results or cursor state.\n- Advance homepage review pagination even when a matching review is found.\n- Render both review views through the same DOM-only formatting allowlist, with native collapsed spoiler disclosures and keyboard focus styles.\n- Measure actual feed grid geometry before scheduling a full resize measurement; partial image batches cannot mark the whole feed current.\n- Merge review observer mutation batches into one pending animation frame.\n- Add scoped, per-document runtime ownership, duplicate-injection guards, and disposal of theme listeners, observers, frames, timers, and review requests.\n- Retain suspended runtimes for browser back/forward cache restoration.\n- Preserve the existing three-lane design and 4800 px homepage cap.\n- Validation: all three local regression suites and JavaScript syntax checks pass. Live Steam visual and performance verification is still required."
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "umi-asanagi-theme",
@@ -5318,6 +5519,12 @@
 						"message": "Initial commit"
 					}
 				]
+			},
+			"tested": {
+				"windows-stable": {
+					"version": "1.0.0",
+					"date": "2026-12-08"
+				}
 			},
 			"verified": true
 		},
@@ -5373,6 +5580,12 @@
 					}
 				]
 			},
+			"tested": {
+				"windows-stable": {
+					"version": "2.3.0",
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5406,7 +5619,8 @@
 						"text": "- Added the Background setting (Light / Dark) and the Animated background setting (Off / Rings) for the desktop client.\n- Removed the Corners setting.\n- Desktop and store fixes, and themed more of Steam's windows."
 					}
 				]
-			}
+			},
+			"tested": {}
 		},
 		{
 			"id": "Zehn",
@@ -5459,7 +5673,8 @@
 						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.11.8"
 					}
 				]
-			}
+			},
+			"tested": {}
 		}
 	],
 	"extensions": [
@@ -5468,6 +5683,11 @@
 			"name": "Augmented Steam",
 			"description": "Adds prices from other stores, price history, review scores, links to SteamDB, PCGamingWiki and more to store and community pages.",
 			"homepage": "https://augmentedsteam.com/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5475,37 +5695,62 @@
 			"name": "SteamDB",
 			"description": "Adds SteamDB information to store pages: lowest recorded price, rating, player counts and quick links to SteamDB.",
 			"homepage": "https://steamdb.info/extension/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
 			"id": "ngonfifpkpeefnhelnfdkficaiihklid",
 			"name": "ProtonDB for Steam",
 			"description": "Shows the ProtonDB rating (how well a game runs on Linux and Steam Deck) on store pages and in search results.",
-			"verified": true,
 			"overlaps": [
 				"protondb-plus"
-			]
+			],
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
 		},
 		{
 			"id": "cmdknlhmnkeilgeekfmndhokneknihmi",
 			"name": "HLTB for Steam",
 			"description": "Shows HowLongToBeat completion times on store and community game pages.",
 			"homepage": "https://github.com/k4sr4/hltbsteam",
-			"verified": true,
 			"overlaps": [
 				"hltb-for-millennium"
-			]
+			],
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
+			"verified": true
 		},
 		{
 			"id": "lcobepkldcbbjfnpjnonocmlifjdlcdh",
 			"name": "Is It On Game Pass",
 			"description": "Shows on store pages whether a game is on Xbox Game Pass, with deals from GG.deals.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
 			"id": "canbadmphamemnmdfngmcabnjmjgaiki",
 			"name": "Ban Checker for Steam",
 			"description": "Shows VAC and game bans next to your friends, the people you played with and group members.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5513,6 +5758,11 @@
 			"name": "CSFloat Market Checker",
 			"description": "Shows float value, paint seed and more for Counter-Strike items in the Steam Market and inventories.",
 			"homepage": "https://csfloat.com/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5520,6 +5770,11 @@
 			"name": "CS2 Trader",
 			"description": "Tools for Counter-Strike 2 trading: inventory totals and selection, prices, trade-lock countdowns and links to other markets.",
 			"homepage": "https://cs2trader.app/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5527,12 +5782,22 @@
 			"name": "Allkeyshop - Compare Game Prices",
 			"description": "Compares the Steam price of a game with key shops, on game pages and in the wishlist.",
 			"homepage": "https://www.allkeyshop.com/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
 			"id": "kdappijekicdbempkjaahnnmkookhfnj",
 			"name": "Steam Artwork Hub Essentials",
 			"description": "Lets you upload long artworks, screenshots, workshop items and guides to your Steam profile.",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5540,6 +5805,11 @@
 			"name": "Dark Reader",
 			"description": "Dark mode for light web pages, such as the ones opened from Steam's browser.",
 			"homepage": "https://darkreader.org/",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		},
 		{
@@ -5547,6 +5817,11 @@
 			"name": "uBlock Origin Lite",
 			"description": "Blocks ads and trackers on the web pages opened in Steam's browser.",
 			"homepage": "https://github.com/uBlockOrigin/uBOL-home",
+			"tested": {
+				"windows-stable": {
+					"date": "2026-12-08"
+				}
+			},
 			"verified": true
 		}
 	]
