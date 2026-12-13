@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-13T14:32:50.763Z",
+	"generated": "2026-12-13T17:07:36.749Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1413,23 +1413,29 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/sc-battery",
 			"license": "GPL-3.0",
-			"version": "0.1.5",
-			"released": "2026-12-13T14:30:31Z",
+			"version": "0.1.6",
+			"released": "2026-12-13T17:05:11Z",
 			"stars": 0,
 			"tags": [
 				"client",
 				"controllers"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/sc-battery/releases/download/v0.1.5/sc-battery-0.1.5.zip",
-				"size": 31200,
-				"sha256": "62d4f1bc4028e0ea74e6af3d789d2ad33c797c6bf43aafd1fcf6c43663a3aa99",
+				"url": "https://github.com/GFocacetti/sc-battery/releases/download/v0.1.6/sc-battery-0.1.6.zip",
+				"size": 31608,
+				"sha256": "e037325e6ec3020453d9780c93780411749548e3e1d230f1704f0dcb744a75cc",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/GFocacetti/sc-battery/releases",
 				"versions": [
+					{
+						"version": "0.1.6",
+						"date": "2026-12-13",
+						"text": "SC-Battery 0.1.6\n\n- New **Delete** button for each controller under \"Controller visibility\" in the plugin's settings: after a confirmation it removes the controller from the list together with its battery history and its own settings. A controller still connected comes back with a new history.\n\n**Update:** extract `sc-battery-0.1.6.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
+						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.6"
+					},
 					{
 						"version": "0.1.5",
 						"date": "2026-12-13",
@@ -1453,28 +1459,22 @@
 						"date": "2026-11-28",
 						"text": "SC-Battery 0.1.2\n\n- New plugin description in Redline's plugin list: it now names every supported controller (Steam Controller, PlayStation, Xbox) and the battery chart\n\n**Update:** extract `sc-battery-0.1.2.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
 						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.2"
-					},
-					{
-						"version": "0.1.1",
-						"date": "2026-11-28",
-						"text": "SC-Battery 0.1.1 — bug fix.\n\n- False 100% readings no longer show in the chart: a 100% followed by a much lower level (for example 100% for hours, then 25%) is dropped, also from the history already saved, and no longer affects the drain figures\n\n**Update:** extract `sc-battery-0.1.1.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
-						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.1"
 					}
 				]
 			},
 			"own": true,
 			"tested": {
 				"windows-stable": {
-					"version": "0.1.5"
+					"version": "0.1.6"
 				},
 				"windows-beta": {
-					"version": "0.1.5"
+					"version": "0.1.6"
 				},
 				"linux-stable": {
-					"version": "0.1.5"
+					"version": "0.1.6"
 				},
 				"linux-beta": {
-					"version": "0.1.5"
+					"version": "0.1.6"
 				}
 			},
 			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/sc-battery.jpg?v=0e60315e"
