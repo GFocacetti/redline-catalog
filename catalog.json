@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-08T23:47:35.196Z",
+	"generated": "2026-12-13T11:28:40.288Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1018,7 +1018,7 @@
 			"license": "MIT",
 			"version": "2.3.0",
 			"released": "2026-11-29T22:48:54Z",
-			"stars": 20,
+			"stars": 21,
 			"tags": [
 				"library",
 				"game-info"
@@ -1172,7 +1172,7 @@
 			"license": "MIT",
 			"version": "1.1.0",
 			"released": "2026-02-19T04:21:22Z",
-			"stars": 2,
+			"stars": 3,
 			"tags": [
 				"launch",
 				"compatibility",
@@ -1356,7 +1356,7 @@
 			"license": "MIT",
 			"version": "1.0.4",
 			"released": "2026-12-03T10:46:06Z",
-			"stars": 3,
+			"stars": 4,
 			"tags": [
 				"library",
 				"news"
@@ -1547,7 +1547,7 @@
 			"license": "MIT",
 			"version": "1.1.0",
 			"released": "2026-07-31T16:52:46Z",
-			"stars": 2,
+			"stars": 3,
 			"tags": [
 				"store",
 				"sharing"
@@ -1586,8 +1586,8 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/universal-game-importer",
 			"license": "GPL-3.0",
-			"version": "0.67.15",
-			"released": "2026-12-08T15:45:09Z",
+			"version": "0.67.16",
+			"released": "2026-12-13T11:26:15Z",
 			"stars": 2,
 			"tags": [
 				"library",
@@ -1595,15 +1595,21 @@
 				"launch"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.15/UGI-0.67.15.zip",
-				"size": 678999,
-				"sha256": "90d785c561f58920801ef1a286b04bedfcf53079efb36a66e21a848030945675",
+				"url": "https://github.com/GFocacetti/universal-game-importer/releases/download/v0.67.16/UGI-0.67.16.zip",
+				"size": 679082,
+				"sha256": "2061a9a8f0b7d9b11ae260f6b1778ee34c0a2cda9060c799e1329e03b48006a1",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/GFocacetti/universal-game-importer/releases",
 				"versions": [
+					{
+						"version": "0.67.16",
+						"date": "2026-12-13",
+						"text": "## What's new\n\n- **Works with the new Epic Games Launcher**: the new launcher removes the old one and its install records, so UGI no longer found any Epic game after the update.\n  - UGI now reads the new launcher's list of installed games, wherever they are, including its new default folder inside your user folder.\n  - Games already imported stay linked: their entries in Steam don't change.\n  - The old launcher is still read for who hasn't updated yet.\n\n## Installation\n\nUpdate from UGI's settings (*Check for updates*), or download `UGI-0.67.16.zip` below, extract it into Redline's plugins folder (usually `C:\\Program Files (x86)\\Steam\\millennium\\plugins` on Windows), replacing the previous version, and restart Steam.\n\nOn Linux, Heroic is the only launcher read for now. Steam Deck is coming.",
+						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.16"
+					},
 					{
 						"version": "0.67.15",
 						"date": "2026-12-08",
@@ -1627,28 +1633,22 @@
 						"date": "2026-12-07",
 						"text": "## What's new\n\n- **Configure goes straight to UGI's settings**: the Configure button (or the gear) in the plugin list now opens the *Settings* section of the UGI page directly, instead of a box with an *Open UGI* button.\n- **Fixed**: a launcher collection could show up twice on the Home page when UGI was also used on another computer (Steam syncs Home shelves with your account). UGI now keeps a single shelf per launcher collection.\n\n## Installation\n\nUpdate from UGI's settings (*Check for updates*), or download `UGI-0.67.12.zip` below, extract it into Redline's plugins folder (usually `C:\\Program Files (x86)\\Steam\\millennium\\plugins` on Windows), replacing the previous version, and restart Steam.\n\nOn Linux, Heroic is the only launcher read for now. Steam Deck is coming.",
 						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.12"
-					},
-					{
-						"version": "0.67.11",
-						"date": "2026-12-05",
-						"text": "## What's new\n\n- **Hide a collection on this PC only**: Steam syncs collections with your account, so a launcher's collection made on another computer (Heroic's on Linux, for example) showed up everywhere, even with nothing playable there.\n  - Each collection in UGI's *Collections* section now has a **Show on this PC** switch.\n  - Right-clicking a collection in the library offers **Hide from the collections list**.\n  - A hidden collection leaves the library list, *Your collections* and the Home shelves on this PC only; it stays in your account and on your other computers.\n  - Launcher collections that can't have a game playable on this PC start hidden.\n- **No more duplicate collections**: when UGI loses track of a launcher's collection, it now finds it again by name (in any language) instead of making a new one, and merges copies like *Imported games* / *Giochi importati* into one.\n- **Fixed**: collection cover frames and the Games grid zoom were sometimes forgotten.\n\n## Installation\n\nUpdate from UGI's settings (*Check for updates*), or download `UGI-0.67.11.zip` below, extract it into Redline's plugins folder (usually `C:\\Program Files (x86)\\Steam\\millennium\\plugins` on Windows), replacing the previous version, and restart Steam.\n\nOn Linux, Heroic is the only launcher read for now. Steam Deck is coming.",
-						"url": "https://github.com/GFocacetti/universal-game-importer/releases/tag/v0.67.11"
 					}
 				]
 			},
 			"own": true,
 			"tested": {
 				"windows-stable": {
-					"version": "0.67.15"
+					"version": "0.67.16"
 				},
 				"windows-beta": {
-					"version": "0.67.15"
+					"version": "0.67.16"
 				},
 				"linux-stable": {
-					"version": "0.67.15"
+					"version": "0.67.16"
 				},
 				"linux-beta": {
-					"version": "0.67.15"
+					"version": "0.67.16"
 				}
 			},
 			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/universal-game-importer.jpg?v=cb287bd2"
@@ -1665,7 +1665,7 @@
 			"license": "MIT",
 			"version": "4.5",
 			"released": "2026-11-18T00:54:34Z",
-			"stars": 1621,
+			"stars": 1622,
 			"image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
 			"download": {
 				"url": "https://codeload.github.com/tkashkin/Adwaita-for-Steam/zip/e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
@@ -1906,7 +1906,7 @@
 			"license": null,
 			"version": "0.1.8",
 			"released": "2026-11-02T15:59:43Z",
-			"stars": 32,
+			"stars": 34,
 			"image": "https://raw.githubusercontent.com/hatewxb/Aika/main/screenshots/store-app.jpg",
 			"download": {
 				"url": "https://codeload.github.com/hatewxb/Aika/zip/26203656466dbab31ab644fa9c425cdd2d565c85",
@@ -2146,7 +2146,7 @@
 			"license": "MIT",
 			"version": "1.3.61",
 			"released": "2026-09-30T23:32:39Z",
-			"stars": 42,
+			"stars": 43,
 			"image": "https://raw.githubusercontent.com/EugeneXXXie/imagesBase/master/blueArchiveSteamSkinImages/baLOGO.png",
 			"download": {
 				"url": "https://codeload.github.com/EugeneXXXie/blueArchiveSteamSkin/zip/7900c02a30b390315dc2ff5e5a86815ceb9abb4e",
@@ -2507,7 +2507,7 @@
 			"license": null,
 			"version": "2.0.12",
 			"released": "2026-12-08T08:30:07Z",
-			"stars": 42,
+			"stars": 43,
 			"image": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/main/images/splash.jpg",
 			"kofi": "yareli0i",
 			"download": {
@@ -2572,7 +2572,7 @@
 			"license": "MIT",
 			"version": "2.2.1",
 			"released": "2026-12-07T01:56:16Z",
-			"stars": 8,
+			"stars": 10,
 			"image": "https://raw.githubusercontent.com/sluhtie/graphite-steam/main/docs/splash.jpg",
 			"download": {
 				"url": "https://codeload.github.com/sluhtie/graphite-steam/zip/7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92",
@@ -3103,18 +3103,36 @@
 			"author": "Fina",
 			"repository": "https://github.com/Fisnetia/lumina",
 			"license": null,
-			"version": "1.1.0",
-			"released": "2026-12-08T21:09:51Z",
-			"stars": 0,
+			"version": "1.1.3",
+			"released": "2026-12-11T10:13:27Z",
+			"stars": 3,
 			"image": "https://raw.githubusercontent.com/Fisnetia/lumina/main/.github/cover.webp",
 			"download": {
-				"url": "https://codeload.github.com/Fisnetia/lumina/zip/b445a3d6fa67d75d5d1e330fb70530189565819a",
-				"commit": "b445a3d6fa67d75d5d1e330fb70530189565819a"
+				"url": "https://codeload.github.com/Fisnetia/lumina/zip/b5a1daa2dc7d877c6b236af46270a7121371a013",
+				"commit": "b5a1daa2dc7d877c6b236af46270a7121371a013"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/Fisnetia/lumina/releases",
 				"versions": [
+					{
+						"version": "1.1.3",
+						"date": "2026-12-11",
+						"text": "- Fix game names, unread counts and the friend request count out of place in a narrow friends list\n- Restyle friend requests interface\n- Restyle the suspicious chat warning\n- Restyle /me, /code, quotes and /random in chats",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.3"
+					},
+					{
+						"version": "1.1.2",
+						"date": "2026-12-10",
+						"text": "- Fix the bottom bar download progress ignoring the theme colour\n- Download progress now eases forward instead of jumping",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.2"
+					},
+					{
+						"version": "1.1.1",
+						"date": "2026-12-09",
+						"text": "- Rare achievements: a glowing border with flowing colours replaces the running light\n- Game page achievements: themed progress bar, rare featured achievement in iridescent letters\n- Fix the blur on friends appearing only after a friend group finishes opening\n- Fix video wallpapers disappearing after Steam's GPU process restarts",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.1"
+					},
 					{
 						"version": "1.1.0",
 						"date": "2026-12-08",
@@ -3126,24 +3144,6 @@
 						"date": "2026-12-05",
 						"text": "- Fix & redesign achievement page.\n- Improved text visibility in the friends list.\n- Fix chat tabs\n- Featured update cards: removed the dark gap between header and banner image",
 						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.0.3"
-					},
-					{
-						"version": "1.0.2",
-						"date": "2026-12-03",
-						"text": "- Redesign screenshot viewer\n- Glass captions on activity screenshots\n- Glass menu for the shelf collection dropdown on the library home\n- Optional plugin Lumina Extended 1.0.2 (no changes since 1.0.0): extract into `Steam\\millennium\\plugins`, then enable it under Plugins in Redline",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.0.2"
-					},
-					{
-						"version": "1.0.1",
-						"date": "2026-12-03",
-						"text": "- Glass styling for the theme settings page\n- Moving the mouse along the title bar no longer stalls video wallpapers\n- Web wallpapers: fixed the blank \"Time lapse\" page; CSS animations follow the Wallpaper FPS setting\n- The \"Copied!\" toast no longer reappears when switching pages\n- Optional plugin Lumina Extended 1.0.1 (no changes since 1.0.0): extract into `Steam\\millennium\\plugins`, then enable it under Plugins in Redline",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.0.1"
-					},
-					{
-						"version": "1.0.0",
-						"date": "2026-12-03",
-						"text": "- First release for the Redline theme library\n- Optional plugin Lumina Extended 1.0.0: extract into `Steam\\millennium\\plugins`, then enable it under Plugins in Redline\n- What the plugin does: reads the Wallpaper Engine library in place, shows the wallpaper behind the Store and Community pages, and enables Windows desktop acrylic",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.0.0"
 					}
 				]
 			},
@@ -3157,19 +3157,24 @@
 			"author": "kuska1",
 			"repository": "https://github.com/kuska1/Material-Theme",
 			"license": "MIT",
-			"version": "1.6.1",
-			"released": "2026-12-06T14:03:57Z",
-			"stars": 91,
+			"version": "1.6.2",
+			"released": "2026-12-09T00:49:16Z",
+			"stars": 93,
 			"image": "https://raw.githubusercontent.com/kuska1/Material-Theme/refs/heads/main/.github/banner.jpg",
 			"kofi": "flowird",
 			"download": {
-				"url": "https://codeload.github.com/kuska1/Material-Theme/zip/a5b21f41b207464478a5462dcc23a1fe7a900b54",
-				"commit": "a5b21f41b207464478a5462dcc23a1fe7a900b54"
+				"url": "https://codeload.github.com/kuska1/Material-Theme/zip/345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
+				"commit": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/kuska1/Material-Theme/commits/main",
 				"commits": [
+					{
+						"sha": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
+						"date": "2026-12-09",
+						"message": "profile page rework (related to https://github.com/kuska1/Material-Theme/issues/74), profile edit page styling restored, fixes, improves and maybe optimization"
+					},
 					{
 						"sha": "a5b21f41b207464478a5462dcc23a1fe7a900b54",
 						"date": "2026-12-06",
@@ -3314,11 +3319,6 @@
 						"sha": "de1cf855845cf6d7c27c8889965de285b3be2356",
 						"date": "2026-07-20",
 						"message": "improves & fixes"
-					},
-					{
-						"sha": "2d50548c1a5ef3f66b8d929edc91b4092c114178",
-						"date": "2026-07-19",
-						"message": "fixes & improves"
 					}
 				]
 			},
@@ -3582,19 +3582,25 @@
 			"author": "SaiyajinK",
 			"repository": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam",
 			"license": null,
-			"version": "6.7.5",
-			"released": "2026-12-07T23:03:54Z",
+			"version": "6.7.6",
+			"released": "2026-12-12T10:57:25Z",
 			"stars": 136,
 			"image": "https://raw.githubusercontent.com/SaiyajinK/SaiyajinK/root/millennium_header_animated.webp",
 			"kofi": "saiyajink",
 			"download": {
-				"url": "https://codeload.github.com/SaiyajinK/Minimal-Dark-for-Steam/zip/6c8fba5be1721359c5f525db696cde5480ada89d",
-				"commit": "6c8fba5be1721359c5f525db696cde5480ada89d"
+				"url": "https://codeload.github.com/SaiyajinK/Minimal-Dark-for-Steam/zip/46e0d0772a6d8639b39b66331703a2c93d30c318",
+				"commit": "46e0d0772a6d8639b39b66331703a2c93d30c318"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases",
 				"versions": [
+					{
+						"version": "6.7.6",
+						"date": "2026-12-12",
+						"text": "- New various option : `Download state indicator` ([Pull Request](https://github.com/SaiyajinK/Minimal-Dark-for-Steam/pull/161) by @ubrider)\n- Fixed the search box on the WebKit homepage.\n- Restored compatibility with the [Auto-Claim](https://github.com/BambooFury/Auto-Claim) plugin.",
+						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.7.6"
+					},
 					{
 						"version": "6.7.5",
 						"date": "2026-12-07",
@@ -3618,12 +3624,6 @@
 						"date": "2026-11-22",
 						"text": "- New various option : `Settings tabs layout`\n- Fixed the `Mouseover animation of settings menu tabs` option.\n- Fixed the hover effect on the `Information ⓘ` button on game pages.",
 						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.6.8"
-					},
-					{
-						"version": "6.6.7",
-						"date": "2026-11-22",
-						"text": "- The [Achievement Manager](https://github.com/madmaxgrey/AchievementManager) plugin is now fully supported by Minimal.\n- Class names for the [BrewHub](https://github.com/madmaxgrey/BrewHub) plugin modified in preparation for the upcoming plugin update.\n- Improvement to the game page and the library.",
-						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.6.7"
 					}
 				]
 			},
@@ -3918,7 +3918,7 @@
 			"license": null,
 			"version": "1.1.0",
 			"released": "2026-10-20T15:19:34Z",
-			"stars": 130,
+			"stars": 132,
 			"image": "https://i.imgur.com/dqCDCH2.png",
 			"download": {
 				"url": "https://codeload.github.com/dotFelixan/NEVKO-UI/zip/47733c96cb6c0c3281c1d2e9b3c33ef3aa70b8e3",
@@ -4507,7 +4507,7 @@
 			"license": "MIT",
 			"version": "",
 			"released": "2026-11-26T15:50:15Z",
-			"stars": 298,
+			"stars": 297,
 			"image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
 			"kofi": "spacetheme",
 			"download": {
@@ -4806,42 +4806,42 @@
 			"author": "NVHT",
 			"repository": "https://github.com/NVHT/Steam-Enhanced",
 			"license": "MIT",
-			"version": "1.7.20",
-			"released": "2026-12-08T20:50:49Z",
-			"stars": 26,
+			"version": "1.8.0",
+			"released": "2026-12-12T10:52:13Z",
+			"stars": 28,
 			"image": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/main/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/a9488c4226f99d6432c72aa4b98149fe0b6d48a7",
-				"commit": "a9488c4226f99d6432c72aa4b98149fe0b6d48a7"
+				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/20031c19148e96db6c443df1486bca4e155ab3ac",
+				"commit": "20031c19148e96db6c443df1486bca4e155ab3ac"
 			},
 			"notes": {
 				"source": "changelog",
-				"url": "https://github.com/NVHT/Steam-Enhanced/blob/a9488c4226f99d6432c72aa4b98149fe0b6d48a7/CHANGELOG.md",
+				"url": "https://github.com/NVHT/Steam-Enhanced/blob/20031c19148e96db6c443df1486bca4e155ab3ac/CHANGELOG.md",
 				"versions": [
 					{
-						"version": "1.7.20",
+						"version": "1.8.0",
 						"date": "",
-						"text": "> Store game pages are now built of cards, and can show the game's own logo instead of its name. Pick which Store and Community pages the theme restyles, and find a batch of fixes from your reports on Community pages, in the tray and on the game page.\n\n**Store**\n- **Game pages in cards**: below the media, the page reads as two columns of cards: the Buy card, DLC, events, About, requirements and the right column's blocks. Blocks Steam leaves empty no longer leave a gap or a blank card.\n- **Game title**: a new setting (Theme settings › Web pages) shows a game page's title as its name, the game's own logo, or the logo with the name under it.\n- **Front page**: the featured slides show each game's logo, trimmed of its empty margins, or its title when it has none.\n- **Faster**: price chips cost the page less work each time it restyles.\n\n**Community**\n- **Discussions**: a topic's first post keeps its author and date beside the avatar; its Quote and Award buttons use the theme's icons, and replies are cards like the first post.\n- **Friends**: the side menu has the theme's icons and no underline on hover; Add a Friend is centred and each friend's picture has its status ring.\n- **Inventory**: the game tabs centre their icon, name and count.\n\n**Client**\n- **Themed pages**: Theme settings › Web pages › Sites picks which Store and Community page groups the theme restyles; the rest look as Steam draws them.\n- **Theme settings**: open in a window, an overlay or a panel beside the rail (Redline › Theme settings open in); Settings search appears only in Steam's Settings window, not in plugins' windows.\n- **Fixes**: the tray's Friends opens the Friends window with Steam closed to the tray; a long collection name in the game list shows whole on hover, its count centred; the splash's panels match Home's.\n\n**Plugins**\n- **Easy SteamGrid**: its buttons sit among the tools in the theme's look instead of over Home's Add shelf, its Home menu gathers collections into one submenu that scrolls, and its picker window has the theme's look.\n- **HowLongToBeat**: the plugin's empty placeholder no longer shows over a game's art when HowLongToBeat has no times for it."
+						"text": "> A new mark, and a start that builds it piece by piece and greets you. The title bar's search becomes a command center for everything in Steam. Checkout, the cart, Community friends and the Store's game pages are redrawn, and the theme leaves the in-game overlay to Steam.\n\n**Startup**\n- **Logo entrance**: the main window builds the theme's new mark, greets you by name, then the mark settles into the title bar and your avatar into the profile. The status line marks a Steam anniversary, a wishlist sale or a theme update.\n- **Startup style**: one setting for the whole start, **Sparks**, **Quiet** or **Steam**, in place of the separate splash and background ones. Your saved choice moves to the nearest.\n- **Friends window**: no longer flashes or stays over the start; one left open when Steam closed still comes back.\n\n**Search**\n- **Command center**: the title bar's search finds games, friends, pages, settings and actions, over Store and Community pages too. **Navigation › Search › Game list** keeps the old way.\n\n**Appearance**\n- **Custom colours and fonts**: a colour picker for each colour, and any font installed on your computer, in any alphabet, on web pages too.\n- **Acrylic**: a Window backdrop that shows the desktop, blurred, behind the windows you choose. It needs the Steam Enhanced Companion plugin, on Windows; without it nothing changes.\n- **Tidier settings**: Appearance sits under Look, Accessibility, Glass & art and Menus, and the rail can hide Home and Friends.\n\n**Library and downloads**\n- **What's New**: your games' last posts show at once while the new ones load, and stay when they can't be read.\n- **Downloads**: drag a scheduled or unscheduled game into Up Next, or send it there with the arrow key.\n\n**Store**\n- **Checkout**: the whole flow in the theme, the payment step included, with the field that's wrong outlined.\n- **Cart**: prices on items and recommendations take the Store's price chip.\n- **Game pages**: recent events fill their row, every card on the right has a heading, and Share, Embed and Report sit in the hero.\n- **Lists**: bundles and the ranked list share one item row; the reminder button and checkboxes look the same on every page.\n- **Logos**: a game's logo comes back after a failed lookup instead of dropping to its name.\n\n**Community**\n- **Friends**: your profile's background as the header, friends by state as even tiles, and Add a Friend in the theme's cards. Manage Friends works.\n\n**Changed**\n- **In-game overlay**: Steam's own again. The theme's overlay layout and its settings are gone; how dark the backdrop is stays yours to set.\n- **Toasts and spinners**: the Compact toast and all spinners but **Refined** and **Classic** are gone.\n\n**Fixes**\n- **Play button**: never left hidden on a game page (#73).\n- **Steam's beta client**: scripts that failed to load there run again (#65).\n- **Startup on fast PCs**: a very short start no longer stops the theme from loading.\n- **Personal Calendar**: the right day, month and weekday in every language.\n- **Other languages**: buttons, dates and colour names have room for longer words."
 					},
 					{
-						"version": "1.7.19",
+						"version": "1.7.23",
+						"date": "2026-12-11",
+						"text": "Home's stage auto-switch now keeps switching games when Animations is set to Reduced, while still holding the hero push-in animation still.\n\n**Home**\n- **Auto-switch**: continues switching games and showing the progress bar under **Animations: Reduced** without running the hero's push-in zoom."
+					},
+					{
+						"version": "1.7.22",
+						"date": "2026-12-11",
+						"text": "A round of polish across Store and Community pages, uncropped art in Discounts & Events and friend hover cards, and new toggles for keyboard focus rings and Achievement Guide stat colours.\n\n**Store**\n- **Game pages**: Family Sharing and Steam notices use the gold notice band; the coming-soon box and off-topic review banner take the theme's card and notice styles; Buy's editions header sits inside the card; both `Explore event` buttons are themed.\n- **Fixes**: Discounts & Events columns keep their art uncropped without background bars; recommendation friend avatars drop Steam's 1px padding; social linkbar chips align cleanly.\n\n**Community**\n- **Breadcrumbs**: unified into one row with chevrons and a current-page chip across all sites.\n- **Discussions & Hubs**: Discussions gets stepper paging and a themed reply box; the Screenshots tab's search and `?` help sit cleanly in the toolbar.\n\n**Client & Settings**\n- **Hover cards & corners**: friend hover cards keep the game capsule's natural aspect ratio; discount badges and collapsed dock game icons follow **Corners**.\n- **Appearance**: **Focus ring** toggles keyboard focus outlines on client and web.\n\n**Plugins**\n- **Achievement Guide & Augmented Steam**: **Web pages › Extensions › Achievement Guide colours** tints stat tiles and chips from its inline colours; Augmented Steam's WSGF certifications join the right-column cards."
+					},
+					{
+						"version": "1.7.21",
+						"date": "2026-12-09",
+						"text": "A game page's customer reviews are redesigned, with a summary card, filter chips and each review as a card. More of the page joins the cards: Early Access, the rows at its foot, review scores and awards. Backdrop on web pages gains an Off choice.\n\n**Store**\n- **Customer reviews**: a summary card with the share of positive reviews, All / Positive / Negative as chips, the other filters in the theme's menus, and each review as a card with its author's picture, name and counts, the theme's thumbs and vote chips.\n- **Game pages**: Early Access and its discussions banner, the Steam Deck Top Played banner, What Curators Say, the age rating, Metacritic, OpenCritic and awards are cards; the score rows keep their tooltips.\n- **Rows at a game page's foot**: More from the developer, More like this and the event block look like the front page's rows, their tiles lined up with the buttons, the wishlist heart on wide tiles.\n\n**Client**\n- **Backdrop on web pages**: a new Off choice hides the game art from the whole window while a Store or Community page shows.\n- **Fixes**: the splash's board matches Home's height after a Reload UI.\n\n**Plugins**\n- **Augmented Steam, SteamDB, Achievement Guide**: their blocks in a game page's right column are cards like the theme's; HowLongToBeat's times read as a grid."
+					},
+					{
+						"version": "1.7.20",
 						"date": "2026-12-08",
-						"text": "Watch a game's live broadcast right on its Store page, pick the shape of profile pictures, and find more of the Store in the theme's look. The client also does less work opening menus and game page panels.\n\n**Store**\n- **Live broadcasts**: the LIVE chip on a game page plays the stream in the theme's viewer, with its chat beside it, Share and Pop out, picture-in-picture and a stats panel; with several streamers, a dropdown picks one. Steam's own player takes over when a stream can't play here.\n- **New pages**: the News Hub, the Points Shop, The Community Recommends and the Discovery Queue page and its window now have the theme's look, and so does Steam's Set a reminder menu.\n- **Plugins**: Augmented Steam's and Achievement Guide's parts on the wishlist and Augmented Steam's on the purchase box use the theme's controls.\n\n**Appearance**\n- **Avatars**: a new setting (Theme settings › Appearance) makes profile pictures Square, Rounded or Circle, in the client and on web pages.\n- **The mark**: the title bar's and Theme settings' logo shows in its own colours.\n\n**Client**\n- **Faster**: opening a menu, Steam rebuilding its menus and opening a game's achievements panel no longer make the window lay itself out again for nothing.\n- **Fixes**: Mark as private's In your library line has the Library icon; the emoticon picker's \"from\" line is in your language."
-					},
-					{
-						"version": "1.7.18",
-						"date": "2026-12-08",
-						"text": "The scroll-to-top ring now matches the Corners setting on every page, and changes the moment you pick another.\n\n**Store and Community**\n- **Scroll to top**: the ring keeps the button's corners on Store and Community pages, where it could keep the default ones, and follows a Corners change at once, without a reload or a scroll. The library game page's button too."
-					},
-					{
-						"version": "1.7.17",
-						"date": "2026-12-08",
-						"text": "The scroll-to-top button's progress ring keeps to the button's shape with every Corners setting.\n\n**Store and Community**\n- **Scroll to top**: with Square or Sharp corners, the ring that shows how far down the page you are follows the button's edge instead of bulging past its corners. The library game page's button too."
-					},
-					{
-						"version": "1.7.16",
-						"date": "2026-12-07",
-						"text": "Two Community fixes from your reports: the Friends page's Add a Friend button is centred, and a friend's many achievements stay inside their card in the Activity feed.\n\n**Community**\n- **Friends**: Add a Friend's label sits centred in its button.\n- **Activity**: a long row of unlocked achievements wraps onto more lines instead of running off the card."
+						"text": "Store game pages are now built of cards, and can show the game's own logo instead of its name. Pick which Store and Community pages the theme restyles, and find a batch of fixes from your reports on Community pages, in the tray and on the game page.\n\n**Store**\n- **Game pages in cards**: below the media, the page reads as two columns of cards: the Buy card, DLC, events, About, requirements and the right column's blocks. Blocks Steam leaves empty no longer leave a gap or a blank card.\n- **Game title**: a new setting (Theme settings › Web pages) shows a game page's title as its name, the game's own logo, or the logo with the name under it.\n- **Front page**: the featured slides show each game's logo, trimmed of its empty margins, or its title when it has none.\n- **Faster**: price chips cost the page less work each time it restyles.\n\n**Community**\n- **Discussions**: a topic's first post keeps its author and date beside the avatar; its Quote and Award buttons use the theme's icons, and replies are cards like the first post.\n- **Friends**: the side menu has the theme's icons and no underline on hover; Add a Friend is centred and each friend's picture has its status ring.\n- **Inventory**: the game tabs centre their icon, name and count.\n\n**Client**\n- **Themed pages**: Theme settings › Web pages › Sites picks which Store and Community page groups the theme restyles; the rest look as Steam draws them.\n- **Theme settings**: open in a window, an overlay or a panel beside the rail (Redline › Theme settings open in); Settings search appears only in Steam's Settings window, not in plugins' windows.\n- **Fixes**: the tray's Friends opens the Friends window with Steam closed to the tray; a long collection name in the game list shows whole on hover, its count centred; the splash's panels match Home's.\n\n**Plugins**\n- **Easy SteamGrid**: its buttons sit among the tools in the theme's look instead of over Home's Add shelf, its Home menu gathers collections into one submenu that scrolls, and its picker window has the theme's look.\n- **HowLongToBeat**: the plugin's empty placeholder no longer shows over a game's art when HowLongToBeat has no times for it."
 					}
 				]
 			},
@@ -4857,7 +4857,7 @@
 			"license": null,
 			"version": "0.9.0-beta.1",
 			"released": "2026-12-08T17:17:37Z",
-			"stars": 0,
+			"stars": 1,
 			"image": "https://raw.githubusercontent.com/FalconFo/steam-oled/main/media/gamepage.png",
 			"download": {
 				"url": "https://codeload.github.com/FalconFo/steam-oled/zip/b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
@@ -5065,7 +5065,7 @@
 			"license": "Apache-2.0",
 			"version": "0.6.2-beta",
 			"released": "2026-06-09T09:49:48Z",
-			"stars": 4,
+			"stars": 5,
 			"image": "https://i.imgur.com/fMW9D8w.png",
 			"kofi": "jonius7",
 			"download": {
@@ -5571,18 +5571,24 @@
 			"author": "ricewind",
 			"repository": "https://github.com/ricewind012/win95-themes",
 			"license": null,
-			"version": "2.3.0",
-			"released": "2026-12-02T10:21:09Z",
-			"stars": 194,
+			"version": "3.0.0",
+			"released": "2026-12-10T19:56:02Z",
+			"stars": 195,
 			"image": "https://raw.githubusercontent.com/ricewind012/win95-themes/master/assets/preview/steam/main-window.png",
 			"download": {
-				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/c8a51414270c25af027c3d75ddd2f24afdbf8a9f",
-				"commit": "c8a51414270c25af027c3d75ddd2f24afdbf8a9f"
+				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/10f7de080b7b25d48f1d7f3e7c80ea10766aca46",
+				"commit": "10f7de080b7b25d48f1d7f3e7c80ea10766aca46"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/ricewind012/win95-themes/releases",
 				"versions": [
+					{
+						"version": "3.0.0",
+						"date": "2026-12-10",
+						"text": "# [3.0.0](https://github.com/ricewind012/win95-themes/compare/v2.3.0...v3.0.0) (2026-12-10)\n\n### Bug Fixes\n\n* **discord:** expression picker emoji list scrolling ([b583a77](https://github.com/ricewind012/win95-themes/commit/b583a778265ad051aee11bd286ab4383285dc38a)), closes [#42](https://github.com/ricewind012/win95-themes/issues/42)\n* **discord:** most pretty visible stuff ([b465c12](https://github.com/ricewind012/win95-themes/commit/b465c12462d5d6aff98628f009598ecdc2d4fa55))\n* **discord:** radio label spacing ([c5f6c0d](https://github.com/ricewind012/win95-themes/commit/c5f6c0ddf72e3846bc1182c566ebb8489b214b27))\n* **discord:** update other dialogs ([7fce123](https://github.com/ricewind012/win95-themes/commit/7fce12361a5939cd98a817b745673500b71f94e7))\n* **discord:** update user settings dialog ([f792b80](https://github.com/ricewind012/win95-themes/commit/f792b804b5a2b216564ce1ae36218ee47ec1b4e2))\n* **discord:** update vencord stuff ([1cd4385](https://github.com/ricewind012/win95-themes/commit/1cd438549bc7db62eb0eec96037e6ca8c8730fb5))\n* **firefox:** inactive titlebar dim ([5366271](https://github.com/ricewind012/win95-themes/commit/53662718a62e54b102eb1d4d349fdad89d3db46d))\n* **firefox:** nova urlbar ([5dda31a](https://github.com/ricewind012/win95-themes/commit/5dda31a6eb8f05aabcb6ad2638f41ed95f19dc84))\n* **firefox:** vertical tabs not overflowing ([010a0d4](https://github.com/ricewind012/win95-themes/commit/010a0d436f28c74eea3725c1e5eecaf9341f2d13))\n* **steam:** advanced search pane titlebar ([580c415](https://github.com/ricewind012/win95-themes/commit/580c415bb76d45670351e80943a7d22249a2fd2b))\n* **steam:** console font size ([41cdb4f](https://github.com/ricewind012/win95-themes/commit/41cdb4ff17ff12e0d86e472898686f3986246983))\n* **steam:** gray text color for new react root ([10c1fa6](https://github.com/ricewind012/win95-themes/commit/10c1fa6b8753e1b99c088ed49d1410ddc0680bda))\n* **steam:** hide dropdown descriptions ([f941309](https://github.com/ricewind012/win95-themes/commit/f9413098aeece1c8c53faa4da61a1df6753ea4f7))\n* **steam:** install dialog settings button ([0562077](https://github.com/ricewind012/win95-themes/commit/0562077273c5fff942d31d48e690d872cfa9ec5e))\n* **steam:** library game info panel background ([7c4beb8](https://github.com/ricewind012/win95-themes/commit/7c4beb89d75f10714dd8a6d12b4ee0d1a0988e59))\n* **steam:** library hero collection info uppercase text ([02128f2](https://github.com/ricewind012/win95-themes/commit/02128f231ec82888cca65e76f703094497bface7))\n* **steam:** share link dialog text field height ([d58e549](https://github.com/ricewind012/win95-themes/commit/d58e5490d8249f1ac8cff94619f1e4e83f311523))\n* **steam:** some steam settings changes ([558c430](https://github.com/ricewind012/win95-themes/commit/558c430692ed7d0ad9b1c4d559a0ac7149bf7818))\n* **steam:** statusbar download position ([ef7976d](https://github.com/ricewind012/win95-themes/commit/ef7976d1f5558128799577850a5e5850c3765fee))\n* **steam:** steam browser dialog in overlay ([01a5376](https://github.com/ricewind012/win95-themes/commit/01a537617685c276b72a1ce405a69c77b6fd2f55))\n* **steam:** steam settings control/text order ([eeb78ae](https://github.com/ricewind012/win95-themes/commit/eeb78ae4e186aae7bde348cbd22786540e70e9aa))\n* **steam:** unaligned recent friends who play in library ([1c974fe](https://github.com/ricewind012/win95-themes/commit/1c974fe55889652668bc454443b247d5693fb507))\n* **steam:** update login dialog ([d3cf1b2](https://github.com/ricewind012/win95-themes/commit/d3cf1b281007fb6b0de033a00205ea55804116e7))\n* **steam:** update notification settings ([2989918](https://github.com/ricewind012/win95-themes/commit/2989918f41aa73148e237fa1b0eaf1e8a2cf08bc))\n\n### Features\n\n* **firefox:** support nova redesign ([debab1a](https://github.com/ricewind012/win95-themes/commit/debab1aa4e8dee958d635ebb4a0f3bb20e8bad50))\n\n…",
+						"url": "https://github.com/ricewind012/win95-themes/releases/tag/v3.0.0"
+					},
 					{
 						"version": "2.3.0",
 						"date": "2026-03-15",
@@ -5606,22 +5612,20 @@
 						"date": "2025-12-28",
 						"text": "# [2.1.0](https://github.com/ricewind012/win95-themes/compare/v2.0.0...v2.1.0) (2025-12-28)\n\n### Bug Fixes\n\n* a little bit more correct colors ([2801fd2](https://github.com/ricewind012/win95-themes/commit/2801fd243d3592c360fd84037a8b7712bdd57abb))\n* better support for other colors ([0ffc59f](https://github.com/ricewind012/win95-themes/commit/0ffc59fbcd275fd241ef80e3eef2bf22deda1f74))\n* **discord:** update class names ([a2a96a8](https://github.com/ricewind012/win95-themes/commit/a2a96a81793aac10796318b115e0603f35dc149d))\n* **steam:** events with cover images ([0879ed1](https://github.com/ricewind012/win95-themes/commit/0879ed165c1b435a4bec5e090768c15164f327bc))\n* **steam:** fix account menu text & avatar alignment ([954d1b0](https://github.com/ricewind012/win95-themes/commit/954d1b0f300843fb4a474b9ce5a6f5b67975c790))\n* **steam:** fix invisible unread message notification ([c6a91a2](https://github.com/ricewind012/win95-themes/commit/c6a91a233bfc2884d77c293c4f339276b68fdd35))\n* **steam:** fix library in high performance mode ([0e18b60](https://github.com/ricewind012/win95-themes/commit/0e18b600e34b04d778b0c15c750c2e39e847c595))\n* **steam:** reduced game entry height not applying ([84f5d6a](https://github.com/ricewind012/win95-themes/commit/84f5d6aad5c417914bf241dff88c77f207257552))\n* **vscode:** context menus - fix appearing below content & editor not applying ([aa5b7c1](https://github.com/ricewind012/win95-themes/commit/aa5b7c11d04584dde7b5b1f8427ba2c6b18e0c11))\n\n### Features\n\n* **discord:** theme redesigned search dropdown ([b3c2298](https://github.com/ricewind012/win95-themes/commit/b3c22985d429c9238926e004d733e68aaea6954d))\n* **discord:** theme redesigned settings modal ([e8548ac](https://github.com/ricewind012/win95-themes/commit/e8548acc97bf052c136f99e9a8680cf46cc2b7f2))\n* improved text size support ([eaa9d4b](https://github.com/ricewind012/win95-themes/commit/eaa9d4bf53f4a3bf8c0993a986f22c7949e03259))\n* **shared:** add hotdog stand theme ([9f85d1f](https://github.com/ricewind012/win95-themes/commit/9f85d1fed6aa1faea14b8c6706f437174e315f59))\n* **shared:** add vgui & 2000 colors ([30ff632](https://github.com/ricewind012/win95-themes/commit/30ff6321d66eafc5eab3005f73b41eb6d9f92300))\n* **shared:** titlebar gradient support ([6d071dc](https://github.com/ricewind012/win95-themes/commit/6d071dcb69885ba48ad1aede00c1b557c69230ee))\n* **steam:** theme featured app details section ([23c018f](https://github.com/ricewind012/win95-themes/commit/23c018f9cd5a71eb6cd9e61a8b8ee5b277e81899))\n* **steam:** theme redline settings ([130abae](https://github.com/ricewind012/win95-themes/commit/130abaee66305e3b66d28189b378fcafd6906768))\n* **steam:** theme the new redline stuff ([809f44c](https://github.com/ricewind012/win95-themes/commit/809f44c067ec368365e7b6683057af2a1a2e6269))",
 						"url": "https://github.com/ricewind012/win95-themes/releases/tag/v2.1.0"
-					},
-					{
-						"version": "2.0.0",
-						"date": "2025-12-07",
-						"text": "# [2.0.0](https://github.com/ricewind012/win95-themes/compare/v1.0.0...v2.0.0) (2025-12-07)\n\nThe actual changelog is in the previous version XDDD\ntl;dr:\n\n- scss rewrite\n- add firefox theme\n- add icons for every theme\n- rewrite and update themes to their current app versions:\n  - discord is now fully themed\n  - steam is now fully themed\n  - vscode:\n    - proper toolbars\n    - fixed some breaking stuff\n    - main window is now fully themed\n- more accurate controls & add more (combobox/tab buttons)",
-						"url": "https://github.com/ricewind012/win95-themes/releases/tag/v2.0.0"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "2.3.0",
+					"released": "2026-12-02T10:21:09Z",
+					"download": {
+						"url": "https://codeload.github.com/ricewind012/win95-themes/zip/c8a51414270c25af027c3d75ddd2f24afdbf8a9f",
+						"commit": "c8a51414270c25af027c3d75ddd2f24afdbf8a9f"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "Steam360-Blades",
@@ -5665,18 +5669,24 @@
 			"author": "yurisuika",
 			"repository": "https://github.com/yurisuika/Zehn",
 			"license": null,
-			"version": "2026.11.25",
-			"released": "2026-11-26T06:57:07Z",
+			"version": "2026.12.10",
+			"released": "2026-12-11T03:43:16Z",
 			"stars": 142,
 			"image": "https://raw.githubusercontent.com/yurisuika/Zehn/refs/heads/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/yurisuika/Zehn/zip/0d73ec7eb25ad95e64ffa7b2f1f530960e93b3be",
-				"commit": "0d73ec7eb25ad95e64ffa7b2f1f530960e93b3be"
+				"url": "https://codeload.github.com/yurisuika/Zehn/zip/a997741f60fec33ff83a6f1f2920cc0e3320619f",
+				"commit": "a997741f60fec33ff83a6f1f2920cc0e3320619f"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/yurisuika/Zehn/releases",
 				"versions": [
+					{
+						"version": "2026.12.10",
+						"date": "2026-12-11",
+						"text": "Latest builds as of 2026.12.10.",
+						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.12.10"
+					},
 					{
 						"version": "2026.11.25",
 						"date": "2026-11-26",
@@ -5700,12 +5710,6 @@
 						"date": "2026-11-15",
 						"text": "Latest builds as of 2026.11.14.",
 						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.11.14"
-					},
-					{
-						"version": "2026.11.8",
-						"date": "2026-11-09",
-						"text": "Latest builds as of 2026.11.8.",
-						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.11.8"
 					}
 				]
 			},
