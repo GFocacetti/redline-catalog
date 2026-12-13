@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-13T11:28:40.288Z",
+	"generated": "2026-12-13T14:32:50.763Z",
 	"tags": [
 		{
 			"id": "where",
@@ -1413,23 +1413,29 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/sc-battery",
 			"license": "GPL-3.0",
-			"version": "0.1.4",
-			"released": "2026-12-03T22:52:22Z",
+			"version": "0.1.5",
+			"released": "2026-12-13T14:30:31Z",
 			"stars": 0,
 			"tags": [
 				"client",
 				"controllers"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/sc-battery/releases/download/v0.1.4/sc-battery-0.1.4.zip",
-				"size": 29922,
-				"sha256": "48ee1970965dcbb6a0fb11e4b6d7244b3953027fbcc1b207428454b9af999465",
+				"url": "https://github.com/GFocacetti/sc-battery/releases/download/v0.1.5/sc-battery-0.1.5.zip",
+				"size": 31200,
+				"sha256": "62d4f1bc4028e0ea74e6af3d789d2ad33c797c6bf43aafd1fcf6c43663a3aa99",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/GFocacetti/sc-battery/releases",
 				"versions": [
+					{
+						"version": "0.1.5",
+						"date": "2026-12-13",
+						"text": "SC-Battery 0.1.5\n\n- Every controller with a battery now shows in the top bar: the \"Steam Controller only\" setting is gone\n- New \"Controller visibility\" section in the plugin's settings: every controller seen so far, each with a switch to show or hide it in the top bar\n- A controller with every part of its indicator turned off now leaves the top bar completely\n\n**Update:** extract `sc-battery-0.1.5.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
+						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.5"
+					},
 					{
 						"version": "0.1.4",
 						"date": "2026-12-03",
@@ -1453,28 +1459,22 @@
 						"date": "2026-11-28",
 						"text": "SC-Battery 0.1.1 — bug fix.\n\n- False 100% readings no longer show in the chart: a 100% followed by a much lower level (for example 100% for hours, then 25%) is dropped, also from the history already saved, and no longer affects the drain figures\n\n**Update:** extract `sc-battery-0.1.1.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
 						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.1"
-					},
-					{
-						"version": "0.1",
-						"date": "2026-11-24",
-						"text": "SC-Battery 0.1 — first public release.\n\nShows the battery level of your controllers in the top bar of the Steam desktop client, with a battery history chart for each controller.\n\n- Steam Controllers by default; PlayStation, Xbox and other controllers with **Steam Controller only** turned off\n- Battery chart: zoom with the wheel, drag to move through the past, drain in and outside games, play time left\n- Per-controller options: parts of the indicator and colour of its dot\n- Works on the current Steam client and on the Steam beta\n\n**Install:** extract `sc-battery-0.1.zip` into `Steam\\millennium\\plugins` and restart Steam.",
-						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1"
 					}
 				]
 			},
 			"own": true,
 			"tested": {
 				"windows-stable": {
-					"version": "0.1.4"
+					"version": "0.1.5"
 				},
 				"windows-beta": {
-					"version": "0.1.4"
+					"version": "0.1.5"
 				},
 				"linux-stable": {
-					"version": "0.1.4"
+					"version": "0.1.5"
 				},
 				"linux-beta": {
-					"version": "0.1.4"
+					"version": "0.1.5"
 				}
 			},
 			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/sc-battery.jpg?v=0e60315e"
