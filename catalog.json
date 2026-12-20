@@ -1,6 +1,6 @@
 {
 	"format": 1,
-	"generated": "2026-12-13T17:07:36.749Z",
+	"generated": "2026-12-20T21:49:36.716Z",
 	"tags": [
 		{
 			"id": "where",
@@ -615,7 +615,7 @@
 			"license": "MIT",
 			"version": "2.1.1",
 			"released": "2026-10-16T21:27:52Z",
-			"stars": 27,
+			"stars": 28,
 			"tags": [
 				"library",
 				"achievements"
@@ -716,7 +716,7 @@
 			"license": "MIT",
 			"version": "1.1.3",
 			"released": "2026-08-01T18:11:41Z",
-			"stars": 3,
+			"stars": 4,
 			"tags": [
 				"profile",
 				"stats",
@@ -812,7 +812,7 @@
 			"license": "MIT",
 			"version": "1.0.1",
 			"released": "2025-02-08T04:01:37Z",
-			"stars": 14,
+			"stars": 15,
 			"tags": [
 				"profile",
 				"stats",
@@ -957,23 +957,35 @@
 			"author": "BlythT",
 			"repository": "https://github.com/BlythT/Gratitude-Millennium-Plugin",
 			"license": "MIT",
-			"version": "1.4.1",
-			"released": "2026-11-18T07:41:17Z",
-			"stars": 9,
+			"version": "1.4.3",
+			"released": "2026-12-19T22:21:50Z",
+			"stars": 11,
 			"tags": [
 				"library",
 				"organize"
 			],
 			"download": {
-				"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.4.1/gratitude-for-millenium-v1.4.1.zip",
-				"size": 187709,
-				"sha256": "219122ed784645d3f7285d540d5c0286e5722561614d320aefff9ddc47d9c082",
+				"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/download/v1.4.3/gratitude-for-millenium-v1.4.3.zip",
+				"size": 191107,
+				"sha256": "ba7daef1cc44384bcd70e18d6c593e103b702f1f605544f95b6aabe9d61b8e87",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases",
 				"versions": [
+					{
+						"version": "1.4.3",
+						"date": "2026-12-19",
+						"text": "### Fixed\n\n- A data file cut short by a power cut or a Steam crash no longer stops Gratitude from starting. The damaged file is set aside as a `.damaged` copy and Gratitude starts without it, reading the licenses from Steam again. On Redline v3.6.3 such a file crashed the plugin on every Steam start until it was deleted by hand.\n- Data files are now written to a new file that replaces the old one, so a file is never left half written. Files that haven't changed are no longer rewritten when Steam closes.\n- Non-Steam games added to your Library no longer show a question mark badge stuck on \"Loading...\". They have no Steam license, so Gratitude now shows nothing on them.",
+						"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/tag/v1.4.3"
+					},
+					{
+						"version": "1.4.2",
+						"date": "2026-12-19",
+						"text": "## What's Changed\n* fix: show the Gifted badge again after Steam renamed its Library classes by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/55\n\n**Full Changelog**: https://github.com/BlythT/Gratitude-Millennium-Plugin/compare/v1.4.1...v1.4.2",
+						"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/tag/v1.4.2"
+					},
 					{
 						"version": "1.4.1",
 						"date": "2026-11-18",
@@ -991,18 +1003,6 @@
 						"date": "2026-11-14",
 						"text": "## What's Changed\n* fix: native, controller-friendly friend suggestions in the giver dialog by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/35\n* Fix the Big Picture badge sticking to the first game, and sweep Big Picture by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/36\n* Update the README and retake its screenshots by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/37\n* Release v1.3.3 by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/38\n\n**Full Changelog**: https://github.com/BlythT/Gratitude-Millennium-Plugin/compare/v1.3.2...v1.3.3",
 						"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/tag/v1.3.3"
-					},
-					{
-						"version": "1.3.2",
-						"date": "2026-11-14",
-						"text": "## What's Changed\n* fix: Gifted badge on the wrong game, never-played and Family Sharing games, and icon alignment by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/30\n* perf: render the Gifted badge in the same frame as Steam's stats row by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/33\n* perf: keep automatic syncs out of the way of Steam's own loading by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/32\n* test: add a sweep that checks the Gifted badge in the running Steam client by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/31\n* chore: release v1.3.2 by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/34\n\n**Full Changelog**: https://github.com/BlythT/Gratitude-Millennium-Plugin/compare/v1.3.1...v1.3.2",
-						"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/tag/v1.3.2"
-					},
-					{
-						"version": "1.3.1",
-						"date": "2026-11-13",
-						"text": "## What's Changed\n* fix: Store hang, license sync skip and resume, and consent prompt by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/27\n* fix: review follow-ups to the Store hang fixes (#27) by @BlythT in https://github.com/BlythT/Gratitude-Millennium-Plugin/pull/28\n\n**Full Changelog**: https://github.com/BlythT/Gratitude-Millennium-Plugin/compare/v1.3.0...v1.3.1\n\n**Full Changelog**: https://github.com/BlythT/Gratitude-Millennium-Plugin/compare/v1.3.0...v1.3.1",
-						"url": "https://github.com/BlythT/Gratitude-Millennium-Plugin/releases/tag/v1.3.1"
 					}
 				]
 			},
@@ -1018,7 +1018,7 @@
 			"license": "MIT",
 			"version": "2.3.0",
 			"released": "2026-11-29T22:48:54Z",
-			"stars": 21,
+			"stars": 23,
 			"tags": [
 				"library",
 				"game-info"
@@ -1137,7 +1137,7 @@
 			"license": null,
 			"version": "1.0.0",
 			"released": "2026-07-10T14:00:31Z",
-			"stars": 3,
+			"stars": 4,
 			"tags": [
 				"library",
 				"game-info"
@@ -1298,7 +1298,7 @@
 			"license": "MIT",
 			"version": "0.4.1",
 			"released": "2026-08-21T02:58:52Z",
-			"stars": 0,
+			"stars": 1,
 			"tags": [
 				"friends"
 			],
@@ -1354,23 +1354,29 @@
 			"author": "diemonic1",
 			"repository": "https://github.com/diemonic1/RSS-feed-in-whats-new",
 			"license": "MIT",
-			"version": "1.0.4",
-			"released": "2026-12-03T10:46:06Z",
+			"version": "1.0.5",
+			"released": "2026-12-17T11:29:14Z",
 			"stars": 4,
 			"tags": [
 				"library",
 				"news"
 			],
 			"download": {
-				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.4/RSS-feed-in-whats-new-1-0-4.zip",
-				"size": 25207,
-				"sha256": "736cd8ecd02004ac036279d7a08f7f61da888c21e97d59a59de154c7f8d52f5a",
+				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/download/v1.0.5/v1.0.5.zip",
+				"size": 26436,
+				"sha256": "cbdea4c9bb34700d450d57ac787363d2ea6f37cf6907b78e8d689d720a90a73b",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases",
 				"versions": [
+					{
+						"version": "1.0.5",
+						"date": "2026-12-17",
+						"text": "Fixed methods due to which the news update icon was not shown in the new version of the Steam client. I also edited the logs a little - they will no longer be visible to the user until then. There are no errors in the plugin yet.",
+						"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/tag/v1.0.5"
+					},
 					{
 						"version": "1.0.4",
 						"date": "2026-12-03",
@@ -1394,12 +1400,6 @@
 						"date": "2026-02-16",
 						"text": "Added image height setting",
 						"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/tag/v1.0.1"
-					},
-					{
-						"version": "1.0.0",
-						"date": "2026-01-23",
-						"text": "",
-						"url": "https://github.com/diemonic1/RSS-feed-in-whats-new/releases/tag/v1.0.0"
 					}
 				]
 			},
@@ -1413,23 +1413,29 @@
 			"author": "GFocacetti",
 			"repository": "https://github.com/GFocacetti/sc-battery",
 			"license": "GPL-3.0",
-			"version": "0.1.6",
-			"released": "2026-12-13T17:05:11Z",
+			"version": "0.1.7",
+			"released": "2026-12-20T21:42:11Z",
 			"stars": 0,
 			"tags": [
 				"client",
 				"controllers"
 			],
 			"download": {
-				"url": "https://github.com/GFocacetti/sc-battery/releases/download/v0.1.6/sc-battery-0.1.6.zip",
-				"size": 31608,
-				"sha256": "e037325e6ec3020453d9780c93780411749548e3e1d230f1704f0dcb744a75cc",
+				"url": "https://github.com/GFocacetti/sc-battery/releases/download/v0.1.7/sc-battery-0.1.7.zip",
+				"size": 31675,
+				"sha256": "1268c68f4f883755505afe33b2fb3949187561884441ba385dbff9b89652cf46",
 				"format": "zip"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/GFocacetti/sc-battery/releases",
 				"versions": [
+					{
+						"version": "0.1.7",
+						"date": "2026-12-20",
+						"text": "SC-Battery 0.1.7\n\n- The plugin's settings use a switch with \"On\" or \"Off\" beside it, in place of the separate OFF/ON buttons\n\n**Update:** extract `sc-battery-0.1.7.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
+						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.7"
+					},
 					{
 						"version": "0.1.6",
 						"date": "2026-12-13",
@@ -1453,28 +1459,22 @@
 						"date": "2026-11-28",
 						"text": "SC-Battery 0.1.3\n\n- Xbox controllers on a USB cable now show with their icon; clicking it explains that the level can only be read over Bluetooth, and keeps the colour and number switches\n- Xbox controllers on the Xbox Wireless Adapter show their level in four steps (empty, low, medium, full)\n- The same controller keeps one history, settings and colour whichever way it is connected: older histories split by connection are merged\n- Texts in Italian on an Italian Steam\n\n**Update:** extract `sc-battery-0.1.3.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
 						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.3"
-					},
-					{
-						"version": "0.1.2",
-						"date": "2026-11-28",
-						"text": "SC-Battery 0.1.2\n\n- New plugin description in Redline's plugin list: it now names every supported controller (Steam Controller, PlayStation, Xbox) and the battery chart\n\n**Update:** extract `sc-battery-0.1.2.zip` into `Steam\\millennium\\plugins` over the old version and restart Steam.",
-						"url": "https://github.com/GFocacetti/sc-battery/releases/tag/v0.1.2"
 					}
 				]
 			},
 			"own": true,
 			"tested": {
 				"windows-stable": {
-					"version": "0.1.6"
+					"version": "0.1.7"
 				},
 				"windows-beta": {
-					"version": "0.1.6"
+					"version": "0.1.7"
 				},
 				"linux-stable": {
-					"version": "0.1.6"
+					"version": "0.1.7"
 				},
 				"linux-beta": {
-					"version": "0.1.6"
+					"version": "0.1.7"
 				}
 			},
 			"image": "https://raw.githubusercontent.com/GFocacetti/redline-catalog/main/images/sc-battery.jpg?v=0e60315e"
@@ -1486,23 +1486,29 @@
 			"author": "k0d13",
 			"repository": "https://github.com/k0d13/steam-size-on-disk",
 			"license": null,
-			"version": "1.4.0",
-			"released": "2026-11-09T20:35:57Z",
-			"stars": 23,
+			"version": "1.4.1",
+			"released": "2026-12-18T22:32:08Z",
+			"stars": 24,
 			"tags": [
 				"library",
 				"game-info"
 			],
 			"download": {
-				"url": "https://github.com/k0d13/steam-size-on-disk/releases/download/v1.4.0/size-on-disk-1.4.0.star",
-				"size": 18854,
-				"sha256": "5138f392a60d1e3d68db93836e0d82bf1591a4bb72f509294b496b1b9fec5404",
+				"url": "https://github.com/k0d13/steam-size-on-disk/releases/download/v1.4.1/size-on-disk-1.4.1.star",
+				"size": 18900,
+				"sha256": "df98e5501f8575e46b5cb177d949e32128b725097f81cb8cb51c9d88878e3ee0",
 				"format": "star"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/k0d13/steam-size-on-disk/releases",
 				"versions": [
+					{
+						"version": "1.4.1",
+						"date": "2026-12-18",
+						"text": "### Patch Changes\n\n- de8e000: Fix the size and the Installed Files page no longer showing on Steam's new build, by matching its split `chunk~*.js` files and finding its byte formatter and navigator whichever way it quotes its strings",
+						"url": "https://github.com/k0d13/steam-size-on-disk/releases/tag/v1.4.1"
+					},
 					{
 						"version": "1.4.0",
 						"date": "2026-11-09",
@@ -1526,12 +1532,6 @@
 						"date": "2026-10-17",
 						"text": "### Patch Changes\n\n- 48011c2: Show the size on disk as soon as a library page opens, always in the same spot in the stats bar\n- 1dca659: Fix sizes not showing on the latest Steam client",
 						"url": "https://github.com/k0d13/steam-size-on-disk/releases/tag/v1.2.1"
-					},
-					{
-						"version": "1.2.0",
-						"date": "2026-08-18",
-						"text": "### Minor Changes\n\n- 67cfdf7: Show size on disk for non-Steam games, measured from their shortcut's folder",
-						"url": "https://github.com/k0d13/steam-size-on-disk/releases/tag/v1.2.0"
 					}
 				]
 			},
@@ -1588,7 +1588,7 @@
 			"license": "GPL-3.0",
 			"version": "0.67.16",
 			"released": "2026-12-13T11:26:15Z",
-			"stars": 2,
+			"stars": 3,
 			"tags": [
 				"library",
 				"organize",
@@ -1663,18 +1663,24 @@
 			"author": "tkashkin",
 			"repository": "https://github.com/tkashkin/Adwaita-for-Steam",
 			"license": "MIT",
-			"version": "4.5",
-			"released": "2026-11-18T00:54:34Z",
-			"stars": 1622,
+			"version": "5.0",
+			"released": "2026-12-18T16:29:40Z",
+			"stars": 1624,
 			"image": "https://raw.githubusercontent.com/tkashkin/Adwaita-for-Steam/master/screenshots/dark.png",
 			"download": {
-				"url": "https://codeload.github.com/tkashkin/Adwaita-for-Steam/zip/e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
-				"commit": "e119cbdcdec6cd868a9c4afa47e6a5d6d348f342"
+				"url": "https://codeload.github.com/tkashkin/Adwaita-for-Steam/zip/8af0dd93048dca6609e7a05ff9cd8083531be9c4",
+				"commit": "8af0dd93048dca6609e7a05ff9cd8083531be9c4"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/tkashkin/Adwaita-for-Steam/releases",
 				"versions": [
+					{
+						"version": "5.0",
+						"date": "2026-12-18",
+						"text": "## What's Changed\n* New Steam client support (#378)\n* Library/Details - new options for layout and style (#370)\n* Headerbar - offset buttons in narrow windows (#382)\n* App Properties - multiline Launch Options field (#367)\n* New SteamOS compatibility dialog\n* Rounded menus, overlay scrollbars\n\n**Full Changelog**: https://github.com/tkashkin/Adwaita-for-Steam/compare/4.5...5.0",
+						"url": "https://github.com/tkashkin/Adwaita-for-Steam/releases/tag/5.0"
+					},
 					{
 						"version": "4.5",
 						"date": "2026-11-18",
@@ -1698,22 +1704,20 @@
 						"date": "2026-07-25",
 						"text": "Overlay fixes\n\n**Full Changelog**: https://github.com/tkashkin/Adwaita-for-Steam/compare/4.1...4.2",
 						"url": "https://github.com/tkashkin/Adwaita-for-Steam/releases/tag/4.2"
-					},
-					{
-						"version": "4.1",
-						"date": "2026-07-15",
-						"text": "**Full Changelog**: https://github.com/tkashkin/Adwaita-for-Steam/compare/4.0...4.1",
-						"url": "https://github.com/tkashkin/Adwaita-for-Steam/releases/tag/4.1"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "4.5",
+					"released": "2026-11-18T00:54:34Z",
+					"download": {
+						"url": "https://codeload.github.com/tkashkin/Adwaita-for-Steam/zip/e119cbdcdec6cd868a9c4afa47e6a5d6d348f342",
+						"commit": "e119cbdcdec6cd868a9c4afa47e6a5d6d348f342"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "AeroXP",
@@ -1723,19 +1727,54 @@
 			"author": "Sennanon",
 			"repository": "https://github.com/Sennanon87/AeroXP",
 			"license": null,
-			"version": "1.7.6",
-			"released": "2026-07-27T20:07:17Z",
+			"version": "1.7.7",
+			"released": "2026-12-20T17:03:57Z",
 			"stars": 37,
 			"image": "https://raw.githubusercontent.com/Sennanon87/AeroXP/refs/heads/main/Previews/Preview1.png",
 			"kofi": "bau734537",
 			"download": {
-				"url": "https://codeload.github.com/Sennanon87/AeroXP/zip/06055fea6a0a41645c1d7fd77669be24dc59da99",
-				"commit": "06055fea6a0a41645c1d7fd77669be24dc59da99"
+				"url": "https://codeload.github.com/Sennanon87/AeroXP/zip/7f92553b91619bcece45c97a04bb08ca4180bfc0",
+				"commit": "7f92553b91619bcece45c97a04bb08ca4180bfc0"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/Sennanon87/AeroXP/commits/main",
 				"commits": [
+					{
+						"sha": "7f92553b91619bcece45c97a04bb08ca4180bfc0",
+						"date": "2026-12-20",
+						"message": "Update skin.json"
+					},
+					{
+						"sha": "e3739e32d5519a789234bf9ed5b072e20bb3c4e4",
+						"date": "2026-12-17",
+						"message": "Add files via upload"
+					},
+					{
+						"sha": "7b76c1c2f13f14d8051dbd5e934499ca45ef0e21",
+						"date": "2026-12-17",
+						"message": "Fix new steam background"
+					},
+					{
+						"sha": "bbc1ffb238e07030c6c2ff9bc3e02e84c4101e3f",
+						"date": "2026-12-17",
+						"message": "Merge pull request #29 from kikor7/Fix-WindowsButtons-and-FriendTab"
+					},
+					{
+						"sha": "2054a952206f8b76bdcd6110453cc5e84cf3ded1",
+						"date": "2026-10-31",
+						"message": "ahora toda la barra superior permite mover las ventanas"
+					},
+					{
+						"sha": "efe4def31c2f4737f01e24747132cbd8ca6bf1d5",
+						"date": "2026-10-31",
+						"message": "fix"
+					},
+					{
+						"sha": "85f35821ea923fe24e99c56051be74da68f2295b",
+						"date": "2026-10-29",
+						"message": "fixes"
+					},
 					{
 						"sha": "06055fea6a0a41645c1d7fd77669be24dc59da99",
 						"date": "2026-07-27",
@@ -1850,51 +1889,20 @@
 						"sha": "d740518862398146eb7bea3b6eaec57d636a6f1f",
 						"date": "2026-03-17",
 						"message": "Update skin.json"
-					},
-					{
-						"sha": "9fdc90106f57b4b79234ccc2f9b12e8b73a9f261",
-						"date": "2026-03-15",
-						"message": "Add files via upload"
-					},
-					{
-						"sha": "a0aa0b3b36564fd6a4cb5bd5f5e6c0db56596a1c",
-						"date": "2026-03-15",
-						"message": "minor improvements"
-					},
-					{
-						"sha": "09692d0ba4f942e435d26ec1ae20f8521360ddd3",
-						"date": "2026-03-12",
-						"message": "Update skin.json"
-					},
-					{
-						"sha": "97adcce27346624da9439f8769e2b539ddb7afaa",
-						"date": "2026-03-12",
-						"message": "Add files via upload"
-					},
-					{
-						"sha": "33c025a0b133ed8db25670403a944e1650e1384c",
-						"date": "2026-03-12",
-						"message": "Add files via upload"
-					},
-					{
-						"sha": "f614da150a81b73c52c0df0486a1f58b77457b03",
-						"date": "2026-03-10",
-						"message": "Add files via upload"
-					},
-					{
-						"sha": "b2b8af5999b517fb611b6db8a023cb097da0ac7f",
-						"date": "2026-03-04",
-						"message": "Update skin.json"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "1.7.6",
+					"released": "2026-07-27T20:07:17Z",
+					"download": {
+						"url": "https://codeload.github.com/Sennanon87/AeroXP/zip/06055fea6a0a41645c1d7fd77669be24dc59da99",
+						"commit": "06055fea6a0a41645c1d7fd77669be24dc59da99"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "Aika",
@@ -1906,7 +1914,7 @@
 			"license": null,
 			"version": "0.1.8",
 			"released": "2026-11-02T15:59:43Z",
-			"stars": 34,
+			"stars": 37,
 			"image": "https://raw.githubusercontent.com/hatewxb/Aika/main/screenshots/store-app.jpg",
 			"download": {
 				"url": "https://codeload.github.com/hatewxb/Aika/zip/26203656466dbab31ab644fa9c425cdd2d565c85",
@@ -2144,177 +2152,61 @@
 			"author": "EugeneXXXie",
 			"repository": "https://github.com/EugeneXXXie/blueArchiveSteamSkin",
 			"license": "MIT",
-			"version": "1.3.61",
-			"released": "2026-09-30T23:32:39Z",
+			"version": "1.3.71",
+			"released": "2026-12-20T19:18:14Z",
 			"stars": 43,
 			"image": "https://raw.githubusercontent.com/EugeneXXXie/imagesBase/master/blueArchiveSteamSkinImages/baLOGO.png",
 			"download": {
-				"url": "https://codeload.github.com/EugeneXXXie/blueArchiveSteamSkin/zip/7900c02a30b390315dc2ff5e5a86815ceb9abb4e",
-				"commit": "7900c02a30b390315dc2ff5e5a86815ceb9abb4e"
+				"url": "https://codeload.github.com/EugeneXXXie/blueArchiveSteamSkin/zip/7255a0e4da66cab3845adec6bc1fab999e06afe7",
+				"commit": "7255a0e4da66cab3845adec6bc1fab999e06afe7"
 			},
 			"notes": {
-				"source": "commits",
-				"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/commits/main",
-				"commits": [
+				"source": "release",
+				"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/releases",
+				"versions": [
 					{
-						"sha": "7900c02a30b390315dc2ff5e5a86815ceb9abb4e",
-						"date": "2026-09-30",
-						"message": "fix: add missing popup styling"
+						"version": "1.3.71",
+						"date": "2026-12-20",
+						"text": "# Blue Archive Steam Skin v1.3.71\n\n## Bug Fixes\n- Fixed a CSS selector scope issue introduced in the previous update.\n\n## Maintenance\n- Cleaned up duplicate CSS rules and unused script references in `skin.json`.",
+						"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/releases/tag/v1.3.71"
 					},
 					{
-						"sha": "74960d89ae9b7b2c4959d7e53267f19b893d217e",
+						"version": "1.3.70",
+						"date": "2026-12-20",
+						"text": "# Blue Archive Steam Skin v1.3.70\n\n## Bug Fixes\n- Fixed an issue where the Steam Library background image stopped displaying after a Steam client update.",
+						"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/releases/tag/v1.3.70"
+					},
+					{
+						"version": "1.3.60",
 						"date": "2026-06-04",
-						"message": "update: improve UI consistency and fix Steam update issues"
+						"text": "# Blue Archive Steam Skin v1.3.60\n\n## Bug Fixes\n\n* Fixed an issue where the gradient overlay on background images incorrectly obscured content on the Recordings & Screenshots page.\n* Fixed a text visibility issue on the Game Properties page caused by recent Steam UI changes, where background colors could overlap and obscure text.\n\n## Improvements\n\n* Refined the appearance of dropdown menus across several Settings pages.\n* Improved various UI details and visual consistency throughout the theme.\n* Reorganized the scope of preset color variables and adjusted multiple color definitions to improve maintainability and consistency across different interfaces.",
+						"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/releases/tag/v1.3.60"
 					},
 					{
-						"sha": "205ac6857aaeab6e2971c5619b999628971911f7",
+						"version": "1.3.55",
 						"date": "2026-06-01",
-						"message": "fix: improve text visibility and resolve color issues"
+						"text": "# Blue Archive Steam Skin v1.3.55\n\n## Changelog\n\n### English\n\n#### Main Updates\n\n* Fixed an issue introduced by a recent Steam update where some text became unreadable because the text color matched the background color.\n\n#### Improvements\n\n* Improved text colors in notification pop-ups to ensure better readability and visibility.\n\n#### Bug Fixes\n\n* Fixed text color display issues in the **Storage** tab of the **Settings** page.\n\n---",
+						"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/releases/tag/v1.3.55"
 					},
 					{
-						"sha": "6f44c39f54ef75f039efd4a86aa41e6e84b749f3",
+						"version": "1.3.54",
 						"date": "2026-03-30",
-						"message": "Updated the Steam WebKit shop background selectors to match the latest Steam Store DOM and fixed fallback background misclassification."
-					},
-					{
-						"sha": "904f2e1882551b1e14bc5222beed97b6a95c271f",
-						"date": "2026-03-26",
-						"message": "Fixed the **Settings page selector** to prevent background style leakage onto unrelated Steam pages."
-					},
-					{
-						"sha": "19580970dd8d952fd54650de27656b861622ce5f",
-						"date": "2026-03-26",
-						"message": "Refined settings UI, improved Steam WebKit background targeting, expanded per-page background coverage, and cleaned up assets/bugs."
-					},
-					{
-						"sha": "faf40ab48ac44b00324fe0d39bfdb1aa7944684a",
-						"date": "2026-03-17",
-						"message": "Clean up .gitignore for static Steam skin project"
-					},
-					{
-						"sha": "cf03c0314774304efacf0e1969f8d5184b2cc76c",
-						"date": "2025-12-22",
-						"message": "Updata License"
-					},
-					{
-						"sha": "b5aa9151f8bae815e12895edaa236923c093ed9a",
-						"date": "2025-11-18",
-						"message": "update: redesign dropdown menus and improve UI details"
-					},
-					{
-						"sha": "566c8c28cebddef5bf47831b6ce5f4f19263d2d5",
-						"date": "2025-09-17",
-						"message": "update: adjust text and icon colors on Steam library page"
-					},
-					{
-						"sha": "efcd3e8fcdbdc41d26ab2cb218eb2e1646f073ed",
-						"date": "2025-07-31",
-						"message": "updata V1.3.1"
-					},
-					{
-						"sha": "74127ab127f87bbcdb2b593128726020f13acdd2",
-						"date": "2025-07-31",
-						"message": "updata V1.3,1"
-					},
-					{
-						"sha": "b7495c9270e8785bfd49840147a5007354d47911",
-						"date": "2025-05-07",
-						"message": "update v1.3.0"
-					},
-					{
-						"sha": "94fd0d70983033f3fbadac19c68899ddafc98835",
-						"date": "2025-03-29",
-						"message": "- Fixed issue where the background images on the Store and Community pages were not filling the screen on large displays."
-					},
-					{
-						"sha": "b54da9ff4f55728c0265fe227cb0f93f671f3069",
-						"date": "2025-03-29",
-						"message": "- Added the ability to hide the News & Events page for a cleaner interface."
-					},
-					{
-						"sha": "6b87cf3cf483bd7a943a196d2122cd6af5fba611",
-						"date": "2025-03-18",
-						"message": "New cursor Icon for Steam page V1.2.0"
-					},
-					{
-						"sha": "6db219c5093c9b6960d218cafbc5f5b9ebe6543b",
-						"date": "2025-03-12",
-						"message": "UPDATA discord URL"
-					},
-					{
-						"sha": "892491f7e371b7fa1da12a537552df225c354b72",
-						"date": "2025-03-04",
-						"message": "updata"
-					},
-					{
-						"sha": "1f47199e1e5c04c9407eac341d051f7cae3c865f",
-						"date": "2025-03-04",
-						"message": "Update skin.json"
-					},
-					{
-						"sha": "4a6ca0417b141714174fe8b2a99b6270b88f8ad8",
-						"date": "2025-03-04",
-						"message": "Update README_jp.md"
-					},
-					{
-						"sha": "25f4030f0d958567eddcbc0b1ec817ae29f6157d",
-						"date": "2025-03-04",
-						"message": "Update README_zh.md"
-					},
-					{
-						"sha": "5895ba36a020deca63cad77158e9b80917af854a",
-						"date": "2025-03-04",
-						"message": "Update README.md"
-					},
-					{
-						"sha": "d4a44e32d3a6103cfe113b4e4798164407be4ed8",
-						"date": "2025-03-04",
-						"message": "Update README_jp.md"
-					},
-					{
-						"sha": "da830213bb2892fecccb5b768f4df00111d264bc",
-						"date": "2025-03-04",
-						"message": "Update README_zh.md"
-					},
-					{
-						"sha": "428310e09c20231610e329b58a4e7ea9a731aca3",
-						"date": "2025-03-04",
-						"message": "Update README.md"
-					},
-					{
-						"sha": "162b942a07ad22eda9cd22165e2533cb7bcd1c2e",
-						"date": "2025-03-04",
-						"message": "Update README.md"
-					},
-					{
-						"sha": "4f031df92a1a7c4c50ed2941874416d44d0395d8",
-						"date": "2025-03-04",
-						"message": "Update README.md"
-					},
-					{
-						"sha": "06ca35c7ac59fcb19781c3f3817a318b201e7604",
-						"date": "2025-03-04",
-						"message": "Update README.md"
-					},
-					{
-						"sha": "73cb768a92963af7d831417065d6eb3aea624b24",
-						"date": "2025-03-04",
-						"message": "Update README.md"
-					},
-					{
-						"sha": "97362c0221793797fcfd7ecd87db43059cc766d0",
-						"date": "2025-03-04",
-						"message": "Update README.md"
+						"text": "## Changelog / 更新日志\nv1.3.54 (Mar 30, 2026 / 2026年3月30日)\n\n### English\n- Updated the Steam WebKit shop page selector to match the current Steam Store DOM structure, fixing the issue where the shop background style no longer applied.\n- Revised the fallback selector rules accordingly, preventing the shop page from being misclassified and incorrectly receiving the generic fallback background.\n- Kept the `:has()`-based selector strategy for better targeting precision, stronger style override priority, and reduced style leakage across unrelated pages.\n\n### 简体中文\n- 更新了 Steam WebKit 商店页 的选择器，使其适配当前 Steam Store 的 DOM 结构，修复了商店页背景样式失效的问题。\n- 同步调整了 fallback 选择器规则，避免商店页被错误识别后套用通用 fallback 背景。\n- 继续保留基于 `:has()` 的选择器方案，以获得更精准的定位、更强的样式覆盖优先级，并减少样式泄露到无关页面的情况。",
+						"url": "https://github.com/EugeneXXXie/blueArchiveSteamSkin/releases/tag/v1.3.54"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "1.3.61",
+					"released": "2026-09-30T23:32:39Z",
+					"download": {
+						"url": "https://codeload.github.com/EugeneXXXie/blueArchiveSteamSkin/zip/7900c02a30b390315dc2ff5e5a86815ceb9abb4e",
+						"commit": "7900c02a30b390315dc2ff5e5a86815ceb9abb4e"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "Classic-Steam-Library",
@@ -2325,18 +2217,38 @@
 			"repository": "https://github.com/eyedine2/Classic-Steam-Library",
 			"license": null,
 			"version": "1.1",
-			"released": "2026-04-07T06:55:40Z",
+			"released": "2026-12-19T22:32:36Z",
 			"stars": 85,
 			"image": "https://raw.githubusercontent.com/eyedine2/Classic-Steam-Library/refs/heads/main/preview.png",
 			"kofi": "naii_",
 			"download": {
-				"url": "https://codeload.github.com/eyedine2/Classic-Steam-Library/zip/ca2e4a36911832d027153a3c83791b58007122d6",
-				"commit": "ca2e4a36911832d027153a3c83791b58007122d6"
+				"url": "https://codeload.github.com/eyedine2/Classic-Steam-Library/zip/7df3116c0369dd7e81bb0a3f12f0b47ce49dffd2",
+				"commit": "7df3116c0369dd7e81bb0a3f12f0b47ce49dffd2"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/eyedine2/Classic-Steam-Library/commits/main",
 				"commits": [
+					{
+						"sha": "7df3116c0369dd7e81bb0a3f12f0b47ce49dffd2",
+						"date": "2026-12-19",
+						"message": "Merge pull request #60 from ricewind012/main"
+					},
+					{
+						"sha": "4139a2da0d599b62551740f1ea84973dbdad1363",
+						"date": "2026-12-19",
+						"message": "remove obsolete rules"
+					},
+					{
+						"sha": "c5c83c76efee88303a83633da83613ffbe8cd8af",
+						"date": "2026-12-19",
+						"message": "update class names"
+					},
+					{
+						"sha": "3e90cd6a324d92308b3f1a0ba61640771210fc69",
+						"date": "2026-12-19",
+						"message": "minor js selector fix (need more stuff)"
+					},
 					{
 						"sha": "ca2e4a36911832d027153a3c83791b58007122d6",
 						"date": "2026-04-07",
@@ -2466,36 +2378,20 @@
 						"sha": "678defaef6a9312c51c18f8ed0989546d7202c2e",
 						"date": "2024-08-30",
 						"message": "fix: Add support for new Redline config"
-					},
-					{
-						"sha": "83d9eef2d97d7e1ef3548d203ef597649587f82d",
-						"date": "2024-08-20",
-						"message": "right align again"
-					},
-					{
-						"sha": "0ee14cce935f72de5f1c6755580c468082517f4b",
-						"date": "2024-08-20",
-						"message": "language fix"
-					},
-					{
-						"sha": "5e1f7baa439265604b7a655919f849be0a9efbd5",
-						"date": "2024-08-06",
-						"message": "beta notification in the readme"
-					},
-					{
-						"sha": "c545d84f34fe2c30a1d850dd48469c7edcef20e3",
-						"date": "2024-08-06",
-						"message": "Update issue templates"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "1.1",
+					"released": "2026-04-07T06:55:40Z",
+					"download": {
+						"url": "https://codeload.github.com/eyedine2/Classic-Steam-Library/zip/ca2e4a36911832d027153a3c83791b58007122d6",
+						"commit": "ca2e4a36911832d027153a3c83791b58007122d6"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "glass-dusk",
@@ -2505,48 +2401,48 @@
 			"author": "Yareli",
 			"repository": "https://github.com/Yareli0i/glass-dusk",
 			"license": null,
-			"version": "2.0.12",
-			"released": "2026-12-08T08:30:07Z",
-			"stars": 43,
+			"version": "2.0.16",
+			"released": "2026-12-20T00:01:25Z",
+			"stars": 46,
 			"image": "https://raw.githubusercontent.com/Yareli0i/glass-dusk/main/images/splash.jpg",
 			"kofi": "yareli0i",
 			"download": {
-				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/ed28a88f46af79e604451977fed307a8523a2105",
-				"commit": "ed28a88f46af79e604451977fed307a8523a2105"
+				"url": "https://codeload.github.com/Yareli0i/glass-dusk/zip/31c9b9edfe14162491364387083bcfbb4cf026be",
+				"commit": "31c9b9edfe14162491364387083bcfbb4cf026be"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/Yareli0i/glass-dusk/releases",
 				"versions": [
 					{
+						"version": "2.0.16",
+						"date": "2026-12-20",
+						"text": "**Steam's client of 16 December**\n- The library filters can be seen again (from Discord). The button beside the game list's search lit up, but its panel was cut off at the edge of the list, out of sight.\n- *Home* and *Collections* over the game list are lit in the accent while you are on them, and so are the list's two filters (recently played, ready to play) when they are on, where they were Steam's blue.\n- In a game, with *Overlay panels → Glass*, a panel pinned over the game drops its ground and shows the game round it again (#20).\n- In the list's drop-down, a row that is switched off no longer lights up under the pointer.",
+						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.16"
+					},
+					{
+						"version": "2.0.15",
+						"date": "2026-12-19",
+						"text": "**Steam's client of 16 December**\n- The home's *Continue* banner, and the art and colours behind the home, are the game's current ones again (#46). The client has a new address for that art, and the theme was left with the old one, which holds an out-of-date picture for some games and nothing for others. The overlay's colour, a pinned game and the sign-in screen's slideshow took the art the same way.\n- In Big Picture, a game's page takes that game's art and colours again, where it kept those of the game before.",
+						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.15"
+					},
+					{
+						"version": "2.0.14",
+						"date": "2026-12-19",
+						"text": "**Store**\n- The home takes the theme during a seasonal sale. The tall covers under the sale's art are rounded, and the card that slides up over them is dusk with round tags, where it was Steam's blue; \"90% off or more\" stands on a pane of the theme's, not on a blue slab.\n- The banners of the Steam Awards and the Year in Review have the shape of the Discovery Queue's: rounded, without the thick edge, the button in the accent. Their art stays.\n- Last month's top releases: the covers behind them are tinted with the accent and dimmed, where they were bright blue.\n- \"LIVE\" on a cover, a bundle's own discount struck out beside the sale's, and the two check boxes over *Top Sellers* have the theme's look.",
+						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.14"
+					},
+					{
+						"version": "2.0.13",
+						"date": "2026-12-19",
+						"text": "**Steam's client of 16 December**\n- The game's art is back behind a game's page and the library home (#45). Steam's update renamed its classes; Redline gives the theme's class names their new ones, but its table misses a few, and Steam's grey ground covered the art.\n- *What's New shelf* switched off hides the shelf again (from Discord).\n- Big Picture takes the theme again. Its options (*Big Picture*, *Big Picture home*, *Big Picture hours chip*) were picked by the class on Big Picture's window, which the new client names by hash, and Redline does not rename classes in a theme's options: they name both now, and the window's title as well. Its settings and a game's page had Steam's ground over the art as well.\n- In a game, the overlay's panels take *Overlay panels → Glass* again, and the desktop dialogs' near-opaque ground, which the new client let through to them, is kept off them again.\n- Notification toasts are rounded glass again, and the URL bar's buttons and the workshop and trading-card rows on a game's page keep their look: the theme found them by parts of Steam's old class names, which the new client no longer has.\n\n**Library**\n- Under a piece of news, rating, discussing and sharing are one row of buttons. Each group stood on a plate of its own; in longer languages the second dropped under the first, plate against plate, and the third stretched beside them.\n- A game's card inside a piece of news has the look it has in the store: rounded, with the discount in the accent and no blue label.\n- On a game's page, the bar in the achievement summary is in the accent, where it was Steam's blue on black, and the square corners behind the summary are gone. They were a frame Steam draws round every section of that column.",
+						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.13"
+					},
+					{
 						"version": "2.0.12",
 						"date": "2026-12-08",
 						"text": "**Library**\n- A game can be pinned (#44). Point at the art on its page: a pin comes up in the top left corner. Pinned, that game's art and colours are the theme's for the whole client, on every page, in place of the game in view, and stay so between sessions. The pin stays lit on that game's art; pressing it again lets the game go.",
 						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.12"
-					},
-					{
-						"version": "2.0.11",
-						"date": "2026-12-06",
-						"text": "**Store**\n- On a game's page, the bar with *Add to wishlist* and *View your queue* lost the dark corners round it. Its rounded card sits in a square dark box of Steam's that is exactly as large, and that box showed at the card's corners (from Discord).",
-						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.11"
-					},
-					{
-						"version": "2.0.10",
-						"date": "2026-12-05",
-						"text": "**Store**\n- A game's page stands on the theme's art alone again. Steam has started laying one of the game's screenshots behind the top of the page, twice (a blurred copy and a faint one) in a block of fixed height, with a dark glow under the trailer. Over the theme's art they left a ledge across the page where they end and blotches in the dark corners (from Discord).",
-						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.10"
-					},
-					{
-						"version": "2.0.9",
-						"date": "2026-12-04",
-						"text": "**Library**\n- The button that comes up on a cover (Play, or Download for a game not installed) is at the bottom right. At the bottom left, where Steam has it, it covered the number of copies your family owns. That badge and the download icon of a game not installed now stay together at the left; Steam put the icon at one end of the row or the other, cover by cover (#43).\n- *Game list: hide button* works beside the store and the other web pages too, when *Store: game list* is Pinned. Tucked away in one place, the list is tucked away in the other (from Discord).\n\n**Look**\n- *Corners* has a new value: Square (from Discord).\n\n**Menus**\n- A menu in a window of its own (a friend's menu, the account menu, the menus of the top bar) is solid. Its glass had nothing behind it to blur and let the window under it read through, sharp.\n- On Linux, menus lost their black corners. Linux draws these windows opaque, so there the menu fills its window, with square corners (#42).\n\n**Friends**\n- An avatar frame round your own picture at the top of the friends list is whole. It was clipped to a square, and with chats docked to the friends list its right side was cut off (from Discord).\n\n**In-game overlay**\n- With Steam's *Show toolbar as list view* (Settings → In Game), the toolbar is one glass panel round all its rows. The panel was drawn behind the first row only, and the rest hung over the game (from Discord).",
-						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.9"
-					},
-					{
-						"version": "2.0.8",
-						"date": "2026-11-30",
-						"text": "**Theme language**\n- Italiano, translated by @MakinDay ([#41](https://github.com/Yareli0i/glass-dusk/pull/41)) and read through by @DarkAxel09: Look → Theme language → Italiano puts the library home's header, the Big Picture chip and the dates in Italian. Hours are a word there, as the Italian Steam client writes them: \"54 ore giocate\".\n\n**Game page**\n- A logo at the bottom of the art no longer fades out with it. The fade into the glass is on the picture alone, as it already was with HLTB for Steam installed (from Discord).\n- New switch *Game page: art edge* (Library tab): *Sharp* ends the art in a clean line above the bar instead of fading it into the glass.",
-						"url": "https://github.com/Yareli0i/glass-dusk/releases/tag/v2.0.8"
 					}
 				]
 			},
@@ -2570,18 +2466,36 @@
 			"author": "sluhtie",
 			"repository": "https://github.com/sluhtie/graphite-steam",
 			"license": "MIT",
-			"version": "2.2.1",
-			"released": "2026-12-07T01:56:16Z",
-			"stars": 10,
+			"version": "2.2.4",
+			"released": "2026-12-18T15:12:12Z",
+			"stars": 12,
 			"image": "https://raw.githubusercontent.com/sluhtie/graphite-steam/main/docs/splash.jpg",
 			"download": {
-				"url": "https://codeload.github.com/sluhtie/graphite-steam/zip/7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92",
-				"commit": "7708fd57d44dcbd4dfb816abe7b92bb51b3ecf92"
+				"url": "https://codeload.github.com/sluhtie/graphite-steam/zip/084578a570a4bfdf20e4f63b6ecd8746e36f6a68",
+				"commit": "084578a570a4bfdf20e4f63b6ecd8746e36f6a68"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/sluhtie/graphite-steam/releases",
 				"versions": [
+					{
+						"version": "2.2.4",
+						"date": "2026-12-18",
+						"text": "![Graphite](https://raw.githubusercontent.com/sluhtie/graphite-steam/v2.2.4/docs/banner.webp)\n\nGraphite 2.2.4 covers the pages Valve redesigned lately, above all the new Community Market, and fills the gaps that were still in Steam's blue and green.\n\n## ✨ New\n- **Community Market in Graphite style**: Valve's new Market (home, search, item pages) without the green header, glow and pixel animation. \"Sell an item\", \"Buy\" and the other main buttons use your accent, the secondary buttons are readable again, and the items keep their rarity colors.\n- **Valve's newer buttons**: wherever Steam's new web design uses its blue or green buttons (Market, the Workshop of a game, charts), they now follow your accent.\n- **Guides**: the guides home of a game with grey category icons, calm headings and a Graphite info card.\n- **DLC, publisher and developer pages**: tabs and filters in Graphite style.\n\n## 🛠️ Fixes\n- **Text colors**: Valve's grey-blue texts (news hub, charts, discovery queue, friends, …) use Graphite's text greys; long light-blue texts such as guide descriptions are no longer painted in the accent.\n- **Review chart** on game pages: the last-30-days panel was filled with the full accent color; it's now a quiet tint.\n- **Cart**: the bright yellow \"prices have changed\" notice is a calm warning now.\n- **Store hero cards**: prices in your store's currency (one could show another region's price, e.g. RM instead of €), and no more raw labels like \"#LABEL_JUST_UPDATED\".\n- Small spots: the Follow button, the DLC \"Recommended\" label, the Steam Awards banner on game pages, the \"On wishlist\" flag and the \"Early access review\" label.\n- A leftover rule drew a cut-off dark box into the Market header; it's gone.\n\nThe README has new screenshots throughout, including the library views and the Market.\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam** (or reload the store and community pages).\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.2.3...v2.2.4",
+						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.2.4"
+					},
+					{
+						"version": "2.2.3",
+						"date": "2026-12-18",
+						"text": "Graphite 2.2.3 brings two ideas from the community: your favorite friends in the friends dock, and a choice of where Steam opens.\n\n## ✨ New\n- **Favorites in the friends dock** (Graphite 2.0): the friends you pinned to the top of Steam's friends list now have their own section at the top of the dock, in the order you arranged them. In the collapsed dock they come first in the avatar strip, even while they're offline.\n- **Open at launch**: a new option on the Graphite page (and in Redline) for where the main window opens when Steam starts:\n  - **Steam** (default): as set in Steam's own settings, like before.\n  - **Home**, **Library** or **Store**.\n  - **Last game**: the page of the game you played last.\n\nThanks @Legitti for both suggestions (#11).\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam**, because this update adds a new option.\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.2.2...v2.2.3",
+						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.2.3"
+					},
+					{
+						"version": "2.2.2",
+						"date": "2026-12-18",
+						"text": "Graphite 2.2.2 catches up with Steam's new client from December 16 and shows everything in your library.\n\n## 🛠️ Fixes\n- **Right-click menu in the library views** (#12): Steam's December update rebuilt its interface, and right-clicking a game in **Split**, **Grid**, **Rows** or on the start page did nothing anymore. Steam's own game menu (Play, Favorites, Add to, Manage, Properties) is back.\n- **Store suggestions in the search**: typing in the title bar search shows store results with prices again.\n- **Demos, software and playtests** (#11): the library views, the start page and the search only listed games and tools. They now also show demos, software like Wallpaper Engine and playtests, like Steam's own library. Thanks @arBorghi and @XDrunkTurnerX for the reports.\n\n## Under the hood\nSteam's new client renamed every class name of its interface. Redline translates the old names for all themes, so Graphite keeps working without a rebuild after this update. The build tool now falls back to a snapshot of the old names when the Steam install no longer provides them (see *After a Steam update* in the README).\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam**.\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.2.1...v2.2.2",
+						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.2.2"
+					},
 					{
 						"version": "2.2.1",
 						"date": "2026-12-07",
@@ -2593,24 +2507,6 @@
 						"date": "2026-12-01",
 						"text": "![Graphite](https://raw.githubusercontent.com/sluhtie/graphite-steam/v2.2.0/docs/banner.webp)\n\nGraphite 2.2 gives Graphite 2.0 a library of its own and redesigns the store pages you use most: game pages with their reviews, the cart and checkout, search, specials, charts and Steam Support.\n\n## Highlights\n\n### 📚 Library views\nNew option **Library view** (Graphite 2.0). Library opens a page of its own instead of Steam's game list:\n- **Split** (default): a searchable list and a large preview of the selected game: Play / Install, its description, achievements with your progress, playtime, size on disk, developer and publisher, reviews, Steam Deck compatibility, friends playing it now and its collections. Arrow keys move through the list, Enter opens the game.\n- **Grid**: every cover at a glance, Play on hover, uninstalled games dimmed.\n- **Rows**: one row per collection (recently played, installed, favorites, your collections), like a streaming app.\n- **Steam**: Steam's own library.\n\nPick one on the Graphite page; it switches right away. Search, filters and sort order are shared and remembered, and a game opens Steam's real game page at full width.\n\n### 🛒 Store game pages\n- **Purchase box**: bundles, subscription offers (EA Play) with their plan picker, the franchise banner and notices as clean cards.\n- **Wishlist, follow and ignore**: proper buttons with icons, and menus that no longer overlap.\n- **Media gallery**, **DRM / anti-cheat notices**, **Metacritic** and a compact **age rating**.\n- **User reviews**: a clear summary, filter chips and dark filter menus, review cards with the author on top, pill helpful buttons, a Graphite award dialog, and the write-a-review form on games you own.\n\n### 💳 Cart and checkout\n- The **cart**, the **\"Added to your cart!\"** popup and every **checkout** step as Graphite cards, with numbered steps and a tidy review step.\n- **Back to cart** in the title bar while you check out.\n- **Cart** and **Steam Support** sit at the foot of the side navigation.\n\n### 🧭 More store pages\n- **Steam Support** (help.steampowered.com): no longer blank in the client, now in Graphite style.\n- **Search and Top Sellers**: date, rating and price line up, owned games show an \"In library\" tag, and the filter column has chevrons and a real exclude control.\n- **Specials**: a calm header, no cover collages between the shelves, rounded panels.\n- **Charts**: the overview and every chart (top sellers, most played, Steam Deck, weekly, monthly, best of the year) with Graphite tables, menus and buttons.\n\n### 🎮 Library game details\nThe activity feed is open, with one card per entry instead of frames inside frames.\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam**, because this update adds a new option and themes Steam Support.\n\n- **Prefer Steam's own library?** Set **Library view** to **Steam** on the Graphite page.\n\nIf parts of the theme stop applying after a Steam client update, rebuild it with `node tools/build.mjs` in the theme folder and restart Steam.\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.1.3...v2.2.0",
 						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.2.0"
-					},
-					{
-						"version": "2.1.3",
-						"date": "2026-11-30",
-						"text": "Graphite 2.1.3 takes care of your scrollbar feedback (#5) and gives store and community pages more room.\n\n## ✨ New\n- **Fold the side navigation away** (Graphite 2.0): the button next to back / forward hides the store and community navigation, so profiles and every other page get the full width. One more click brings it back, and Graphite remembers your choice.\n- **Hide scrollbars**: a new option on the Graphite page and in Redline. It hides every scrollbar in all windows and on the store and community pages. Scrolling with the mouse wheel, touchpad and keys keeps working.\n\n## 🛠️ Fixes\n- **White scrollbar in the friends dock**: the friends list, the side navigation and the chat showed a light default scrollbar. They now use Graphite's thin, dark one like everything else.\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam**, because this update adds a new option.\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.1.2...v2.1.3",
-						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.1.3"
-					},
-					{
-						"version": "2.1.2",
-						"date": "2026-11-30",
-						"text": "A quick fix for Graphite 2.1.1.\n\n## 🛠️ Fix\n- **Back / forward** in the title bar now really react to clicks in Graphite 2.0. The invisible bar next to the logo, which holds the folded View / Friends / Games / Help menus, lay on top of them and caught every click.\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam**.\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.1.1...v2.1.2",
-						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.1.2"
-					},
-					{
-						"version": "2.1.1",
-						"date": "2026-11-30",
-						"text": "A bugfix update for Graphite 2.1. Thanks for the reports!\n\n## 🛠️ Fixes\n- **Right-click on the rail** and Graphite's other controls (side navigation, friends dock, start page, Graphite page) showed the browser menu with Back, Forward and Print. It doesn't anymore. Text fields and selected text keep their menu for copy and paste.\n- **Back / forward** in the title bar now work with the mouse, in Graphite 2.0 and with the single-row header. A click used to grab the window instead of pressing the button.\n- **The library after uninstalling a game** no longer breaks. Uninstalling from the library home could leave the top of the game list and the page cut off, with everything shifted up, until Steam restarted.\n\n## Update\n\nInstalled through Redline? Update Graphite there. For a manual install, run `git pull` in `Steam\\millennium\\themes\\graphite-steam` (or download the ZIP again).\n\nThen **restart Steam**.\n\n**Full changelog:** https://github.com/sluhtie/graphite-steam/compare/v2.1.0...v2.1.1",
-						"url": "https://github.com/sluhtie/graphite-steam/releases/tag/v2.1.1"
 					}
 				]
 			},
@@ -2666,18 +2562,23 @@
 			"author": "SUmmerLunch",
 			"repository": "https://github.com/SUmmerLunchhh/Lain_Steam_Theme",
 			"license": "MIT",
-			"version": "1.10.9",
-			"released": "2026-12-05T14:31:13Z",
+			"version": "1.11.0",
+			"released": "2026-12-16T06:41:45Z",
 			"stars": 1,
 			"image": "https://raw.githubusercontent.com/SUmmerLunchhh/Lain_Steam_Theme/main/splash.jpg",
 			"download": {
-				"url": "https://codeload.github.com/SUmmerLunchhh/Lain_Steam_Theme/zip/20f5ddf09bac79e686991993d2f71c7c610c6b86",
-				"commit": "20f5ddf09bac79e686991993d2f71c7c610c6b86"
+				"url": "https://codeload.github.com/SUmmerLunchhh/Lain_Steam_Theme/zip/953f40733a4d018437041638b800714813df45a1",
+				"commit": "953f40733a4d018437041638b800714813df45a1"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/SUmmerLunchhh/Lain_Steam_Theme/commits/main",
 				"commits": [
+					{
+						"sha": "953f40733a4d018437041638b800714813df45a1",
+						"date": "2026-12-16",
+						"message": "feat(audio): make profile page BGM toggleable"
+					},
 					{
 						"sha": "20f5ddf09bac79e686991993d2f71c7c610c6b86",
 						"date": "2026-12-05",
@@ -2822,11 +2723,6 @@
 						"sha": "821da5a6dfe0529940295d95d0c402a426a785b6",
 						"date": "2026-11-19",
 						"message": "feat(audio+ui): 底噪闪避、立体声定位、按钮按下位移、通知弹窗改造"
-					},
-					{
-						"sha": "c207244e98ee4c105c97e2ab3023ed406d9ca284",
-						"date": "2026-11-19",
-						"message": "fix(sound): 底栏的「管理下载」「添加游戏」不再误触发好友音效"
 					}
 				]
 			},
@@ -2842,7 +2738,7 @@
 			"license": null,
 			"version": "0.1.0",
 			"released": "2026-12-01T20:45:21Z",
-			"stars": 4,
+			"stars": 5,
 			"image": "https://raw.githubusercontent.com/Plaer1/LCARS/main/docs/screens/record.png",
 			"download": {
 				"url": "https://codeload.github.com/Plaer1/LCARS/zip/34dd972b1290b9d69717a40edef11647e83a6d01",
@@ -2929,18 +2825,23 @@
 			"author": "yufengOvO",
 			"repository": "https://github.com/yufengOvO/steam-leimu",
 			"license": "MIT",
-			"version": "1.1.5",
-			"released": "2026-07-21T03:59:55Z",
+			"version": "1.5",
+			"released": "2026-12-19T09:40:06Z",
 			"stars": 30,
 			"image": "https://raw.githubusercontent.com/yufengOvO/steam-leimu/refs/heads/main/images/splash.png",
 			"download": {
-				"url": "https://codeload.github.com/yufengOvO/steam-leimu/zip/9c86ffb54991e1b2cad897fa3cd4504d1a9afa5a",
-				"commit": "9c86ffb54991e1b2cad897fa3cd4504d1a9afa5a"
+				"url": "https://codeload.github.com/yufengOvO/steam-leimu/zip/cf0da641189233a8aa7e3059d3a91457f6c021e5",
+				"commit": "cf0da641189233a8aa7e3059d3a91457f6c021e5"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/yufengOvO/steam-leimu/commits/main",
 				"commits": [
+					{
+						"sha": "cf0da641189233a8aa7e3059d3a91457f6c021e5",
+						"date": "2026-12-19",
+						"message": "feat: release v1.5 with Liquid Glass, morph nav, tiered glass hierarchy, and Friends & Chat overhaul"
+					},
 					{
 						"sha": "9c86ffb54991e1b2cad897fa3cd4504d1a9afa5a",
 						"date": "2026-07-21",
@@ -3085,11 +2986,6 @@
 						"sha": "936936eb5d7a11f7f90ce6e7138748931516aafd",
 						"date": "2026-05-29",
 						"message": "feat: Steam Leimu skin v1.2.0 - dark/light theme, rounded corners, game list text styling"
-					},
-					{
-						"sha": "5ca91971aa7e60efc6c4674491a9807174908008",
-						"date": "2026-05-14",
-						"message": "更新"
 					}
 				]
 			},
@@ -3103,47 +2999,47 @@
 			"author": "Fina",
 			"repository": "https://github.com/Fisnetia/lumina",
 			"license": null,
-			"version": "1.1.3",
-			"released": "2026-12-11T10:13:27Z",
-			"stars": 3,
+			"version": "1.2.3",
+			"released": "2026-12-19T18:16:48Z",
+			"stars": 4,
 			"image": "https://raw.githubusercontent.com/Fisnetia/lumina/main/.github/cover.webp",
 			"download": {
-				"url": "https://codeload.github.com/Fisnetia/lumina/zip/b5a1daa2dc7d877c6b236af46270a7121371a013",
-				"commit": "b5a1daa2dc7d877c6b236af46270a7121371a013"
+				"url": "https://codeload.github.com/Fisnetia/lumina/zip/b4daa1cabc58b1d3a830bb4d058bc32d7ac833d0",
+				"commit": "b4daa1cabc58b1d3a830bb4d058bc32d7ac833d0"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/Fisnetia/lumina/releases",
 				"versions": [
 					{
+						"version": "1.2.3",
+						"date": "2026-12-19",
+						"text": "- Redesign mobile and away status icons and fix alignment in chat tabs and hover cards\n- Fix overlapping text when switching nav menus\n- Fix live wallpaper stalling after returning from the background and simplify the failure message\n- General performance improvements",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.2.3"
+					},
+					{
+						"version": "1.2.2",
+						"date": "2026-12-18",
+						"text": "- Redesign the login loading screen\n- Restyle the Steam Guard verification screens\n- Unify the login window backdrop",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.2.2"
+					},
+					{
+						"version": "1.2.1",
+						"date": "2026-12-18",
+						"text": "- Fix Scene wallpapers failing to load on Redline 3.7+\n- Fix missing separators in morphing navigation menus on the new Steam client\n- Fix chat message reaction bar and add-reaction button styling on the new Steam client",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.2.1"
+					},
+					{
+						"version": "1.2.0",
+						"date": "2026-12-18",
+						"text": "- Support the new Steam client released on December 17\n- Restyle desktop notifications\n- Restyle event dates on What's New\n- Fix right-clicking beside a friend opening Create category",
+						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.2.0"
+					},
+					{
 						"version": "1.1.3",
 						"date": "2026-12-11",
 						"text": "- Fix game names, unread counts and the friend request count out of place in a narrow friends list\n- Restyle friend requests interface\n- Restyle the suspicious chat warning\n- Restyle /me, /code, quotes and /random in chats",
 						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.3"
-					},
-					{
-						"version": "1.1.2",
-						"date": "2026-12-10",
-						"text": "- Fix the bottom bar download progress ignoring the theme colour\n- Download progress now eases forward instead of jumping",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.2"
-					},
-					{
-						"version": "1.1.1",
-						"date": "2026-12-09",
-						"text": "- Rare achievements: a glowing border with flowing colours replaces the running light\n- Game page achievements: themed progress bar, rare featured achievement in iridescent letters\n- Fix the blur on friends appearing only after a friend group finishes opening\n- Fix video wallpapers disappearing after Steam's GPU process restarts",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.1"
-					},
-					{
-						"version": "1.1.0",
-						"date": "2026-12-08",
-						"text": "- Fix pictures not showing in chats\n- Redesign chat window: floating message box, upload card, voice chat bar, emoticon picker and reactions\n- New animations for messages, the message box and chat tabs\n- Player hover card: rounded corners, opens next to the avatar\n- Improved visibility of timestamps, nicknames and your own messages",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.1.0"
-					},
-					{
-						"version": "1.0.3",
-						"date": "2026-12-05",
-						"text": "- Fix & redesign achievement page.\n- Improved text visibility in the friends list.\n- Fix chat tabs\n- Featured update cards: removed the dark gap between header and banner image",
-						"url": "https://github.com/Fisnetia/lumina/releases/tag/v1.0.3"
 					}
 				]
 			},
@@ -3157,19 +3053,29 @@
 			"author": "kuska1",
 			"repository": "https://github.com/kuska1/Material-Theme",
 			"license": "MIT",
-			"version": "1.6.2",
-			"released": "2026-12-09T00:49:16Z",
-			"stars": 93,
+			"version": "1.6.4",
+			"released": "2026-12-17T22:57:38Z",
+			"stars": 97,
 			"image": "https://raw.githubusercontent.com/kuska1/Material-Theme/refs/heads/main/.github/banner.jpg",
 			"kofi": "flowird",
 			"download": {
-				"url": "https://codeload.github.com/kuska1/Material-Theme/zip/345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
-				"commit": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56"
+				"url": "https://codeload.github.com/kuska1/Material-Theme/zip/af43add06cfdfa6c2de9c25f1994af7a3f6cf59b",
+				"commit": "af43add06cfdfa6c2de9c25f1994af7a3f6cf59b"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/kuska1/Material-Theme/commits/main",
 				"commits": [
+					{
+						"sha": "af43add06cfdfa6c2de9c25f1994af7a3f6cf59b",
+						"date": "2026-12-17",
+						"message": "store styling fix"
+					},
+					{
+						"sha": "f29f2177e67a2f37cc1dcf5c8170032b48cda24c",
+						"date": "2026-12-17",
+						"message": "more store styling back, cart page styling back, checkout page improve, fix: https://github.com/kuska1/Material-Theme/issues/75, updated plugins support for protondb, auto-claim, updated & improved ma"
+					},
 					{
 						"sha": "345ea6e02fdec5d0f08c6481a6c12a288ab31a56",
 						"date": "2026-12-09",
@@ -3309,16 +3215,6 @@
 						"sha": "2a0b39889ce1b23ae54631303f6626fbd7adf262",
 						"date": "2026-08-13",
 						"message": "sign in page fix"
-					},
-					{
-						"sha": "549b64331711e6c5b96d508ea07da20c5e882a55",
-						"date": "2026-08-06",
-						"message": "fix: https://github.com/kuska1/Material-Theme/issues/46"
-					},
-					{
-						"sha": "de1cf855845cf6d7c27c8889965de285b3be2356",
-						"date": "2026-07-20",
-						"message": "improves & fixes"
 					}
 				]
 			},
@@ -3343,17 +3239,42 @@
 			"repository": "https://github.com/RoseTheFlower/MetroSteam",
 			"license": null,
 			"version": "",
-			"released": "2026-11-20T10:42:03Z",
-			"stars": 282,
+			"released": "2026-12-19T07:53:53Z",
+			"stars": 285,
 			"image": "https://i.imgur.com/PQF7r4t.png",
 			"download": {
-				"url": "https://codeload.github.com/RoseTheFlower/MetroSteam/zip/4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d",
-				"commit": "4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d"
+				"url": "https://codeload.github.com/RoseTheFlower/MetroSteam/zip/ae51cccf9fb9c96f746578669ecdef15740c1b73",
+				"commit": "ae51cccf9fb9c96f746578669ecdef15740c1b73"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/RoseTheFlower/MetroSteam/commits/master",
 				"commits": [
+					{
+						"sha": "ae51cccf9fb9c96f746578669ecdef15740c1b73",
+						"date": "2026-12-19",
+						"message": "Class name conversions"
+					},
+					{
+						"sha": "843d838c6b2a90c9d715a067d74ff7b9779318d5",
+						"date": "2026-12-19",
+						"message": "Class name conversions"
+					},
+					{
+						"sha": "e9e75b92eb997d686cc2f5296d72c033d0a9c56c",
+						"date": "2026-12-19",
+						"message": "Class name conversions"
+					},
+					{
+						"sha": "98cfb68c1b05d5a6405b80682d3ea9f976beea94",
+						"date": "2026-12-19",
+						"message": "Class conversions"
+					},
+					{
+						"sha": "68e4e0e9787031d3430ffa655097fcc33803e75e",
+						"date": "2026-12-19",
+						"message": "Further skinning (before the current Steam version)"
+					},
 					{
 						"sha": "4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d",
 						"date": "2026-11-20",
@@ -3478,41 +3399,20 @@
 						"sha": "28494d0acfb86dd17bde6fab36ab2217c45488e0",
 						"date": "2026-03-20",
 						"message": "Skinning, corrections, re-formatting"
-					},
-					{
-						"sha": "565adcb92ef582eabd11a644fe76a8acbb9f583b",
-						"date": "2026-03-13",
-						"message": "Download page text skinning"
-					},
-					{
-						"sha": "433daeefd84ed709b0a9cef176a3fd2d9e89af57",
-						"date": "2026-03-11",
-						"message": "Menu separated for quicker loading"
-					},
-					{
-						"sha": "a5f4d525067d4631f8c4f2ee62dadf5a1be7ddb9",
-						"date": "2026-03-11",
-						"message": "Menu separation experiments"
-					},
-					{
-						"sha": "d566c106d503f0dbb4011a5c4c3e5ae20ea0a637",
-						"date": "2026-03-10",
-						"message": "Quick fixes prompted by Valve's updates"
-					},
-					{
-						"sha": "5fc0e74cf79931bd6ca3987ea855c2a845d15821",
-						"date": "2026-02-11",
-						"message": "Quick skinning of unskinned elements etc"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "",
+					"released": "2026-11-20T10:42:03Z",
+					"download": {
+						"url": "https://codeload.github.com/RoseTheFlower/MetroSteam/zip/4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d",
+						"commit": "4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "aerothemesteam",
@@ -3582,19 +3482,25 @@
 			"author": "SaiyajinK",
 			"repository": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam",
 			"license": null,
-			"version": "6.7.6",
-			"released": "2026-12-12T10:57:25Z",
-			"stars": 136,
+			"version": "6.8.0",
+			"released": "2026-12-19T11:29:00Z",
+			"stars": 138,
 			"image": "https://raw.githubusercontent.com/SaiyajinK/SaiyajinK/root/millennium_header_animated.webp",
 			"kofi": "saiyajink",
 			"download": {
-				"url": "https://codeload.github.com/SaiyajinK/Minimal-Dark-for-Steam/zip/46e0d0772a6d8639b39b66331703a2c93d30c318",
-				"commit": "46e0d0772a6d8639b39b66331703a2c93d30c318"
+				"url": "https://codeload.github.com/SaiyajinK/Minimal-Dark-for-Steam/zip/91bd13cc66385dbdd9d836b64e9da6310642a2ef",
+				"commit": "91bd13cc66385dbdd9d836b64e9da6310642a2ef"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases",
 				"versions": [
+					{
+						"version": "6.8.0",
+						"date": "2026-12-19",
+						"text": "- New various option : `Non-Steam game playtime`\n- Fixed the library background color following the latest Steam update.\n- Fixed the hover effect on blocks in the notification popup.\n- Fixed the size of the unread message count in the compact friends list.\n- Fixed the display height of landscape images in the Recent Games and What's Being Played sections of the library.\n- Fixed the notification popup height when using the Minimal setting in the `Notification toast UI` option.\n- Fixed the notification popup text color option.",
+						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.8.0"
+					},
 					{
 						"version": "6.7.6",
 						"date": "2026-12-12",
@@ -3618,12 +3524,6 @@
 						"date": "2026-11-26",
 						"text": "- New webkit option : `Homepage gift card section` ([Discord request](https://discord.com/channels/1367109896419676203/1575163274612187326))\n- Various skin fixes and improvements.",
 						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.7.0"
-					},
-					{
-						"version": "6.6.8",
-						"date": "2026-11-22",
-						"text": "- New various option : `Settings tabs layout`\n- Fixed the `Mouseover animation of settings menu tabs` option.\n- Fixed the hover effect on the `Information ⓘ` button on game pages.",
-						"url": "https://github.com/SaiyajinK/Minimal-Dark-for-Steam/releases/tag/6.6.8"
 					}
 				]
 			},
@@ -3773,17 +3673,27 @@
 			"repository": "https://github.com/NotKuromi/NeonInTheWoods",
 			"license": "MIT",
 			"version": "2.0",
-			"released": "2026-12-02T15:15:44Z",
+			"released": "2026-12-18T00:05:27Z",
 			"stars": 0,
 			"image": "https://raw.githubusercontent.com/NotKuromi/NeonInTheWoods/main/High.gif",
 			"download": {
-				"url": "https://codeload.github.com/NotKuromi/NeonInTheWoods/zip/00769992cbeed35c5790777b71404320778b3ccb",
-				"commit": "00769992cbeed35c5790777b71404320778b3ccb"
+				"url": "https://codeload.github.com/NotKuromi/NeonInTheWoods/zip/a97cc2f17203d8f41b4e64c32a0aa64307881500",
+				"commit": "a97cc2f17203d8f41b4e64c32a0aa64307881500"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/NotKuromi/NeonInTheWoods/commits/main",
 				"commits": [
+					{
+						"sha": "a97cc2f17203d8f41b4e64c32a0aa64307881500",
+						"date": "2026-12-18",
+						"message": "Fixed new Steam elements"
+					},
+					{
+						"sha": "ee113c4443b1482c88560e5dd6c08486f40bfd24",
+						"date": "2026-12-18",
+						"message": "Text bug fixed"
+					},
 					{
 						"sha": "00769992cbeed35c5790777b71404320778b3ccb",
 						"date": "2026-12-02",
@@ -3918,7 +3828,7 @@
 			"license": null,
 			"version": "1.1.0",
 			"released": "2026-10-20T15:19:34Z",
-			"stars": 132,
+			"stars": 134,
 			"image": "https://i.imgur.com/dqCDCH2.png",
 			"download": {
 				"url": "https://codeload.github.com/dotFelixan/NEVKO-UI/zip/47733c96cb6c0c3281c1d2e9b3c33ef3aa70b8e3",
@@ -4096,19 +4006,34 @@
 			"author": "MapleAtMorning",
 			"repository": "https://github.com/MapleAtMorning/OldSteam-Theme",
 			"license": null,
-			"version": "0",
-			"released": "2026-02-28T18:19:54Z",
+			"version": "1.0.2",
+			"released": "2026-12-20T21:24:01Z",
 			"stars": 52,
 			"image": "https://raw.githubusercontent.com/MapleAtMorning/MapleAtMorning/main/steamui.png",
 			"kofi": "mapleatmorning",
 			"download": {
-				"url": "https://codeload.github.com/MapleAtMorning/OldSteam-Theme/zip/9a7214a90ddc3af1dae14786719103cd7c186e6e",
-				"commit": "9a7214a90ddc3af1dae14786719103cd7c186e6e"
+				"url": "https://codeload.github.com/MapleAtMorning/OldSteam-Theme/zip/a3471ceecfb1605f36add2010266be0731ce4aed",
+				"commit": "a3471ceecfb1605f36add2010266be0731ce4aed"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/MapleAtMorning/OldSteam-Theme/commits/main",
 				"commits": [
+					{
+						"sha": "a3471ceecfb1605f36add2010266be0731ce4aed",
+						"date": "2026-12-20",
+						"message": "Update README.md"
+					},
+					{
+						"sha": "de63912231b79874df78381f59942241b1eecb5f",
+						"date": "2026-12-19",
+						"message": "Activity Online/In Game Fix"
+					},
+					{
+						"sha": "10fb635634e4cd6fb31dfbae409e1ee7a66d94bd",
+						"date": "2026-12-18",
+						"message": "Steam Classname Fix"
+					},
 					{
 						"sha": "9a7214a90ddc3af1dae14786719103cd7c186e6e",
 						"date": "2026-02-28",
@@ -4243,31 +4168,20 @@
 						"sha": "1ec84b407103514e2ac35cd4b32fe7d3ba7cb560",
 						"date": "2024-03-05",
 						"message": "mediamangerutils -> screenshotmanagerdialog"
-					},
-					{
-						"sha": "e870ba06695d8b393ea40f043e1555f52fc968c8",
-						"date": "2024-03-05",
-						"message": "Steam Browser"
-					},
-					{
-						"sha": "edae4e1d71ac26d133745601ea781b869bff89dd",
-						"date": "2024-03-04",
-						"message": "Basic Game Store Styling"
-					},
-					{
-						"sha": "55396683e872dfd85c819c1f617a1f64c3f0ea60",
-						"date": "2024-02-28",
-						"message": "Start of Game Page"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "0",
+					"released": "2026-02-28T18:19:54Z",
+					"download": {
+						"url": "https://codeload.github.com/MapleAtMorning/OldSteam-Theme/zip/9a7214a90ddc3af1dae14786719103cd7c186e6e",
+						"commit": "9a7214a90ddc3af1dae14786719103cd7c186e6e"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "PlayStation-5-Theme",
@@ -4333,7 +4247,7 @@
 			"license": null,
 			"version": "1.8",
 			"released": "2026-10-22T03:20:43Z",
-			"stars": 69,
+			"stars": 68,
 			"image": "https://i.imgur.com/uXtPTnr.png",
 			"download": {
 				"url": "https://codeload.github.com/shdwmtr/simply-dark/zip/d5fde36af9ad4d376664fad7f211e76da720bba6",
@@ -4507,7 +4421,7 @@
 			"license": "MIT",
 			"version": "",
 			"released": "2026-11-26T15:50:15Z",
-			"stars": 297,
+			"stars": 300,
 			"image": "https://raw.githubusercontent.com/SpaceTheme/Steam/main/.github/assets/preview/preview.webp",
 			"kofi": "spacetheme",
 			"download": {
@@ -4806,42 +4720,47 @@
 			"author": "NVHT",
 			"repository": "https://github.com/NVHT/Steam-Enhanced",
 			"license": "MIT",
-			"version": "1.8.0",
-			"released": "2026-12-12T10:52:13Z",
-			"stars": 28,
+			"version": "1.9.1",
+			"released": "2026-12-20T12:05:36Z",
+			"stars": 38,
 			"image": "https://raw.githubusercontent.com/NVHT/Steam-Enhanced/main/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/20031c19148e96db6c443df1486bca4e155ab3ac",
-				"commit": "20031c19148e96db6c443df1486bca4e155ab3ac"
+				"url": "https://codeload.github.com/NVHT/Steam-Enhanced/zip/093731eab410f93360878a70b1bbdfe4f9b0e21e",
+				"commit": "093731eab410f93360878a70b1bbdfe4f9b0e21e"
 			},
 			"notes": {
-				"source": "changelog",
-				"url": "https://github.com/NVHT/Steam-Enhanced/blob/20031c19148e96db6c443df1486bca4e155ab3ac/CHANGELOG.md",
+				"source": "release",
+				"url": "https://github.com/NVHT/Steam-Enhanced/releases",
 				"versions": [
 					{
-						"version": "1.8.0",
-						"date": "",
-						"text": "> A new mark, and a start that builds it piece by piece and greets you. The title bar's search becomes a command center for everything in Steam. Checkout, the cart, Community friends and the Store's game pages are redrawn, and the theme leaves the in-game overlay to Steam.\n\n**Startup**\n- **Logo entrance**: the main window builds the theme's new mark, greets you by name, then the mark settles into the title bar and your avatar into the profile. The status line marks a Steam anniversary, a wishlist sale or a theme update.\n- **Startup style**: one setting for the whole start, **Sparks**, **Quiet** or **Steam**, in place of the separate splash and background ones. Your saved choice moves to the nearest.\n- **Friends window**: no longer flashes or stays over the start; one left open when Steam closed still comes back.\n\n**Search**\n- **Command center**: the title bar's search finds games, friends, pages, settings and actions, over Store and Community pages too. **Navigation › Search › Game list** keeps the old way.\n\n**Appearance**\n- **Custom colours and fonts**: a colour picker for each colour, and any font installed on your computer, in any alphabet, on web pages too.\n- **Acrylic**: a Window backdrop that shows the desktop, blurred, behind the windows you choose. It needs the Steam Enhanced Companion plugin, on Windows; without it nothing changes.\n- **Tidier settings**: Appearance sits under Look, Accessibility, Glass & art and Menus, and the rail can hide Home and Friends.\n\n**Library and downloads**\n- **What's New**: your games' last posts show at once while the new ones load, and stay when they can't be read.\n- **Downloads**: drag a scheduled or unscheduled game into Up Next, or send it there with the arrow key.\n\n**Store**\n- **Checkout**: the whole flow in the theme, the payment step included, with the field that's wrong outlined.\n- **Cart**: prices on items and recommendations take the Store's price chip.\n- **Game pages**: recent events fill their row, every card on the right has a heading, and Share, Embed and Report sit in the hero.\n- **Lists**: bundles and the ranked list share one item row; the reminder button and checkboxes look the same on every page.\n- **Logos**: a game's logo comes back after a failed lookup instead of dropping to its name.\n\n**Community**\n- **Friends**: your profile's background as the header, friends by state as even tiles, and Add a Friend in the theme's cards. Manage Friends works.\n\n**Changed**\n- **In-game overlay**: Steam's own again. The theme's overlay layout and its settings are gone; how dark the backdrop is stays yours to set.\n- **Toasts and spinners**: the Compact toast and all spinners but **Refined** and **Classic** are gone.\n\n**Fixes**\n- **Play button**: never left hidden on a game page (#73).\n- **Steam's beta client**: scripts that failed to load there run again (#65).\n- **Startup on fast PCs**: a very short start no longer stops the theme from loading.\n- **Personal Calendar**: the right day, month and weekday in every language.\n- **Other languages**: buttons, dates and colour names have room for longer words."
+						"version": "1.9.1",
+						"date": "2026-12-20",
+						"text": "Dec 20, 2026\n\n> Profiles open under their background as a full cover, and Steam's new Market, the inventory, trades and Workshop share one look. Game art can fill the main window while other windows blur your desktop.\n\n**Community**\n- **Profile page**: the new Banner layout puts the background over wider showcases, with each game's achievement rarity beside its progress. It is the default; Classic keeps Steam's own layout (Theme settings › Web pages).\n- **Market**: Steam's new Market takes the theme's look, from its home page and search to its listings and dialogs.\n- **Inventory, trades and groups**: redesigned with the same cards and fields, and larger item tiles get sharper pictures.\n- **Workshop, media and broadcasts**: the Workshop's home, the screenshot and video lists and the broadcast pages are redesigned too.\n\n**Store**\n- **Hardware**: Valve's hardware pages, Remote Play and Friend Activity are in the theme's look.\n- **Sales**: a trailer on a sale page opens in the theme's player.\n\n**Client**\n- **Window backdrop**: Game art + Desktop shows game art in the main window and the blurred desktop in the others. Backdrop colours matches the accent and panels to the art, and web pages can have a Solid background.\n- **Overlay bar**: it starts with the logo, the time and your session. If you never changed the setting, Play time and Last two weeks are now off: turn them on under In the bar.\n\n**Plugins**\n- **Augmented Steam 6** and all five **Achievement Manager** designs are supported.\n\n**Fixes and polish**\n- **Non-Steam games**: the note on their page is a compact card, without an empty strip below it.\n- **Translations**: the new words are in every language, and Ukrainian counts keep their number.\n\n**Under the hood**\n- **Library**: Home, collections, Downloads, friends and the game page only redraw the rows and cards that changed.\n- **Pictures**: one stuck on a slow Steam server is tried from another.",
+						"url": "https://github.com/NVHT/Steam-Enhanced/releases/tag/v1.9.1"
 					},
 					{
-						"version": "1.7.23",
-						"date": "2026-12-11",
-						"text": "Home's stage auto-switch now keeps switching games when Animations is set to Reduced, while still holding the hero push-in animation still.\n\n**Home**\n- **Auto-switch**: continues switching games and showing the progress bar under **Animations: Reduced** without running the hero's push-in zoom."
+						"version": "1.9.0",
+						"date": "2026-12-18",
+						"text": "Dec 18, 2026\n\n> Give a game your own title, decide where it belongs in A–Z and try new artwork on its page. From sign-in to the Library, stars trace the Steam Enhanced mark.\n\n**Library**\n- **Rename** opens from a game's right-click menu. Set a display name and a separate Sort as name, and see which games will sit either side of it. Your edits stay on this PC.\n- **A–Z by title** puts games under the names you see in the Library. A Sort as name you chose in Steam still counts unless you set one in Rename.\n- **Trademark signs** lets you hide ™, ® and © in game titles and leave them out of the sort order too.\n- **Artwork Browser** brings SteamGridDB to the game page through Steam Enhanced Companion. Browse portrait and wide covers, backgrounds, logos and icons. Try a pick, then choose Apply or Put back. Animated WebP artwork and icons stay available offline.\n\n**Client**\n- **Constellation** replaces Sparks and Splash. The same stars follow you from sign-in to the Library, then scatter as it opens. Quiet and Steam's own startup are still available.\n- **Reduced motion** keeps the constellation still. Decorative animations pause when Steam loses focus, while loading indicators keep moving.\n\n**Under the hood**\n- **Startup** begins loading the Library's styles while the scripts arrive. If Home is already on screen, the theme checks it again once the styles are in place.\n- **Vite** bundles the scripts and styles each window uses together, so Steam can load them in fewer requests.",
+						"url": "https://github.com/NVHT/Steam-Enhanced/releases/tag/v1.9.0"
 					},
 					{
-						"version": "1.7.22",
-						"date": "2026-12-11",
-						"text": "A round of polish across Store and Community pages, uncropped art in Discounts & Events and friend hover cards, and new toggles for keyboard focus rings and Achievement Guide stat colours.\n\n**Store**\n- **Game pages**: Family Sharing and Steam notices use the gold notice band; the coming-soon box and off-topic review banner take the theme's card and notice styles; Buy's editions header sits inside the card; both `Explore event` buttons are themed.\n- **Fixes**: Discounts & Events columns keep their art uncropped without background bars; recommendation friend avatars drop Steam's 1px padding; social linkbar chips align cleanly.\n\n**Community**\n- **Breadcrumbs**: unified into one row with chevrons and a current-page chip across all sites.\n- **Discussions & Hubs**: Discussions gets stepper paging and a themed reply box; the Screenshots tab's search and `?` help sit cleanly in the toolbar.\n\n**Client & Settings**\n- **Hover cards & corners**: friend hover cards keep the game capsule's natural aspect ratio; discount badges and collapsed dock game icons follow **Corners**.\n- **Appearance**: **Focus ring** toggles keyboard focus outlines on client and web.\n\n**Plugins**\n- **Achievement Guide & Augmented Steam**: **Web pages › Extensions › Achievement Guide colours** tints stat tiles and chips from its inline colours; Augmented Steam's WSGF certifications join the right-column cards."
+						"version": "1.8.8",
+						"date": "2026-12-18",
+						"text": "Dec 17, 2026\n\n> Steam's latest client renamed the classes behind most of its screens. The theme follows them, so its look is back on every page, dialog and window.\n\n**Fixes and polish**\n- **Steam's update**: the Library, game pages, Home, dialogs, settings, Friends, Downloads, the overlay and sign-in all take the theme's look again on Steam's new client.\n- **Sign-in**: the Sparks and Splash backgrounds sit under the form again.\n\n**Under the hood**\n- **Steam's parts**: the theme reaches Steam's stores, dialogs, menus and services through one named list, so the next Steam update is fixed in one place.",
+						"url": "https://github.com/NVHT/Steam-Enhanced/releases/tag/v1.8.8"
 					},
 					{
-						"version": "1.7.21",
-						"date": "2026-12-09",
-						"text": "A game page's customer reviews are redesigned, with a summary card, filter chips and each review as a card. More of the page joins the cards: Early Access, the rows at its foot, review scores and awards. Backdrop on web pages gains an Off choice.\n\n**Store**\n- **Customer reviews**: a summary card with the share of positive reviews, All / Positive / Negative as chips, the other filters in the theme's menus, and each review as a card with its author's picture, name and counts, the theme's thumbs and vote chips.\n- **Game pages**: Early Access and its discussions banner, the Steam Deck Top Played banner, What Curators Say, the age rating, Metacritic, OpenCritic and awards are cards; the score rows keep their tooltips.\n- **Rows at a game page's foot**: More from the developer, More like this and the event block look like the front page's rows, their tiles lined up with the buttons, the wishlist heart on wide tiles.\n\n**Client**\n- **Backdrop on web pages**: a new Off choice hides the game art from the whole window while a Store or Community page shows.\n- **Fixes**: the splash's board matches Home's height after a Reload UI.\n\n**Plugins**\n- **Augmented Steam, SteamDB, Achievement Guide**: their blocks in a game page's right column are cards like the theme's; HowLongToBeat's times read as a grid."
+						"version": "1.8.7",
+						"date": "2026-12-18",
+						"text": "Dec 16, 2026\n\n> Colours redrawn, five presets to a mood plus a Systems group, and a Play colour that turns every Play button to your accent. A game's Workshop gets the hub's header card, Steam's own toasts each get a drawing of their own, and the review dialog takes the theme's look.\n\n**Client**\n- **Colours**: the presets are redrawn, five to a mood, each with an accent of its own, plus a Systems group; Custom sits beside Enhanced and can set Play's colour too.\n- **Play colour**: Green, or Accent: every Play button in your accent, with Install turning grey beside it.\n- **Toasts**: Steam's own notices each get a drawing: updates, sign-in, Remote Play, badges and rewards, events, Replay. Friends without a profile background get one for their kind of toast.\n- **Review dialog**: Yes and No as the theme's segmented control, and Visibility as the theme's picker.\n- **Controller Layout**: its window in the theme's grounds, title bar and cards, blurred with the other dialogs.\n\n**Library**\n- **Achievements page**: Steam's colours, switches and search field drawn as in the overlay's Achievements window, from one place.\n\n**Community**\n- **Workshop**: a game's Workshop shows the hub's header card with the Workshop's pitch in it, and its shelves, lists and filters in the theme's look.\n- **Hub**: Store Page keeps the accent when an extension adds buttons before it, and the toolbar spans the page.\n- **Discussions**: the post menu is the theme's popup panel; awards and names sit level.\n\n**Fixes and polish**\n- **Install and Play**: Install, Update and Resume, and Play in your accent, are deep enough for white text to read on every preset.\n- **Review dialog**: Escape closes the Visibility list, not the dialog with your review in it.\n- **Store game page**: a few rules that slowed the page as it loaded are gone.\n\n**Under the hood**\n- **Achievements**: one way to read your achievements and their sets, everywhere the theme shows them.",
+						"url": "https://github.com/NVHT/Steam-Enhanced/releases/tag/v1.8.7"
 					},
 					{
-						"version": "1.7.20",
-						"date": "2026-12-08",
-						"text": "Store game pages are now built of cards, and can show the game's own logo instead of its name. Pick which Store and Community pages the theme restyles, and find a batch of fixes from your reports on Community pages, in the tray and on the game page.\n\n**Store**\n- **Game pages in cards**: below the media, the page reads as two columns of cards: the Buy card, DLC, events, About, requirements and the right column's blocks. Blocks Steam leaves empty no longer leave a gap or a blank card.\n- **Game title**: a new setting (Theme settings › Web pages) shows a game page's title as its name, the game's own logo, or the logo with the name under it.\n- **Front page**: the featured slides show each game's logo, trimmed of its empty margins, or its title when it has none.\n- **Faster**: price chips cost the page less work each time it restyles.\n\n**Community**\n- **Discussions**: a topic's first post keeps its author and date beside the avatar; its Quote and Award buttons use the theme's icons, and replies are cards like the first post.\n- **Friends**: the side menu has the theme's icons and no underline on hover; Add a Friend is centred and each friend's picture has its status ring.\n- **Inventory**: the game tabs centre their icon, name and count.\n\n**Client**\n- **Themed pages**: Theme settings › Web pages › Sites picks which Store and Community page groups the theme restyles; the rest look as Steam draws them.\n- **Theme settings**: open in a window, an overlay or a panel beside the rail (Redline › Theme settings open in); Settings search appears only in Steam's Settings window, not in plugins' windows.\n- **Fixes**: the tray's Friends opens the Friends window with Steam closed to the tray; a long collection name in the game list shows whole on hover, its count centred; the splash's panels match Home's.\n\n**Plugins**\n- **Easy SteamGrid**: its buttons sit among the tools in the theme's look instead of over Home's Add shelf, its Home menu gathers collections into one submenu that scrolls, and its picker window has the theme's look.\n- **HowLongToBeat**: the plugin's empty placeholder no longer shows over a game's art when HowLongToBeat has no times for it."
+						"version": "1.8.6",
+						"date": "2026-12-18",
+						"text": "Dec 15, 2026\n\n> Community profiles keep Steam's layout at the page width: showcases stay where their art meets the background, the side column and comments sit beside them, and every block is a see-through card over the art. Six Vivid colour presets, and Store pages that show demos as they should.\n\n**Community**\n- **Profiles**: Steam's own layout, filled out to the page width. The showcases keep Steam's place, so showcase art cut to meet the background lines up, full-width backgrounds included; the side column and the comments move out beside them, and the header, columns and showcases are see-through cards.\n- **Error page**: Steam's \"error communicating with the network\" page is one card in the theme's look.\n- **Comments**: Post Comment stays on the formatting row.\n\n**Store**\n- **Game pages**: a demo's Install and its full game join the Buy card, friends who want or own the game sit in a card, and the queue's buttons are one centred group.\n- **Sales**: rows show the review score and a demo's Install Demo; the front page's price and button never squeeze.\n- **Page width**: every Store and Community page holds its layout at Steam's 1200 px width.\n\n**Client**\n- **Settings**: six Vivid colour presets; Recent games click plays or opens the game page; Cards at start picks the overlay cards a game opens with; Blurred windows and Material work with the Game art backdrop.\n\n**Fixes and polish**\n- **Store country**: the wishlist sale count and the overlay's DLC card use your country's prices.",
+						"url": "https://github.com/NVHT/Steam-Enhanced/releases/tag/v1.8.6"
 					}
 				]
 			},
@@ -4855,18 +4774,23 @@
 			"author": "FalconFo",
 			"repository": "https://github.com/FalconFo/steam-oled",
 			"license": null,
-			"version": "0.9.0-beta.1",
-			"released": "2026-12-08T17:17:37Z",
+			"version": "0.9.5-beta.1",
+			"released": "2026-12-19T12:42:41Z",
 			"stars": 1,
 			"image": "https://raw.githubusercontent.com/FalconFo/steam-oled/main/media/gamepage.png",
 			"download": {
-				"url": "https://codeload.github.com/FalconFo/steam-oled/zip/b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
-				"commit": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd"
+				"url": "https://codeload.github.com/FalconFo/steam-oled/zip/cd0341a92545e289c2b1e233f92a554cca16af03",
+				"commit": "cd0341a92545e289c2b1e233f92a554cca16af03"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/FalconFo/steam-oled/commits/main",
 				"commits": [
+					{
+						"sha": "cd0341a92545e289c2b1e233f92a554cca16af03",
+						"date": "2026-12-19",
+						"message": "0.9.5 BETA release"
+					},
 					{
 						"sha": "b799fbd8bed926cdd07eeee4b3eeee8795bfd0fd",
 						"date": "2026-12-08",
@@ -4909,18 +4833,33 @@
 			"author": "Pota",
 			"repository": "https://github.com/Plyxen/steam-rice",
 			"license": "GPL-3.0",
-			"version": "1.5.1",
-			"released": "2026-11-28T14:07:16Z",
+			"version": "1.6.2",
+			"released": "2026-12-19T12:36:46Z",
 			"stars": 2,
 			"image": "https://raw.githubusercontent.com/Plyxen/steam-rice/main/assets/library.webp",
 			"download": {
-				"url": "https://codeload.github.com/Plyxen/steam-rice/zip/2d6940b213ecf24af5243b005c7b32aa8de1f527",
-				"commit": "2d6940b213ecf24af5243b005c7b32aa8de1f527"
+				"url": "https://codeload.github.com/Plyxen/steam-rice/zip/9cb5bd5e2b3c610446c0f836509c20ceea7668ae",
+				"commit": "9cb5bd5e2b3c610446c0f836509c20ceea7668ae"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/Plyxen/steam-rice/commits/main",
 				"commits": [
+					{
+						"sha": "9cb5bd5e2b3c610446c0f836509c20ceea7668ae",
+						"date": "2026-12-19",
+						"message": "1.6.2: no quote marks left in the scripts' regular expressions"
+					},
+					{
+						"sha": "eccf63236398f50997018b83bc125984777fd7b4",
+						"date": "2026-12-18",
+						"message": "1.6.1: the rice bowl button and colours are back after Steam's December update"
+					},
+					{
+						"sha": "3ef3592bc8ddd50f9a7f93ad44b5238c0feb206b",
+						"date": "2026-12-16",
+						"message": "1.6.0: colours in Redline's theme settings"
+					},
 					{
 						"sha": "2d6940b213ecf24af5243b005c7b32aa8de1f527",
 						"date": "2026-11-28",
@@ -5063,19 +5002,24 @@
 			"author": "Jonius7",
 			"repository": "https://github.com/Jonius7/SteamUI-GoldenEra",
 			"license": "Apache-2.0",
-			"version": "0.6.2-beta",
-			"released": "2026-06-09T09:49:48Z",
+			"version": "0.6.3-beta",
+			"released": "2026-12-18T00:39:09Z",
 			"stars": 5,
 			"image": "https://i.imgur.com/fMW9D8w.png",
 			"kofi": "jonius7",
 			"download": {
-				"url": "https://codeload.github.com/Jonius7/SteamUI-GoldenEra/zip/7a452d3d66dd7b3b71f6af2914aacf5f48d3fd43",
-				"commit": "7a452d3d66dd7b3b71f6af2914aacf5f48d3fd43"
+				"url": "https://codeload.github.com/Jonius7/SteamUI-GoldenEra/zip/257ea45053b386397e482284b38c268fd61b73ce",
+				"commit": "257ea45053b386397e482284b38c268fd61b73ce"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/Jonius7/SteamUI-GoldenEra/commits/master",
 				"commits": [
+					{
+						"sha": "257ea45053b386397e482284b38c268fd61b73ce",
+						"date": "2026-12-18",
+						"message": "Update What's New (bottom of page) to work again"
+					},
 					{
 						"sha": "7a452d3d66dd7b3b71f6af2914aacf5f48d3fd43",
 						"date": "2026-06-09",
@@ -5220,11 +5164,6 @@
 						"sha": "d0b6e84809d573c3a0244eb904119476a7d0d544",
 						"date": "2025-08-17",
 						"message": "Add esbuild to compile CSS"
-					},
-					{
-						"sha": "c03cc2f3cd5050c0764f7d445535b529c7c8049f",
-						"date": "2025-08-17",
-						"message": "Working What's New implementation"
 					}
 				]
 			},
@@ -5238,18 +5177,24 @@
 			"author": "nasakura",
 			"repository": "https://github.com/yingzeliangzi/Threshold-Miku-Light",
 			"license": null,
-			"version": "2.1.1",
-			"released": "2026-12-08T07:14:58Z",
+			"version": "2.1.2",
+			"released": "2026-12-17T15:51:56Z",
 			"stars": 3,
 			"image": "https://raw.githubusercontent.com/yingzeliangzi/Threshold-Miku-Light/main/screenshots/preview-splash.jpg",
 			"download": {
-				"url": "https://codeload.github.com/yingzeliangzi/Threshold-Miku-Light/zip/9a9022e88b97d349229e252236a6294c2c4c4f17",
-				"commit": "9a9022e88b97d349229e252236a6294c2c4c4f17"
+				"url": "https://codeload.github.com/yingzeliangzi/Threshold-Miku-Light/zip/3a687d26a2e89dab63ebba89970bf11bebaa38ce",
+				"commit": "3a687d26a2e89dab63ebba89970bf11bebaa38ce"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases",
 				"versions": [
+					{
+						"version": "2.1.2",
+						"date": "2026-12-17",
+						"text": "Steam's stable client update of 16–17 December 2026 rebuilt the client's interface with a new build tool and renamed almost every CSS class, so the skin stopped applying and Steam looked like its default dark design again. This release moves the skin to Steam's new class names.\nSteam 于 2026 年 12 月 16–17 日推送的正式版客户端更新改用了新的构建工具，几乎所有界面类名都换了新名字，皮肤因此失效，Steam 又变回默认的深色界面。本版本把皮肤迁移到 Steam 的新类名。\n\n### What's new\n- **Works with the new Steam client again**: all 727 Steam class names the skin uses now point to Steam's new names, matched rule by rule between Steam's CSS before and after the update. Checked in the library, game pages, Downloads, settings, the menus and notifications, the friends list and the sign-in window\n- **Sign-in window**: Steam now draws the moving game-capsule background as an image; the skin hides it and shows the Miku artwork in its place again\n- **Downloads**: the \"MANAGING DOWNLOADS FOR: This Device\" picker (shown when downloads on your other devices can be managed) is light glass instead of a black panel with a blue dropdown\n- **Library**: the \"Syncing library\" note under the filters is readable, and the filter icons (recently played / ready to play) are teal when switched on\n- Steam removed a few elements in this update (the count bubble in the notifications menu, the subtitle and summary on text-only news, the game name in the product activation result); their rules were dropped\n- **SFP and Redline**: under SFP the old version showed almost nothing of the skin. Redline 3.7.0 and later translates part of the old class names on the fly, so there only some areas broke. This version needs no translation under either\n- This version needs the updated Steam client. If your Steam has not updated yet (Steam → Check for Steam Client Updates), keep v.2.1.1 until it does\n\n### Install\n1. Download `Miku.zip` below, extract it and put the `Miku` folder in `Steam\\steamui\\skins\\` (overwrite an older version)\n2. SFP → Settings → Steam Skin → choose **Miku** and enable **Inject CSS** and **Inject JS** (Redline: choose **Threshold-Miku-Light**). Inject JS is needed for the title-bar cursor and for the friend menus to fit\n3. Fully quit Steam and start it again\n\n---\n\n### 更新内容\n- **重新适配新版 Steam 客户端**：皮肤用到的 727 个 Steam 类名全部改为新名字，按更新前后 Steam 的 CSS 逐条对照迁移。已在资料库、游戏详情、下载页、设置、各菜单和通知、好友列表和登录窗口中逐一检查\n- **登录窗口**：Steam 把滚动的游戏封面背景改成了一张图片；皮肤隐藏它，在原处重新显示 Miku 背景\n- **下载页**：「管理下载对象：此设备」选择栏（可以管理其他设备上的下载时出现）改为浅色毛玻璃，不再是黑底蓝色下拉框\n- **资料库**：筛选栏下的「正在同步库」提示看得清；筛选图标（最近玩过 / 可以游玩）开启时为青色\n- Steam 在这次更新中删除了几个元素（通知菜单的数量气泡、纯文字新闻的副标题和摘要、激活产品结果中的游戏名），相关规则一并删除\n- **SFP 与 Redline**：在 SFP 下，旧版皮肤几乎完全不生效。Redline 3.7.0 及以上版本会在加载时自动转换一部分旧类名，所以只有部分区域失效。本版本在两者下都不再需要转换\n- 本版本需要更新后的 Steam 客户端。如果你的 Steam 还没有更新（Steam → 检查 Steam 客户端更新），请在更新前继续使用 v.2.1.1\n\n### 安装\n1. 下载下方的 `Miku.zip`，解压得到 `Miku` 文件夹，放入 `Steam\\steamui\\skins\\`（已装旧版的直接覆盖）\n2. SFP → Settings → Steam Skin → 选择 **Miku**，勾选 **注入CSS** 和 **注入JS**（Redline 选择 **Threshold-Miku-Light**）。标题栏指针和好友菜单的大小需要勾选注入JS\n3. 完全退出 Steam 后重新打开",
+						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.1.2"
+					},
 					{
 						"version": "2.1.1",
 						"date": "2026-12-08",
@@ -5273,12 +5218,6 @@
 						"date": "2026-11-18",
 						"text": "Game Properties is readable again: the DLC, game version and Workshop lists are light, and white logos in Customization stay visible.\n游戏属性重新看得清了：DLC、游戏版本和创意工坊列表改为浅色，自定义页面里白色的 logo 也看得清。\n\n### What's new\n- **Game Properties**: the DLC list, the game versions & betas table and the Workshop list were dark with dark text. They are light glass tables with aqua header rows, and the selected game version is marked in teal\n- **Customization**: the logo sits on a light checkerboard with a thin dark outline, so logos with white lettering no longer vanish on the light page\n- **Privacy / Controller**: the per-DLC privacy expand button and the Steam Input status box are light instead of dark grey\n\n### Install\n1. Download `Miku.zip` below, extract it and put the `Miku` folder in `Steam\\steamui\\skins\\` (overwrite an older version)\n2. SFP → Settings → Steam Skin → choose **Miku** and enable **Inject CSS** and **Inject JS** (Redline: choose **Threshold-Miku-Light**)\n3. Fully quit Steam and start it again\n\n---\n\n### 更新内容\n- **游戏属性**：DLC 列表、游戏版本和测试版列表、创意工坊列表原本是深色底配深色字，现在改为浅色玻璃表格，表头浅青，选中的游戏版本以青色标出\n- **自定义**：logo 下方衬浅色棋盘格并加细深色描边，白色字的 logo 不再和浅色背景融在一起\n- **隐私 / 控制器**：DLC 隐私设置的展开按钮和 Steam 输入状态框从深灰改为浅色\n\n### 安装\n1. 下载下方的 `Miku.zip`，解压得到 `Miku` 文件夹，放入 `Steam\\steamui\\skins\\`（已装旧版的直接覆盖）\n2. SFP → Settings → Steam Skin → 选择 **Miku**，勾选 **注入CSS** 和 **注入JS**（Redline 选择 **Threshold-Miku-Light**）\n3. 完全退出 Steam 后重新打开",
 						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.0.4"
-					},
-					{
-						"version": "2.0.3",
-						"date": "2026-11-17",
-						"text": "The Downloads page is calmer: the queue sits on one glass sheet instead of a stack of white strips, and dragging games to reorder them lines up with the pointer again.\n下载页更清爽了：队列放在一整张玻璃面板上，不再是一条条白底；拖动排序时游戏重新跟随鼠标。\n\n### What's new\n- **Downloads page**: Up Next, Scheduled, Unscheduled and Completed share one continuous frosted glass sheet with teal section headings. Rows have no box of their own and light up in aqua on hover; the \"no downloads waiting\" message is a single grey line\n- **Drag to reorder**: the dragged game follows the pointer again (it had landed far below it). The lifted game is a white card, and drop targets are outlined in teal with a light aqua fill instead of Steam blue and navy\n\n### Install\n1. Download `Miku.zip` below, extract it and put the `Miku` folder in `Steam\\steamui\\skins\\` (overwrite an older version)\n2. SFP → Settings → Steam Skin → choose **Miku** and enable **Inject CSS** and **Inject JS** (Redline: choose **Threshold-Miku-Light**)\n3. Fully quit Steam and start it again\n\n---\n\n### 更新内容\n- **下载页**：「接下来」「已计划」「未计划」「已完成」统一放在一整张毛玻璃面板上，分区标题为青色；每一行不再单独成框，鼠标停留时显示浅青高亮；空队列提示改为一行灰字\n- **拖动排序**：拖动的游戏重新跟随鼠标（之前会跑到鼠标下方很远的位置）；拖动中的游戏为白色卡片，可放置区域为青色边框和浅青底，不再是 Steam 的蓝框和深蓝底\n\n### 安装\n1. 下载下方的 `Miku.zip`，解压得到 `Miku` 文件夹，放入 `Steam\\steamui\\skins\\`（已装旧版的直接覆盖）\n2. SFP → Settings → Steam Skin → 选择 **Miku**，勾选 **注入CSS** 和 **注入JS**（Redline 选择 **Threshold-Miku-Light**）\n3. 完全退出 Steam 后重新打开",
-						"url": "https://github.com/yingzeliangzi/Threshold-Miku-Light/releases/tag/v.2.0.3"
 					}
 				]
 			},
@@ -5293,21 +5232,51 @@
 			"repository": "https://github.com/1739321142/TsukushiAria-theme",
 			"license": null,
 			"version": "1.2.4",
-			"released": "2026-11-22T06:38:05Z",
-			"stars": 4,
+			"released": "2026-12-17T08:02:43Z",
+			"stars": 5,
 			"image": "https://raw.githubusercontent.com/1739321142/TsukushiAria-theme/refs/heads/main/imgs/splash_image.png",
 			"download": {
-				"url": "https://codeload.github.com/1739321142/TsukushiAria-theme/zip/9910933b9fd38fb700fd7d08e111d83245e3e61b",
-				"commit": "9910933b9fd38fb700fd7d08e111d83245e3e61b"
+				"url": "https://codeload.github.com/1739321142/TsukushiAria-theme/zip/b9a1a427036b102502684c8f21b7b9a138454e18",
+				"commit": "b9a1a427036b102502684c8f21b7b9a138454e18"
 			},
 			"notes": {
 				"source": "commits",
 				"url": "https://github.com/1739321142/TsukushiAria-theme/commits/main",
 				"commits": [
 					{
-						"sha": "9910933b9fd38fb700fd7d08e111d83245e3e61b",
-						"date": "2026-11-22",
-						"message": "Update image in README preview section"
+						"sha": "b9a1a427036b102502684c8f21b7b9a138454e18",
+						"date": "2026-12-17",
+						"message": "优化切换账户页面"
+					},
+					{
+						"sha": "7c8a356fdee535ff9970bedd7b1b25efdd65e851",
+						"date": "2026-12-17",
+						"message": "优化界面"
+					},
+					{
+						"sha": "5c36d8abcdf94c37ecdae715201a4ae2b6284ded",
+						"date": "2026-12-15",
+						"message": "优化商店页横栏"
+					},
+					{
+						"sha": "cd091c34f0cd3be0878c6066dc848b8078d7b3f6",
+						"date": "2026-12-15",
+						"message": "更新登录界面"
+					},
+					{
+						"sha": "711e345e7c81d937b3e0750ab24933f6c1de0454",
+						"date": "2026-12-15",
+						"message": "修复bug"
+					},
+					{
+						"sha": "e3a3808d59f2a7d43bf930230c80a072c941e746",
+						"date": "2026-12-15",
+						"message": "更新商店页面"
+					},
+					{
+						"sha": "19d4a7061e53dc2db2d2f20d5207b199023433ca",
+						"date": "2026-12-14",
+						"message": "优化评测字体"
 					},
 					{
 						"sha": "29dc83b27a38ac8753e4c3ae2dcef230e611b04d",
@@ -5423,46 +5392,20 @@
 						"sha": "6d8269ba710d605d75c6ed094e3a589975c05c1a",
 						"date": "2026-06-09",
 						"message": "完善英文 README 文档"
-					},
-					{
-						"sha": "aaee42c2bab8ff77e8416efef1c13725e36a9006",
-						"date": "2026-06-09",
-						"message": "更新完善 skin.json 信息"
-					},
-					{
-						"sha": "447e0fd86448d721b9a52d10e3f9b0a2b2cd4523",
-						"date": "2026-06-08",
-						"message": "更新 skin.json 的图片路径"
-					},
-					{
-						"sha": "cb1300beb58b39cfc132f53182951cc38731b97b",
-						"date": "2026-06-08",
-						"message": "first commit"
-					},
-					{
-						"sha": "7c280f288012bc198350f6a4cb5b0db5f0c8f55f",
-						"date": "2025-06-06",
-						"message": "chore: update template README"
-					},
-					{
-						"sha": "2ef81e13de1b474bf553455003afaa251930d981",
-						"date": "2025-06-06",
-						"message": "initial commit"
-					},
-					{
-						"sha": "be139385085f2fea002d54403c846909e2c4d226",
-						"date": "2025-06-06",
-						"message": "Initial commit"
 					}
 				]
 			},
 			"tested": {
 				"windows-stable": {
 					"version": "1.2.4",
+					"released": "2026-11-22T06:38:05Z",
+					"download": {
+						"url": "https://codeload.github.com/1739321142/TsukushiAria-theme/zip/9910933b9fd38fb700fd7d08e111d83245e3e61b",
+						"commit": "9910933b9fd38fb700fd7d08e111d83245e3e61b"
+					},
 					"date": "2026-12-08"
 				}
-			},
-			"verified": true
+			}
 		},
 		{
 			"id": "UltraWide",
@@ -5571,18 +5514,24 @@
 			"author": "ricewind",
 			"repository": "https://github.com/ricewind012/win95-themes",
 			"license": null,
-			"version": "3.0.0",
-			"released": "2026-12-10T19:56:02Z",
-			"stars": 195,
+			"version": "3.0.1",
+			"released": "2026-12-19T09:38:17Z",
+			"stars": 197,
 			"image": "https://raw.githubusercontent.com/ricewind012/win95-themes/master/assets/preview/steam/main-window.png",
 			"download": {
-				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/10f7de080b7b25d48f1d7f3e7c80ea10766aca46",
-				"commit": "10f7de080b7b25d48f1d7f3e7c80ea10766aca46"
+				"url": "https://codeload.github.com/ricewind012/win95-themes/zip/a45936425ae4602a74dba341259215eb0ace04f0",
+				"commit": "a45936425ae4602a74dba341259215eb0ace04f0"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/ricewind012/win95-themes/releases",
 				"versions": [
+					{
+						"version": "3.0.1",
+						"date": "2026-12-19",
+						"text": "## [3.0.1](https://github.com/ricewind012/win95-themes/compare/v3.0.0...v3.0.1) (2026-12-19)\n\n### Bug Fixes\n\n* **steam:** notifications popup border position ([b6ddfd3](https://github.com/ricewind012/win95-themes/commit/b6ddfd35f083c97235fbe4be01bc8bb2ccfcbf37))\n* **steam:** overlay bg & achievements & settings window shrinking ([43dc442](https://github.com/ricewind012/win95-themes/commit/43dc4429b52870028e8e6c6ea57192ec5ac8a742))\n* **steam:** screenshot manager combobox -> combobox button ([3c587d2](https://github.com/ricewind012/win95-themes/commit/3c587d2a42a814dcc58cd8ad2e2abb42431fe451))",
+						"url": "https://github.com/ricewind012/win95-themes/releases/tag/v3.0.1"
+					},
 					{
 						"version": "3.0.0",
 						"date": "2026-12-10",
@@ -5606,12 +5555,6 @@
 						"date": "2026-01-14",
 						"text": "# [2.2.0](https://github.com/ricewind012/win95-themes/compare/v2.1.0...v2.2.0) (2026-01-14)\n\n### Bug Fixes\n\n* **discord:** fix guilds icon buttons position ([1a4d8e2](https://github.com/ricewind012/win95-themes/commit/1a4d8e2e37b00ea6fb6e434c5ccfa0279819eac7))\n* **discord:** update class names ([716a549](https://github.com/ricewind012/win95-themes/commit/716a5497d721fdd03ee981fd016010395236d94a))\n* **shared:** invisible progress bar with vgui colors ([3d850ea](https://github.com/ricewind012/win95-themes/commit/3d850eada27889369cecba095bab9bd5b6a6643b))\n* **steam:** align collection header more properly ([437adbc](https://github.com/ricewind012/win95-themes/commit/437adbc9bdc33bc746b52b91810def3818274e67))\n* **steam:** dim uninstalled game list entries ([28df06d](https://github.com/ricewind012/win95-themes/commit/28df06db0651afd95b2c6c5284f3de203582c6d6))\n* **steam:** fix avatar size in friends list ([c76ef57](https://github.com/ricewind012/win95-themes/commit/c76ef570f6f972a694d91fab5a6eff1ebba59342))\n* **steam:** remove all achievements ribbon ([15a5e9b](https://github.com/ricewind012/win95-themes/commit/15a5e9b036f0fcf697ec9ba48806f037a9909e7c))\n* **steam:** single tab browser view content border ([6785ab9](https://github.com/ricewind012/win95-themes/commit/6785ab9c71a301040b2bb7590f2e41d83baa8e2b))\n* **steam:** update storage settings tab appearance a bit ([c032008](https://github.com/ricewind012/win95-themes/commit/c0320080ed623327f01f369c89e67a0b3e8c71e8))\n* **steam:** vertically center the shutdown dialog ([891564c](https://github.com/ricewind012/win95-themes/commit/891564c67f77783d2e4245de8143a7abf0c27fdd))\n* **vscode:** level 4-6 tree item offsets ([dd5adec](https://github.com/ricewind012/win95-themes/commit/dd5adece12ffba70c88d60d0ebcd6eb007ab767c))\n\n### Features\n\n* **discord/steam:** native titlebar support ([1bbdd82](https://github.com/ricewind012/win95-themes/commit/1bbdd8293ca5cfef2e77f919fe8bb87128a3764b))\n* **discord:** partially theme vc ([b054024](https://github.com/ricewind012/win95-themes/commit/b054024e81403e996d1ba5ce018dfbbc3f7af294))\n* **discord:** theme image carousel modal ([dcb686b](https://github.com/ricewind012/win95-themes/commit/dcb686bd09af0e5a6dc6cffe52fb70ac01aaa43b))\n* **discord:** theme search filters dialog ([f9c57a0](https://github.com/ricewind012/win95-themes/commit/f9c57a0393973aae7886900bff20033840086799))\n* **discord:** theme search results ([f7801f6](https://github.com/ricewind012/win95-themes/commit/f7801f6c7900c651388ffabf80148e186ec7ac8f))\n* **firefox:** update to 149 ([fcecec6](https://github.com/ricewind012/win95-themes/commit/fcecec638f5c58bc4f306ddd124c239ffca1c5c1))",
 						"url": "https://github.com/ricewind012/win95-themes/releases/tag/v2.2.0"
-					},
-					{
-						"version": "2.1.0",
-						"date": "2025-12-28",
-						"text": "# [2.1.0](https://github.com/ricewind012/win95-themes/compare/v2.0.0...v2.1.0) (2025-12-28)\n\n### Bug Fixes\n\n* a little bit more correct colors ([2801fd2](https://github.com/ricewind012/win95-themes/commit/2801fd243d3592c360fd84037a8b7712bdd57abb))\n* better support for other colors ([0ffc59f](https://github.com/ricewind012/win95-themes/commit/0ffc59fbcd275fd241ef80e3eef2bf22deda1f74))\n* **discord:** update class names ([a2a96a8](https://github.com/ricewind012/win95-themes/commit/a2a96a81793aac10796318b115e0603f35dc149d))\n* **steam:** events with cover images ([0879ed1](https://github.com/ricewind012/win95-themes/commit/0879ed165c1b435a4bec5e090768c15164f327bc))\n* **steam:** fix account menu text & avatar alignment ([954d1b0](https://github.com/ricewind012/win95-themes/commit/954d1b0f300843fb4a474b9ce5a6f5b67975c790))\n* **steam:** fix invisible unread message notification ([c6a91a2](https://github.com/ricewind012/win95-themes/commit/c6a91a233bfc2884d77c293c4f339276b68fdd35))\n* **steam:** fix library in high performance mode ([0e18b60](https://github.com/ricewind012/win95-themes/commit/0e18b600e34b04d778b0c15c750c2e39e847c595))\n* **steam:** reduced game entry height not applying ([84f5d6a](https://github.com/ricewind012/win95-themes/commit/84f5d6aad5c417914bf241dff88c77f207257552))\n* **vscode:** context menus - fix appearing below content & editor not applying ([aa5b7c1](https://github.com/ricewind012/win95-themes/commit/aa5b7c11d04584dde7b5b1f8427ba2c6b18e0c11))\n\n### Features\n\n* **discord:** theme redesigned search dropdown ([b3c2298](https://github.com/ricewind012/win95-themes/commit/b3c22985d429c9238926e004d733e68aaea6954d))\n* **discord:** theme redesigned settings modal ([e8548ac](https://github.com/ricewind012/win95-themes/commit/e8548acc97bf052c136f99e9a8680cf46cc2b7f2))\n* improved text size support ([eaa9d4b](https://github.com/ricewind012/win95-themes/commit/eaa9d4bf53f4a3bf8c0993a986f22c7949e03259))\n* **shared:** add hotdog stand theme ([9f85d1f](https://github.com/ricewind012/win95-themes/commit/9f85d1fed6aa1faea14b8c6706f437174e315f59))\n* **shared:** add vgui & 2000 colors ([30ff632](https://github.com/ricewind012/win95-themes/commit/30ff6321d66eafc5eab3005f73b41eb6d9f92300))\n* **shared:** titlebar gradient support ([6d071dc](https://github.com/ricewind012/win95-themes/commit/6d071dcb69885ba48ad1aede00c1b557c69230ee))\n* **steam:** theme featured app details section ([23c018f](https://github.com/ricewind012/win95-themes/commit/23c018f9cd5a71eb6cd9e61a8b8ee5b277e81899))\n* **steam:** theme redline settings ([130abae](https://github.com/ricewind012/win95-themes/commit/130abaee66305e3b66d28189b378fcafd6906768))\n* **steam:** theme the new redline stuff ([809f44c](https://github.com/ricewind012/win95-themes/commit/809f44c067ec368365e7b6683057af2a1a2e6269))",
-						"url": "https://github.com/ricewind012/win95-themes/releases/tag/v2.1.0"
 					}
 				]
 			},
@@ -5669,18 +5612,30 @@
 			"author": "yurisuika",
 			"repository": "https://github.com/yurisuika/Zehn",
 			"license": null,
-			"version": "2026.12.10",
-			"released": "2026-12-11T03:43:16Z",
+			"version": "2026.12.19",
+			"released": "2026-12-19T17:33:23Z",
 			"stars": 142,
 			"image": "https://raw.githubusercontent.com/yurisuika/Zehn/refs/heads/assets/splash.gif",
 			"download": {
-				"url": "https://codeload.github.com/yurisuika/Zehn/zip/a997741f60fec33ff83a6f1f2920cc0e3320619f",
-				"commit": "a997741f60fec33ff83a6f1f2920cc0e3320619f"
+				"url": "https://codeload.github.com/yurisuika/Zehn/zip/03395e9cf78a76b2a832e2ced351e2f7e2bb9e21",
+				"commit": "03395e9cf78a76b2a832e2ced351e2f7e2bb9e21"
 			},
 			"notes": {
 				"source": "release",
 				"url": "https://github.com/yurisuika/Zehn/releases",
 				"versions": [
+					{
+						"version": "2026.12.19",
+						"date": "2026-12-19",
+						"text": "Latest builds as of 2026.12.19.",
+						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.12.19"
+					},
+					{
+						"version": "2026.12.18",
+						"date": "2026-12-18",
+						"text": "Latest builds as of 2026.12.18.",
+						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.12.18"
+					},
 					{
 						"version": "2026.12.10",
 						"date": "2026-12-11",
@@ -5698,18 +5653,6 @@
 						"date": "2026-11-25",
 						"text": "Latest builds as of 2026.11.24.",
 						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.11.24"
-					},
-					{
-						"version": "2026.11.20",
-						"date": "2026-11-20",
-						"text": "Latest builds as of 2026.11.20.",
-						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.11.20"
-					},
-					{
-						"version": "2026.11.14",
-						"date": "2026-11-15",
-						"text": "Latest builds as of 2026.11.14.",
-						"url": "https://github.com/yurisuika/Zehn/releases/tag/2026.11.14"
 					}
 				]
 			},
